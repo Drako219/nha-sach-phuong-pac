@@ -1,0 +1,494 @@
+/* 1. BANNER DANH MỤC */
+
+.banner-danh-muc {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+
+    min-height: 160px;
+    padding: 24px 32px;
+
+    background-color: var(--xanh-nhat);
+    border-radius: var(--bo-goc);
+}
+
+.banner-danh-muc__noidung {
+    max-width: 560px;
+    min-width: 0;
+}
+
+.banner-danh-muc h1 {
+    margin: 2px 0 6px;
+
+    color: var(--xanh-dam);
+    font-family: var(--font-tieu-de);
+    font-size: 28px;
+    font-weight: 800;
+}
+
+.banner-danh-muc__noidung p {
+    color: var(--chu-phu);
+    font-size: 14px;
+}
+
+.banner-danh-muc__nhan {
+    display: block;
+
+    color: var(--cam);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.banner-danh-muc__bia {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.banner-danh-muc__bia .bia {
+    width: 72px;
+    flex-shrink: 0;
+}
+
+.banner-danh-muc__bia .bia--nho .bia__ten {
+    font-family: var(--font-tieu-de);
+    font-size: 9px;
+    line-height: 1.2;
+    text-align: center;
+}
+
+.banner-danh-muc__bia .bia--nho .bia__tg {
+    display: block;
+
+    font-family: 'Be Vietnam Pro', sans-serif;
+    font-size: 4px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    line-height: 1.5;
+    text-align: center;
+
+    opacity: 0.9;
+}
+
+
+/*2. BỐ CỤC SIDEBAR VÀ KẾT QUẢ */
+
+.danh-muc-bo-cuc {
+    display: grid;
+    grid-template-columns: 260px minmax(0, 1fr);
+    align-items: start;
+    gap: 24px;
+}
+
+.danh-muc-bo-loc {
+    display: grid;
+    gap: 16px;
+    min-width: 0;
+}
+
+.danh-muc-ket-qua {
+    min-width: 0;
+}
+
+
+/* 3. CÁC NHÓM BỘ LỌC */
+
+.bo-loc-nhom {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    margin: 0;
+    padding: 16px;
+
+    border: 1px solid var(--vien);
+    border-radius: var(--bo-goc);
+
+    background-color: var(--trang);
+    box-shadow: var(--bong);
+}
+
+.bo-loc-nhom h2 {
+    float: none;
+    width: auto;
+    max-width: 100%;
+    margin: 0 0 10px 0;
+    padding: 0;
+
+    color: var(--chu);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+
+/* 4. DANH SÁCH DANH MỤC VĂN HỌC */
+
+.danh-muc-list {
+    display: grid;
+    gap: 4px;
+}
+
+.danh-muc-list a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+
+    padding: 6px 8px;
+
+    border-radius: 6px;
+
+    color: var(--chu-phu);
+    font-size: 13px;
+
+    transition:
+        background-color 0.2s,
+        color 0.2s;
+}
+
+.danh-muc-list a:hover {
+    color: var(--xanh);
+    background-color: var(--nen);
+}
+
+.danh-muc-list a[aria-current="page"] {
+    color: var(--xanh);
+    background-color: var(--xanh-nhat);
+    font-weight: 700;
+}
+
+.danh-muc-list .so-luong {
+    flex-shrink: 0;
+
+    color: var(--chu-phu);
+    font-size: 12px;
+}
+
+.danh-muc-list a:focus-visible {
+    outline: 2px solid var(--xanh);
+    outline-offset: 2px;
+}
+
+
+/* 5. CHECKBOX TRONG SIDEBAR */
+
+.bo-loc-nhom label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 10px 0 0 4px;
+
+    color: var(--chu-phu);
+    font-size: 13px;
+
+    cursor: pointer;
+}
+
+.bo-loc-nhom input[type="checkbox"] {
+    width: 15px;
+    height: 15px;
+    flex-shrink: 0;
+    margin: 0;
+
+    accent-color: var(--xanh);
+}
+
+.bo-loc-nhom input[type="checkbox"]:focus-visible {
+    outline: 2px solid var(--xanh);
+    outline-offset: 2px;
+}
+
+
+/* 6. NHẬP KHOẢNG GIÁ */
+
+.bo-loc-khoang-gia {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    margin-top: 12px;
+}
+
+.bo-loc-khoang-gia input {
+    flex: 1;
+    width: 0;
+    min-width: 0;
+    height: 34px;
+
+    padding: 0 8px;
+
+    border: 1px solid var(--vien);
+    border-radius: 6px;
+
+    background-color: var(--trang);
+    font-size: 12px;
+}
+
+.bo-loc-khoang-gia input:focus {
+    outline: 1px solid var(--xanh);
+    border-color: var(--xanh);
+}
+
+
+/* 7. ĐÁNH GIÁ TRONG SIDEBAR */
+
+.bo-loc-nhom .sao {
+    font-size: 13px;
+}
+
+
+/* 8. THANH SẮP XẾP */
+
+.danh-muc-thanh-cong-cu {
+    display: flex;
+    align-items: center;
+
+    width: 100%;
+    min-width: 0;
+    min-height: 56px;
+    margin-bottom: 14px;
+    padding: 16px 16px;
+
+    box-sizing: border-box;
+
+    background-color: var(--trang);
+    border-radius: 16px;
+    border: 1px solid var(--vien);
+}
+
+.sap-xep {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+.sap-xep label {
+    color: var(--chu);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.sap-xep select {
+    min-width: 150px;
+    padding: 8px 12px;
+
+    border: 1px solid var(--vien);
+    border-radius: 10px;
+
+    background-color: var(--trang);
+    color: var(--chu);
+    font-family: inherit;
+    font-size: 13px;
+
+    cursor: pointer;
+    transition:
+        border-color 0.2s,
+        background-color 0.2s;
+}
+
+.sap-xep select:hover {
+    border-color: var(--xanh);
+}
+
+/* 9. CÁC BỘ LỌC ĐANG ÁP DỤNG */
+
+.bo-loc-da-chon {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+
+    margin-bottom: 16px;
+}
+
+.bo-loc-the {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 5px 10px;
+
+    border-radius: 999px;
+
+    background-color: var(--xanh-nhat);
+    color: var(--xanh-dam);
+    font-size: 12px;
+}
+
+.bo-loc-the span {
+    font-weight: 700;
+}
+
+.bo-loc-the:hover {
+    background-color: var(--cam-nhat);
+}
+
+.bo-loc-the:focus-visible,
+.xoa-bo-loc:focus-visible {
+    outline: 2px solid var(--xanh);
+    outline-offset: 2px;
+}
+
+.xoa-bo-loc {
+    color: var(--cam);
+    font-size: 12px;
+    text-decoration: underline;
+}
+
+
+/* 10. PHÂN TRANG */
+
+.phan-trang {
+    margin-top: 32px;
+}
+
+.phan-trang ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.phan-trang a,
+.phan-trang li > span {
+    display: grid;
+    place-items: center;
+
+    min-width: 34px;
+    height: 34px;
+    padding: 0 9px;
+
+    border: 1px solid var(--vien);
+    border-radius: 8px;
+
+    background-color: var(--trang);
+    color: var(--chu);
+    font-size: 13px;
+
+    transition:
+        background-color 0.2s,
+        color 0.2s,
+        border-color 0.2s;
+}
+
+.phan-trang a:hover {
+    border-color: var(--xanh);
+    color: var(--xanh);
+}
+
+.phan-trang a[aria-current="page"] {
+    border-color: var(--xanh);
+    background-color: var(--xanh);
+    color: var(--trang);
+}
+
+.phan-trang a:focus-visible {
+    outline: 2px solid var(--xanh);
+    outline-offset: 2px;
+}
+
+.phan-trang li[aria-hidden="true"] span {
+    border-color: transparent;
+    background-color: transparent;
+}
+
+
+/* 11. RESPONSIVE */
+
+
+/* TABLET */
+@media (max-width: 1024px) {
+
+    .danh-muc-bo-cuc {
+        grid-template-columns: 230px minmax(0, 1fr);
+        gap: 18px;
+    }
+
+}
+
+
+/* TABLET NHỎ */
+@media (max-width: 800px) {
+
+    .danh-muc-bo-cuc {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .danh-muc-bo-loc {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .banner-danh-muc {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .banner-danh-muc__bia {
+        align-self: center;
+    }
+
+}
+
+
+/* ĐIỆN THOẠI */
+@media (max-width: 480px) {
+
+    .danh-muc-bo-loc {
+        grid-template-columns: 1fr;
+    }
+
+    .banner-danh-muc {
+        gap: 16px;
+        padding: 18px;
+    }
+
+    .banner-danh-muc__bia {
+        gap: 12px;
+    }
+
+    .banner-danh-muc__bia .bia {
+        width: 60px;
+    }
+
+    .sap-xep legend {
+        display: block;
+        margin-bottom: 8px;
+    }
+
+    .the-sach__anh {
+        padding: 12px;
+    }
+
+    .phan-trang ul {
+        gap: 4px;
+    }
+
+}
+
+
+/* 12. GIẢM CHUYỂN ĐỘNG */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .danh-muc-list a,
+    .sap-xep label,
+    .bo-loc-the,
+    .phan-trang a {
+        transition: none;
+    }
+
+}
