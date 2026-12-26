@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Khuyến mãi | Nhà sách Phương Pắc</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Lora:ital,wght@0,500;0,700;1,500;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/bien.css">
+  <link rel="stylesheet" href="css/chung.css">
+  <link rel="stylesheet" href="css/nguoi-1.css">
+</head>
+<body>
+<div class="thanh-tien-ich" id="dau">
+  <div class="khung">
+    <ul>
+      <li><a href="tel:19001234"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>Hotline 1900 1234</a></li>
+      <li><a href="cua-hang.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-7 7-12a7 7 0 0 0-14 0c0 5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Hệ thống 12 cửa hàng</a></li>
+      <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M1 6h13v10H1zM14 10h4l3 3v3h-7z"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>Miễn phí giao hàng từ 300.000đ</li>
+    </ul>
+    <ul>
+      <li><a href="tra-cuu-don.html">Tra cứu đơn hàng</a></li>
+      <li><a href="tro-giup.html">Hỗ trợ</a></li>
+      <li><a href="dang-nhap.html">Đăng nhập</a></li>
+      <li><a href="dang-nhap.html#dang-ky">Đăng ký</a></li>
+      <li class="chon-ngon-ngu" aria-label="Chọn ngôn ngữ"><a href="#" aria-current="true">VI</a><a href="#">EN</a></li>
+    </ul>
+  </div>
+</div>
+<header class="dau-trang">
+  <div class="khung">
+    <a class="logo" href="index.html" aria-label="Về trang chủ">
+      <span class="logo__dau">P</span>
+      <span class="logo__chu">Phương Pắc<small>Nhà sách</small></span>
+    </a>
+    <form class="tim-kiem" role="search" action="danh-muc.html">
+      <input type="search" name="q" placeholder="Tìm tên sách, tác giả, nhà xuất bản…" aria-label="Tìm sách">
+      <button type="submit"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>Tìm</button>
+    </form>
+    <nav class="tien-ich-phai" aria-label="Tài khoản và giỏ hàng">
+      <a class="nut-icon" href="tai-khoan.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span><small>Xin chào</small><b>Tài khoản</b></span></a>
+      <a class="nut-icon" href="gio-hang.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.5 12h11.5l2-8H6.2"/></svg><span class="so-dem">3</span><span><small>Giỏ hàng</small><b>335.000đ</b></span></a>
+    </nav>
+  </div>
+</header>
+<nav class="menu-chinh" aria-label="Điều hướng chính">
+  <input type="checkbox" id="mo-menu" class="menu-check">
+  <label for="mo-menu" class="lop-phu" aria-hidden="true"></label>
+  <label for="mo-menu" class="nut-menu" aria-label="Mở menu"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></label>
+  <div class="khung">
+    <ul>
+      <li class="dong-menu"><label for="mo-menu">✕ Đóng menu</label></li>
+      <li class="nut-danh-muc"><a href="danh-muc.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>Danh mục sách</a>
+        <div class="menu-lon"><div><h4>Văn học</h4><ul><li><a href="danh-muc.html">Tiểu thuyết</a></li><li><a href="danh-muc.html">Truyện ngắn</a></li><li><a href="danh-muc.html">Thơ</a></li><li><a href="danh-muc.html">Văn học kinh điển</a></li><li><a href="danh-muc.html">Light novel</a></li></ul></div><div><h4>Kinh tế</h4><ul><li><a href="danh-muc.html">Quản trị</a></li><li><a href="danh-muc.html">Marketing</a></li><li><a href="danh-muc.html">Khởi nghiệp</a></li><li><a href="danh-muc.html">Tài chính cá nhân</a></li><li><a href="danh-muc.html">Đầu tư</a></li></ul></div><div><h4>Thiếu nhi</h4><ul><li><a href="danh-muc.html">Truyện tranh</a></li><li><a href="danh-muc.html">Kiến thức</a></li><li><a href="danh-muc.html">Truyện cổ tích</a></li><li><a href="danh-muc.html">Sách tô màu</a></li><li><a href="danh-muc.html">Song ngữ</a></li></ul></div><div><h4>Kỹ năng sống</h4><ul><li><a href="danh-muc.html">Tâm lý</a></li><li><a href="danh-muc.html">Giao tiếp</a></li><li><a href="danh-muc.html">Tư duy</a></li><li><a href="danh-muc.html">Nuôi dạy con</a></li><li><a href="danh-muc.html">Sức khỏe</a></li></ul></div></div>
+      </li>
+      <li><a href="sach-moi-theo-tuan.html">Sách mới</a></li>
+      <li><a href="xep-hang.html">Bán chạy</a></li>
+      <li class="menu-noi-bat dang-chon"><a href="khuyen-mai.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>Khuyến mãi</a></li>
+      <li><a href="danh-muc.html">Sách ngoại văn</a></li>
+      <li><a href="chi-tiet-vpp.html">Văn phòng phẩm</a></li>
+      <li><a href="goc-doc-sach.html">Góc đọc sách</a></li>
+      <li><a href="cua-hang.html">Cửa hàng</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+  <nav class="duong-dan khung" aria-label="Bạn đang ở đây">
+    <ol>
+      <li><a href="index.html">Trang chủ</a></li>
+      <li><span aria-current="page">Khuyến mãi</span></li>
+    </ol>
+  </nav>
+
+  <section class="khung bia-km">
+    <span class="chu-nho-tren nhap-nhay"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg> Flash sale mỗi ngày</span>
+    <h1>Giờ vàng giá sốc, giảm đến 50%</h1>
+    <p>5 khung giờ mỗi ngày, số lượng có hạn. Khung 12:00 kết thúc sau</p>
+    <div class="dem-nguoc"><span>01</span>:<span>24</span>:<span>37</span></div>
+    <div class="chong-sach">
+      <img class="bia bia-that" src="img/bia/bia-02.jpg" alt="Bìa sách Đắc Nhân Tâm">
+      <img class="bia bia-that" src="img/bia/bia-03.jpg" alt="Bìa sách Atomic Habits: Thay Đổi Tí Hon Hiệu Quả Bất Ngờ">
+      <img class="bia bia-that" src="img/bia/bia-04.jpg" alt="Bìa sách Cây Cam Ngọt Của Tôi">
+    </div>
+  </section>
+
+  <section class="khung gio-vang">
+    <nav class="khung-gio" aria-label="Chọn khung giờ">
+      <a href="#gio-9">
+        <b>09:00</b>
+        <small>Đã kết thúc</small>
+      </a>
+      <a href="#gio-12">
+        <b>12:00</b>
+        <small>Đang diễn ra</small>
+      </a>
+      <a href="#gio-15">
+        <b>15:00</b>
+        <small>Sắp diễn ra</small>
+      </a>
+      <a href="#gio-20">
+        <b>20:00</b>
+        <small>Sắp diễn ra</small>
+      </a>
+      <a href="#gio-22">
+        <b>22:00</b>
+        <small>Ngày mai</small>
+      </a>
+    </nav>
+    <div class="dot-sale" id="gio-9">
+      <div class="tieu-de-muc">
+        <div>
+          <h2>Khung 09:00 - 12:00</h2>
+          <p>Khung này đã hết, hẹn bạn ngày mai.</p>
+        </div>
+      </div>
+      <div class="luoi-sach">
+        <article class="the-sach">
+          <a class="the-sach__anh" href="chi-tiet-sach.html">
+            <span class="nhan-giam">-21%</span>
+            <img class="bia bia-that" src="img/bia/bia-02.jpg" alt="Bìa sách Đắc Nhân Tâm">
+          </a>
+          <h3 class="the-sach__ten"><a href="chi-tiet-sach.html">Đắc Nhân Tâm</a></h3>
+          <p class="the-sach__tac-gia">Dale Carnegie</p>
+          <p class="gia"><strong>68.000đ</strong><del>86.000đ</del></p>
+          <p class="sao">★★★★★<span>(3.410)</span></p>
+          <div class="da-ban">
+            <div class="da-ban__thanh"><span style="width:100%"></span></div>
+            <p>Đã bán 100%</p>
+          </div>
+        </article>
+        <article class="the-sach">
+          <a class="the-sach__anh" href="chi-tiet-sach.html">
+            <span class="nhan-giam">-20%</span>
+            <img class="bia bia-that" src="img/bia/bia-03.jpg" alt="Bìa sách Atomic Habits: Thay Đổi Tí Hon Hiệu Quả Bất Ngờ">
+          </a>
+          <h3 class="the-sach__ten"><a href="chi-tiet-sach.html">Atomic Habits: Thay Đổi Tí Hon Hiệu Quả Bất Ngờ</a></h3>
+          <p class="the-sach__tac-gia">James Clear</p>
+          <p class="gia"><strong>135.000đ</strong><del>169.000đ</del></p>
+          <p class="sao">★★★★★<span>(1.530)</span></p>
+          <div class="da-ban">
+            <div class="da-ban__thanh"><span style="width:100%"></span></div>
+            <p>Đã bán 100%</p>
+          </div>
+        </article>
+        <article class="the-sach">
+          <a class="the-sach__anh" href="chi-tiet-sach.html">
+            <span class="nhan-giam">-25%</span>
+            <img class="bia bia-that" src="img/bia/bia-04.jpg" alt="Bìa sách Cây Cam Ngọt Của Tôi">
+          </a>
+          <h3 class="the-sach__ten"><a href="chi-tiet-sach.html">Cây Cam Ngọt Của Tôi</a></h3>
+          <p class="the-sach__tac-gia">José Mauro de Vasconcelos</p>
+          <p class="gia"><strong>81.000đ</strong><del>108.000đ</del></p>
+          <p class="sao">★★★★★<span>(956)</span></p>
+          <div class="da-ban">
+            <div class="da-ban__thanh"><span style="width:96%"></span></div>
+            <p>Đã bán 96%</p>
+          </div>
+        </article>
+        <article class="the-sach">
+          <a class="the-sach__anh" href="chi-tiet-sach.html">
+            <span class="nhan-giam">-14%</span>
+            <img class="bia bia-that" src="img/bia/bia-05.jpg" alt="Bìa sách Muôn Kiếp Nhân Sinh">
+          </a>
+          <h3 class="the-sach__ten"><a href="chi-tiet-sach.html">Muôn Kiếp Nhân Sinh</a></h3>
+          <p class="the-sach__tac-gia">Nguyên Phong</p>
+          <p class="gia"><strong>145.000đ</strong><del>168.000đ</del></p>
+          <p class="sao">★★★★★<span>(1.190)</span></p>
+          <div class="da-ban">
+            <div class="da-ban__thanh"><span style="width:100%"></span></div>
+            <p>Đã bán 100%</p>
+          </div>
+        </article>
+        <article class="the-sach">
+          <a class="the-sach__anh" href="chi-tiet-sach.html">
+            <span class="nhan-giam">-18%</span>
+            <img class="bia bia-that" src="img/bia/bia-07.jpg" alt="Bìa sách Nghĩ Giàu &amp; Làm Giàu">
+          </a>
+          <h3 class="the-sach__ten"><a href="chi-tiet-sach.html">Nghĩ Giàu &amp; Làm Giàu</a></h3>
+          <p class="the-sach__tac-gia">Napoleon Hill</p>
+          <p class="gia"><strong>98.000đ</strong><del>120.000đ</del></p>
+          <p class="sao">★★★★★<span>(1.045)</span></p>
+          <div class="da-ban">
+            <div class="da-ban__thanh"><span style="width:92%"></span></div>
+            <p>Đã bán 92%</p>
+          </div>
+        </article>
+      </div>
+    </div>
+    <div class="dot-sale" id="gio-12">
+      <div class="tieu-de-muc">
+        <div>
+          <h2>Khung 12:00 - 15:00</h2>
+          <p>Thanh dưới mỗi cuốn cho biết đã bán bao nhiêu phần trăm số lượng mở bán.</p>
+        </div>
+      </div>
+      <div class="luoi-sach">
+        <article class="the-sach">
+          <a class="the-sach__anh" href="chi-tiet-sach.html">
+            <span class="nhan-giam">-14%</span>
+            <img class="bia bia-that" src="img/bia/bia-05.jpg" alt="Bìa sách Muôn Kiếp Nhân Sinh">
+          </a>
+          <h3 class="the-sach__ten"><a href="chi-tiet-sach.html">Muôn Kiếp Nhân Sinh</a></h3>
+          <p class="the-sach__tac-gia">Nguyên Phong</p>
+          <p class="gia"><strong>145.000đ</strong><del>168.000đ</del></p>
+          <p class="sao">★★★★★<span>(1.190)</span></p>
+          <div class="da-ban">
+            <div class="da-ban__thanh"><span style="width:86%"></span></div>
+            <p>Đã bán 86%</p>
+          </div>
+        </article>
+        <article class="the-sach">
+          <a class="the-sach__anh" href="chi-tiet-sach.html">
+            <span class="nhan-giam">-18%</span>
+            <img class="bia bia-that" src="img/bia/bia-07.jpg" alt="Bìa sách Nghĩ Giàu &amp; Làm Giàu">
+          </a>
+          <h3 class="the-sach__ten"><a href="chi-tiet-sach.html">Nghĩ Giàu &amp; Làm Giàu</a></h3>
+          <p class="the-sach__tac-gia">Napoleon Hill</p>
+          <p class="gia"><strong>98.000đ</strong><del>120.000đ</del></p>
+          <p class="sao">★★★★★<span>(1.045)</span></p>
+          <div class="da-ban">
+            <div class="da-ban__thanh"><span style="width:64%"></span></div>
+            <p>Đã bán 64%</p>
+          </div>
+        </article>
+        <article class="the-sach">
+          <a class="the-sach__anh" href="chi-tiet-sach.html">
+            <span class="nhan-giam">-25%</span>
+            <img class="bia bia-that" src="img/bia/bia-01.jpg" alt="Bìa sách Nhà Giả Kim">
+          </a>
+          <h3 class="the-sach__ten"><a href="chi-tiet-sach.html">Nhà Giả Kim</a></h3>
+          <p class="the-sach__tac-gia">Paulo Coelho</p>
+          <p class="gia"><strong>59.000đ</strong><del>79.000đ</del></p>
+          <p class="sao">★★★★★<span>(1.284)</span></p>
+          <div class="da-ban">
+            <div class="da-ban__thanh"><span style="width:52%"></span></div>
+            <p>Đã bán 52%</p>
+          </div>
+        </article>
+        <article class="the-sach">
+          <a class="the-sach__anh" href="chi-tiet-sach.html">
+            <span class="nhan-giam">-20%</span>
+            <img class="bia bia-that" src="img/bia/bia-11.jpg" alt="Bìa sách Tuổi Trẻ Đáng Giá Bao Nhiêu">
+          </a>
+          <h3 class="the-sach__ten"><a href="chi-tiet-sach.html">Tuổi Trẻ Đáng Giá Bao Nhiêu</a></h3>
+          <p class="the-sach__tac-gia">Rosie Nguyễn</p>
+          <p class="gia"><strong>72.000đ</strong><del>90.000đ</del></p>
+          <p class="sao">★★★★★<span>(2.245)</span></p>
+          <div class="da-ban">
+            <div class="da-ban__thanh"><span style="width:38%"></span></div>
+            <p>Đã bán 38%</p>
+          </div>
+        </article>
+        <article class="the-sach">
+          <a class="the-sach__anh" href="chi-tiet-sach.html">
+            <span class="nhan-giam">-26%</span>
+            <img class="bia bia-that" src="img/bia/bia-06.jpg" alt="Bìa sách Tôi Thấy Hoa Vàng Trên Cỏ Xanh">
+          </a>
+          <h3 class="the-sach__ten"><a href="chi-tiet-sach.html">Tôi Thấy Hoa Vàng Trên Cỏ Xanh</a></h3>
+          <p class="the-sach__tac-gia">Nguyễn Nhật Ánh</p>
+          <p class="gia"><strong>92.000đ</strong><del>125.000đ</del></p>
+          <p class="sao">★★★★★<span>(2.103)</span></p>
+          <div class="da-ban">
+            <div class="da-ban__thanh"><span style="width:21%"></span></div>
+            <p>Đã bán 21%</p>
+          </div>
+        </article>
+      </div>
+    </div>
+    <div class="dot-sale" id="gio-15">
+      <div class="tieu-de-muc">
+        <div>
+          <h2>Khung 15:00 - 20:00</h2>
+          <p>Giá sẽ mở khi tới giờ, bạn có thể xem trước.</p>
+        </div>
+      </div>
+      <div class="luoi-sach">
+        <article class="the-sach">
+          <a class="the-sach__anh" href="chi-tiet-sach.html">
+            <span class="nhan-giam">-20%</span>
+            <img class="bia bia-that" src="img/bia/bia-11.jpg" alt="Bìa sách Tuổi Trẻ Đáng Giá Bao Nhiêu">
+          </a>
+          <h3 class="the-sach__ten"><a href="chi-tiet-sach.html">Tuổi Trẻ Đáng Giá Bao Nhiêu</a></h3>
+          <p class="the-sach__tac-gia">Rosie Nguyễn</p>
+          <p class="gia"><strong>72.000đ</strong><del>90.000đ</del></p>
+          <p class="sao">★★★★★<span>(2.245)</span></p>
+        </article>
+        <article class="the-sach">
+          <a class="the-sach__anh" href="chi-tiet-sach.html">
+            <span class="nhan-giam">-26%</span>
+            <img class="bia bia-that" src="img/bia/bia-06.jpg" alt="Bìa sách Tôi Thấy Hoa Vàng Trên Cỏ Xanh">
+          </a>
+          <h3 class="the-sach__ten"><a href="chi-tiet-sach.html">Tôi Thấy Hoa Vàng Trên Cỏ Xanh</a></h3>
+          <p class="the-sach__tac-gia">Nguyễn Nhật Ánh</p>
+          <p class="gia"><strong>92.000đ</strong><del>125.000đ</del></p>
+          <p class="sao">★★★★★<span>(2.103)</span></p>
+        </article>
+        <article class="the-sach">
+          <a class="the-sach__anh" href="chi-tiet-sach.html">
+            <span class="nhan-giam">-20%</span>
+            <img class="bia bia-that" src="img/bia/bia-08.jpg" alt="Bìa sách Mắt Biếc">
+          </a>
+          <h3 class="the-sach__ten"><a href="chi-tiet-sach.html">Mắt Biếc</a></h3>
+          <p class="the-sach__tac-gia">Nguyễn Nhật Ánh</p>
+          <p class="gia"><strong>88.000đ</strong><del>110.000đ</del></p>
+          <p class="sao">★★★★★<span>(1.877)</span></p>
+        </article>
+        <article class="the-sach">
+          <a class="the-sach__anh" href="chi-tiet-sach.html">
+            <span class="nhan-giam">-24%</span>
+            <img class="bia bia-that" src="img/bia/bia-13.jpg" alt="Bìa sách Tắt Đèn">
+          </a>
+          <h3 class="the-sach__ten"><a href="chi-tiet-sach.html">Tắt Đèn</a></h3>
+          <p class="the-sach__tac-gia">Ngô Tất Tố</p>
+          <p class="gia"><strong>42.000đ</strong><del>55.000đ</del></p>
+          <p class="sao">★★★★★<span>(311)</span></p>
+        </article>
+        <article class="the-sach">
+          <a class="the-sach__anh" href="chi-tiet-sach.html">
+            <span class="nhan-giam">-23%</span>
+            <img class="bia bia-that" src="img/bia/bia-12.jpg" alt="Bìa sách Sapiens: Lược Sử Loài Người">
+          </a>
+          <h3 class="the-sach__ten"><a href="chi-tiet-sach.html">Sapiens: Lược Sử Loài Người</a></h3>
+          <p class="the-sach__tac-gia">Yuval Noah Harari</p>
+          <p class="gia"><strong>199.000đ</strong><del>259.000đ</del></p>
+          <p class="sao">★★★★★<span>(618)</span></p>
+        </article>
+      </div>
+    </div>
+    <div class="dot-sale" id="gio-20">
+      <div class="tieu-de-muc">
+        <div>
+          <h2>Khung 20:00 - 22:00</h2>
+          <p>Giá sẽ mở khi tới giờ, bạn có thể xem trước.</p>
+        </div>
+      </div>
+      <div class="luoi-sach">
+        <article class="the-sach">
+          <a class="the-sach__anh" href="chi-tiet-sach.html">
+            <span class="nhan-giam">-24%</span>
+            <img class="bia bia-that" src="img/bia/bia-13.jpg" alt="Bìa sách Tắt Đèn">
+          </a>
+          <h3 class="the-sach__ten"><a href="chi-tiet-sach.html">Tắt Đèn</a></h3>
+          <p class="the-sach__tac-gia">Ngô Tất Tố</p>
+          <p class="gia"><strong>42.000đ</strong><del>55.000đ</del></p>
+          <p class="sao">★★★★★<span>(311)</span></p>
+        </article>
+        <article class="the-sach">
+          <a class="the-sach__anh" href="chi-tiet-sach.html">
+            <span class="nhan-giam">-23%</span>
+            <img class="bia bia-that" src="img/bia/bia-12.jpg" alt="Bìa sách Sapiens: Lược Sử Loài Người">
+          </a>
+          <h3 class="the-sach__ten"><a href="chi-tiet-sach.html">Sapiens: Lược Sử Loài Người</a></h3>
+          <p class="the-sach__tac-gia">Yuval Noah Harari</p>
+          <p class="gia"><strong>199.000đ</strong><del>259.000đ</del></p>
+          <p class="sao">★★★★★<span>(618)</span></p>
+        </article>
+        <article class="the-sach">
+          <a class="the-sach__anh" href="chi-tiet-sach.html">
+            <span class="nhan-giam">-19%</span>
+            <img class="bia bia-that" src="img/bia/bia-09.jpg" alt="Bìa sách Rừng Na Uy">
+          </a>
+          <h3 class="the-sach__ten"><a href="chi-tiet-sach.html">Rừng Na Uy</a></h3>
+          <p class="the-sach__tac-gia">Haruki Murakami</p>
+          <p class="gia"><strong>118.000đ</strong><del>145.000đ</del></p>
+          <p class="sao">★★★★★<span>(833)</span></p>
+        </article>
+        <article class="the-sach">
+          <a class="the-sach__anh" href="chi-tiet-sach.html">
+            <span class="nhan-giam">-25%</span>
+            <img class="bia bia-that" src="img/bia/bia-10.jpg" alt="Bìa sách Hoàng Tử Bé">
+          </a>
+          <h3 class="the-sach__ten"><a href="chi-tiet-sach.html">Hoàng Tử Bé</a></h3>
+          <p class="the-sach__tac-gia">Antoine de Saint-Exupéry</p>
+          <p class="gia"><strong>45.000đ</strong><del>60.000đ</del></p>
+          <p class="sao">★★★★★<span>(772)</span></p>
+        </article>
+        <article class="the-sach">
+          <a class="the-sach__anh" href="chi-tiet-sach.html">
+            <span class="nhan-giam">-20%</span>
+            <img class="bia bia-that" src="img/bia/bia-15.jpg" alt="Bìa sách Số Đỏ">
+          </a>
+          <h3 class="the-sach__ten"><a href="chi-tiet-sach.html">Số Đỏ</a></h3>
+          <p class="the-sach__tac-gia">Vũ Trọng Phụng</p>
+          <p class="gia"><strong>56.000đ</strong><del>70.000đ</del></p>
+          <p class="sao">★★★★★<span>(402)</span></p>
+        </article>
+      </div>
+    </div>
+    <div class="dot-sale" id="gio-22">
+      <div class="tieu-de-muc">
+        <div>
+          <h2>Khung 22:00 - 24:00</h2>
+          <p>Giá sẽ mở khi tới giờ, bạn có thể xem trước.</p>
+        </div>
+      </div>
+      <div class="luoi-sach">
+        <article class="the-sach">
+          <a class="the-sach__anh" href="chi-tiet-sach.html">
+            <span class="nhan-giam">-25%</span>
+            <img class="bia bia-that" src="img/bia/bia-10.jpg" alt="Bìa sách Hoàng Tử Bé">
+          </a>
+          <h3 class="the-sach__ten"><a href="chi-tiet-sach.html">Hoàng Tử Bé</a></h3>
+          <p class="the-sach__tac-gia">Antoine de Saint-Exupéry</p>
+          <p class="gia"><strong>45.000đ</strong><del>60.000đ</del></p>
+          <p class="sao">★★★★★<span>(772)</span></p>
+        </article>
+        <article class="the-sach">
+          <a class="the-sach__anh" href="chi-tiet-sach.html">
+            <span class="nhan-giam">-20%</span>
+            <img class="bia bia-that" src="img/bia/bia-15.jpg" alt="Bìa sách Số Đỏ">
+          </a>
+          <h3 class="the-sach__ten"><a href="chi-tiet-sach.html">Số Đỏ</a></h3>
+          <p class="the-sach__tac-gia">Vũ Trọng Phụng</p>
+          <p class="gia"><strong>56.000đ</strong><del>70.000đ</del></p>
+          <p class="sao">★★★★★<span>(402)</span></p>
+        </article>
+        <article class="the-sach">
+          <a class="the-sach__anh" href="chi-tiet-sach.html">
+            <span class="nhan-giam">-25%</span>
+            <img class="bia bia-that" src="img/bia/bia-14.jpg" alt="Bìa sách Dế Mèn Phiêu Lưu Ký">
+          </a>
+          <h3 class="the-sach__ten"><a href="chi-tiet-sach.html">Dế Mèn Phiêu Lưu Ký</a></h3>
+          <p class="the-sach__tac-gia">Tô Hoài</p>
+          <p class="gia"><strong>39.000đ</strong><del>52.000đ</del></p>
+          <p class="sao">★★★★★<span>(540)</span></p>
+        </article>
+        <article class="the-sach">
+          <a class="the-sach__anh" href="chi-tiet-sach.html">
+            <span class="nhan-giam">-21%</span>
+            <img class="bia bia-that" src="img/bia/bia-02.jpg" alt="Bìa sách Đắc Nhân Tâm">
+          </a>
+          <h3 class="the-sach__ten"><a href="chi-tiet-sach.html">Đắc Nhân Tâm</a></h3>
+          <p class="the-sach__tac-gia">Dale Carnegie</p>
+          <p class="gia"><strong>68.000đ</strong><del>86.000đ</del></p>
+          <p class="sao">★★★★★<span>(3.410)</span></p>
+        </article>
+        <article class="the-sach">
+          <a class="the-sach__anh" href="chi-tiet-sach.html">
+            <span class="nhan-giam">-20%</span>
+            <img class="bia bia-that" src="img/bia/bia-03.jpg" alt="Bìa sách Atomic Habits: Thay Đổi Tí Hon Hiệu Quả Bất Ngờ">
+          </a>
+          <h3 class="the-sach__ten"><a href="chi-tiet-sach.html">Atomic Habits: Thay Đổi Tí Hon Hiệu Quả Bất Ngờ</a></h3>
+          <p class="the-sach__tac-gia">James Clear</p>
+          <p class="gia"><strong>135.000đ</strong><del>169.000đ</del></p>
+          <p class="sao">★★★★★<span>(1.530)</span></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="khung muc khoi-ma">
+    <div class="tieu-de-muc">
+      <div>
+        <h2>Mã giảm giá hôm nay</h2>
+        <p>Lưu mã rồi nhập ở bước thanh toán. Vòng tròn cho biết số lượt còn lại.</p>
+      </div>
+    </div>
+    <div class="luoi-ma">
+      <div class="ma-giam">
+        <div class="vong-giam" style="--pt: 70"><span>70%</span></div>
+        <div class="ma-giam__chu">
+          <b>Giảm 20.000đ</b>
+          <p>Đơn từ 150.000đ · còn 70% lượt</p>
+          <code>PP20K</code>
+        </div>
+        <a class="nut nut--cam nut--nho" href="gio-hang.html">Lưu mã</a>
+      </div>
+      <div class="ma-giam">
+        <div class="vong-giam" style="--pt: 45"><span>45%</span></div>
+        <div class="ma-giam__chu">
+          <b>Giảm 10%</b>
+          <p>Sách kỹ năng, tối đa 50.000đ · còn 45% lượt</p>
+          <code>KYNANG10</code>
+        </div>
+        <a class="nut nut--cam nut--nho" href="gio-hang.html">Lưu mã</a>
+      </div>
+      <div class="ma-giam">
+        <div class="vong-giam" style="--pt: 90"><span>90%</span></div>
+        <div class="ma-giam__chu">
+          <b>Freeship</b>
+          <p>Mọi đơn từ 99.000đ · còn 90% lượt</p>
+          <code>FREESHIP</code>
+        </div>
+        <a class="nut nut--cam nut--nho" href="gio-hang.html">Lưu mã</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="chan-trang">
+  <div class="khung chan-trang__tren">
+    <div class="chan-trang__gioi-thieu">
+      <a class="logo" href="index.html"><span class="logo__dau">P</span><span class="logo__chu">Phương Pắc<small>Nhà sách</small></span></a>
+      <p>Hơn 60.000 đầu sách tiếng Việt và ngoại văn, giao nhanh toàn quốc, đổi trả trong 7 ngày.</p>
+      <ul class="lien-he-nhanh">
+        <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-7 7-12a7 7 0 0 0-14 0c0 5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span>122 Trần Phú, Hà Đông, Hà Nội</span></li>
+        <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2"/></svg><span>1900 1234 (8:00 – 21:30)</span></li>
+        <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>hotro@phuongpac.vn</span></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Về Phương Pắc</h4>
+      <ul>
+        <li><a href="gioi-thieu.html">Giới thiệu</a></li>
+        <li><a href="tuyen-dung.html">Tuyển dụng</a></li>
+        <li><a href="cua-hang.html">Hệ thống cửa hàng</a></li>
+        <li><a href="hoi-sach.html">Hội sách</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Hỗ trợ khách hàng</h4>
+      <ul>
+        <li><a href="tro-giup.html">Trung tâm trợ giúp</a></li>
+        <li><a href="chinh-sach.html">Chính sách đổi trả</a></li>
+        <li><a href="tra-cuu-don.html">Tra cứu đơn hàng</a></li>
+        <li><a href="lien-he.html">Liên hệ</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Khám phá</h4>
+      <ul>
+        <li><a href="goc-doc-sach.html">Góc đọc sách</a></li>
+        <li><a href="lich-su-kien.html">Lịch sự kiện</a></li>
+        <li><a href="cau-lac-bo.html">Câu lạc bộ đọc sách</a></li>
+        <li><a href="the-qua-tang.html">Thẻ quà tặng</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Thanh toán</h4>
+      <div class="thanh-toan-icon"><span>COD</span><span>VISA</span><span>MoMo</span><span>VNPay</span><span>ZaloPay</span></div>
+    </div>
+  </div>
+  <div class="chan-trang__duoi">
+    <div class="khung">
+      <p>© 2026 Nhà sách Phương Pắc. Bài tập lớn môn Thiết kế Web cơ bản, PTIT.</p>
+      <ul>
+        <li><a href="so-do-trang.html">Sơ đồ trang</a></li>
+        <li><a href="chinh-sach.html">Chính sách</a></li>
+        <li><a href="lien-he.html">Liên hệ</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<a class="len-dau" href="#dau" aria-label="Về đầu trang"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+</body>
+</html>

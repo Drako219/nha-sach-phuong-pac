@@ -1091,3 +1091,216 @@ main:has(#bxh-nam:target) .chon-ky a[href="#bxh-nam"]{
         flex-wrap: wrap;
     }
 }
+
+/* Khuyến mãi */
+.bia-km{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 14px;
+    min-height: 300px;
+    margin-top: 8px;
+    padding: 48px 56px;
+    border-radius: 20px;
+    overflow: hidden;
+    color: var(--trang);
+    background:
+        radial-gradient(circle at 80% 30%, rgba(242, 184, 75, 0.55) 0%, rgba(242, 184, 75, 0) 45%),
+        linear-gradient(120deg, #c62828 0%, #e0603a 60%, #f08a3a 100%);
+}
+
+.bia-km h1{
+    max-width: 560px;
+    font-family: var(--font-tieu-de);
+    font-size: 44px;
+    line-height: 1.15;
+}
+
+.bia-km p{
+    max-width: 460px;
+    color: #ffe1d4;
+}
+
+.bia-km .dem-nguoc{
+    color: var(--trang);
+    font-size: 20px;
+}
+
+.bia-km .dem-nguoc span{
+    width: 52px;
+    height: 52px;
+    font-size: 22px;
+    background-color: rgba(0, 0, 0, 0.35);
+}
+
+.nhap-nhay{
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--vang);
+    animation: nhap-nhay 1.2s ease-in-out infinite;
+}
+
+.nhap-nhay .icon{
+    width: 16px;
+    height: 16px;
+    fill: currentColor;
+}
+
+@keyframes nhap-nhay{
+    50%{
+        opacity: 0.35;
+    }
+}
+
+.khung-gio{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    margin: 24px 0 32px;
+    border: 1px solid var(--vien);
+    border-radius: 14px;
+    overflow: hidden;
+    background-color: var(--trang);
+}
+
+.khung-gio a{
+    display: grid;
+    justify-items: center;
+    gap: 2px;
+    padding: 14px 8px;
+    border-left: 1px solid var(--vien);
+}
+
+.khung-gio a:first-child{
+    border-left: 0;
+}
+
+.khung-gio a:hover{
+    background-color: var(--cam-nhat);
+}
+
+.khung-gio b{
+    font-size: 20px;
+}
+
+.khung-gio small{
+    font-size: 12px;
+    color: var(--chu-phu);
+}
+
+.dot-sale{
+    display: none;
+    scroll-margin-top: 150px;
+}
+
+.dot-sale:target{
+    display: block;
+}
+
+.gio-vang:not(:has(.dot-sale:target)) #gio-12{
+    display: block;
+}
+
+.gio-vang:not(:has(.dot-sale:target)) a[href="#gio-12"],
+.gio-vang:has(#gio-9:target) a[href="#gio-9"],
+.gio-vang:has(#gio-12:target) a[href="#gio-12"],
+.gio-vang:has(#gio-15:target) a[href="#gio-15"],
+.gio-vang:has(#gio-20:target) a[href="#gio-20"],
+.gio-vang:has(#gio-22:target) a[href="#gio-22"]{
+    background-color: var(--cam);
+    color: var(--trang);
+}
+
+.gio-vang:not(:has(.dot-sale:target)) a[href="#gio-12"] small,
+.gio-vang:has(#gio-9:target) a[href="#gio-9"] small,
+.gio-vang:has(#gio-12:target) a[href="#gio-12"] small,
+.gio-vang:has(#gio-15:target) a[href="#gio-15"] small,
+.gio-vang:has(#gio-20:target) a[href="#gio-20"] small,
+.gio-vang:has(#gio-22:target) a[href="#gio-22"] small{
+    color: inherit;
+}
+
+.luoi-ma{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+}
+
+.ma-giam{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 20px;
+    background-color: var(--trang);
+    border: 2px dashed var(--cam);
+    border-radius: 16px;
+}
+
+.ma-giam__chu{
+    flex: 1;
+    min-width: 0;
+}
+
+.ma-giam__chu p{
+    margin: 2px 0 8px;
+    font-size: 13px;
+    color: var(--chu-phu);
+}
+
+.ma-giam code{
+    padding: 3px 10px;
+    border-radius: 6px;
+    background-color: var(--cam-nhat);
+    color: var(--cam-dam);
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.vong-giam{
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    background: conic-gradient(var(--cam) calc(var(--pt) * 1%), var(--cam-nhat) 0);
+}
+
+.vong-giam span{
+    display: grid;
+    place-items: center;
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    background-color: var(--trang);
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--cam-dam);
+}
+
+@media (max-width: 800px){
+    .bia-km{
+        min-height: 0;
+        padding: 32px 24px;
+    }
+
+    .bia-km h1{
+        font-size: 30px;
+    }
+
+    .bia-km .dem-nguoc span{
+        width: 44px;
+        height: 44px;
+        font-size: 18px;
+    }
+
+    .bia-km .chong-sach{
+        display: none;
+    }
+
+    .khung-gio{
+        grid-template-columns: repeat(5, minmax(96px, 1fr));
+        overflow-x: auto;
+    }
+}
