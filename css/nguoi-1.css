@@ -1811,3 +1811,194 @@ main:has(#bxh-nam:target) .chon-ky a[href="#bxh-nam"]{
         position: static;
     }
 }
+
+/* Tủ sách kinh điển */
+.bia-kd{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-start;
+    gap: 12px;
+    min-height: 360px;
+    margin-top: 8px;
+    padding: 56px;
+    border-radius: 20px;
+    overflow: hidden;
+    color: var(--trang);
+    background:
+        linear-gradient(180deg, rgba(10, 22, 19, 0.15) 0%, rgba(10, 22, 19, 0.88) 100%),
+        url("../img/anh/ke-sach.jpg") center / cover no-repeat;
+    background-attachment: scroll, fixed;
+}
+
+.bia-kd .chu-nho-tren{
+    color: var(--vang);
+}
+
+.bia-kd h1{
+    max-width: 640px;
+    font-family: var(--font-tieu-de);
+    font-size: 46px;
+    line-height: 1.12;
+}
+
+.bia-kd p{
+    max-width: 560px;
+    color: #dfe9e5;
+}
+
+.hai-cot{
+    align-self: start;
+    column-count: 2;
+    column-gap: 40px;
+    column-rule: 1px solid var(--vien);
+    line-height: 1.75;
+    text-align: justify;
+}
+
+.hai-cot p + p{
+    margin-top: 14px;
+}
+
+.hai-cot p:first-child::first-letter{
+    float: left;
+    margin: 6px 10px 0 0;
+    font-family: var(--font-tieu-de);
+    font-size: 64px;
+    font-weight: 700;
+    line-height: 0.9;
+    color: var(--cam);
+}
+
+.hop-bst{
+    align-self: start;
+}
+
+.hop-bst h2{
+    margin-bottom: 12px;
+    font-family: var(--font-tieu-de);
+    font-size: 22px;
+}
+
+.ds-bst{
+    display: grid;
+    gap: 10px;
+    padding-left: 22px;
+}
+
+.ds-bst li::marker{
+    color: var(--cam);
+    font-weight: 700;
+}
+
+.ds-bst b{
+    display: block;
+}
+
+.ds-bst span{
+    font-size: 13px;
+    color: var(--chu-phu);
+}
+
+.hop-bst .nut{
+    margin-top: 18px;
+}
+
+.ke-sach{
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 14px;
+    margin-bottom: 40px;
+    padding: 24px 32px 0;
+}
+
+.ke-sach .bia{
+    width: 140px;
+    flex-shrink: 0;
+}
+
+.ke-sach .bia:nth-child(odd){
+    width: 120px;
+}
+
+.ke-sach .bia:nth-child(3){
+    transform: rotate(-5deg);
+}
+
+.ke-sach .bia:nth-child(5){
+    transform: rotate(4deg);
+}
+
+.ke-sach::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -18px;
+    height: 22px;
+    border-radius: 4px;
+    background: linear-gradient(180deg, #b07a4a 0%, #7f4f24 100%);
+    box-shadow: 0 10px 18px rgba(60, 35, 15, 0.35);
+}
+
+.trich{
+    margin-top: 64px;
+    padding: 28px 36px;
+    border: 16px solid;
+    border-image: repeating-linear-gradient(45deg, var(--vang) 0 10px, var(--cam) 10px 20px) 16;
+    background-color: var(--trang);
+    text-align: center;
+}
+
+.trich p{
+    font-family: var(--font-tieu-de);
+    font-size: 24px;
+    font-style: italic;
+}
+
+.trich cite{
+    display: block;
+    margin-top: 8px;
+    font-size: 14px;
+    font-style: normal;
+    color: var(--chu-phu);
+}
+
+@media (max-width: 800px){
+    .bia-kd{
+        min-height: 280px;
+        padding: 32px 24px;
+        background-attachment: scroll;
+    }
+
+    .bia-kd h1{
+        font-size: 30px;
+    }
+
+    .hai-cot{
+        column-count: 1;
+    }
+
+    .ke-sach{
+        gap: 10px;
+        padding: 16px 0 0;
+    }
+
+    .ke-sach .bia, .ke-sach .bia:nth-child(odd){
+        width: 72px;
+    }
+
+    .ke-sach .bia:nth-child(n+5){
+        display: none;
+    }
+
+    .trich{
+        padding: 20px;
+    }
+
+    .trich p{
+        font-size: 19px;
+    }
+}
