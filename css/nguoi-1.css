@@ -42,15 +42,15 @@
 }
 
 .slide--1{
-    background: radial-gradient(circle at 85% 20%, rgba(242, 184, 75, 0.45) 0%, rgba(242, 184, 75, 0) 40%), linear-gradient(135deg, #0f5c4d 0%, #0a3f35 60%, #08302a 100%);
+    background-color: var(--xanh);
 }
 
 .slide--2{
-    background: radial-gradient(circle at 80% 25%, rgba(255, 214, 170, 0.4) 0%, rgba(255, 214, 170, 0) 42%), linear-gradient(135deg, #8c3b1f 0%, #5c2410 100%);
+    background-color: #7a3219;
 }
 
 .slide--3{
-    background: radial-gradient(circle at 80% 25%, rgba(201, 214, 255, 0.35) 0%, rgba(201, 214, 255, 0) 42%), linear-gradient(135deg, #2b3a67 0%, #1b2440 100%);
+    background-color: #2b3a67;
 }
 
 @keyframes chay-slide{
@@ -185,8 +185,20 @@
     margin-top:24px;
 }
 .banner-nho--cam{
-    background: linear-gradient(90deg, rgba(178, 62, 28, 0.96) 0%, rgba(200, 76, 40, 0.82) 100%), url("../img/anh/thieu-nhi.jpg") center / cover no-repeat;
+    background: url("../img/anh/thieu-nhi.jpg") center / cover no-repeat;
+    overflow: hidden;
     color: var(--trang);
+}
+
+.banner-nho--cam::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(184, 64, 29, 0.85);
+}
+
+.banner-nho--cam > *{
+    position: relative;
 }
 
 .banner-nho--cam .chu-nho-tren{
@@ -194,7 +206,7 @@
 }
 
 .banner-nho--vang{
-    background: radial-gradient(circle at 90% 10%, rgba(255, 255, 255, 0.6) 0%, rgba(255, 255, 255, 0) 45%), linear-gradient(135deg, #f7d58a 0%, #f2b84b 100%);
+    background-color: #f7d58a;
     color: #3b2a07;
 }
 
@@ -764,7 +776,7 @@
     left: 50%;
     width: 4px;
     margin-left: -2px;
-    background: linear-gradient(180deg, var(--cam), var(--vang));
+    background-color: var(--cam);
 }
 
 .moc{
@@ -879,17 +891,17 @@
 
 .bac--1 .bac__de{
     height: 160px;
-    background: linear-gradient(180deg, var(--vang), #d99a24);
+    background-color: var(--vang);
 }
 
 .bac--2 .bac__de{
     height: 120px;
-    background: linear-gradient(180deg, #b9c4c7, #8d9a9e);
+    background-color: #a3afb3;
 }
 
 .bac--3 .bac__de{
     height: 90px;
-    background: linear-gradient(180deg, #e0a37a, #b8743f);
+    background-color: #cc8b5c;
 }
 
 .bac--1{
@@ -1105,9 +1117,11 @@ main:has(#bxh-nam:target) .chon-ky a[href="#bxh-nam"]{
     border-radius: 20px;
     overflow: hidden;
     color: var(--trang);
-    background:
-        radial-gradient(circle at 80% 30%, rgba(242, 184, 75, 0.55) 0%, rgba(242, 184, 75, 0) 45%),
-        linear-gradient(120deg, #c62828 0%, #e0603a 60%, #f08a3a 100%);
+    background-color: #b83220;
+}
+
+.bia-km .chu-nho-tren{
+    color: #ffe1d4;
 }
 
 .bia-km h1{
@@ -1341,9 +1355,7 @@ main:has(#bxh-nam:target) .chon-ky a[href="#bxh-nam"]{
 }
 
 .mat--truoc{
-    background:
-        radial-gradient(circle at 80% 20%, rgba(242, 184, 75, 0.35) 0%, rgba(242, 184, 75, 0) 45%),
-        linear-gradient(135deg, #0f5c4d, #08302a);
+    background-color: var(--xanh);
 }
 
 .mat--truoc .logo__chu{
@@ -1370,7 +1382,7 @@ main:has(#bxh-nam:target) .chon-ky a[href="#bxh-nam"]{
 
 .mat--sau{
     transform: rotateY(180deg);
-    background: linear-gradient(135deg, #1f2a2e, #33424a);
+    background-color: #26343a;
     font-size: 13px;
 }
 
@@ -1500,19 +1512,19 @@ main:has(#bxh-nam:target) .chon-ky a[href="#bxh-nam"]{
 }
 
 .qua-tang:has(#mau-xanh:checked) .mat--truoc{
-    background: linear-gradient(135deg, #0f5c4d, #08302a);
+    background-color: var(--xanh);
 }
 
 .qua-tang:has(#mau-do:checked) .mat--truoc{
-    background: linear-gradient(135deg, #c62828, #7a1717);
+    background-color: #a82424;
 }
 
 .qua-tang:has(#mau-tim:checked) .mat--truoc{
-    background: linear-gradient(135deg, #6d597a, #355070);
+    background-color: #55507a;
 }
 
 .qua-tang:has(#mau-vang:checked) .mat--truoc{
-    background: linear-gradient(135deg, #f2b84b, #d17a22);
+    background-color: #b8651b;
 }
 
 .qua-tang:has(#gia-100:checked) .so-tien::after{
@@ -1594,13 +1606,18 @@ main:has(#bxh-nam:target) .chon-ky a[href="#bxh-nam"]{
     overflow: hidden;
 }
 
-.giay::after{
+.giay::before, .giay::after{
     content: "";
     position: absolute;
-    inset: 0;
-    background:
-        linear-gradient(90deg, transparent 44%, #b8401d 44% 56%, transparent 56%),
-        linear-gradient(180deg, transparent 44%, #b8401d 44% 56%, transparent 56%);
+    background-color: #b8401d;
+}
+
+.giay::before{
+    inset: 44% 0;
+}
+
+.giay::after{
+    inset: 0 44%;
 }
 
 .giay--soc{
@@ -1825,10 +1842,19 @@ main:has(#bxh-nam:target) .chon-ky a[href="#bxh-nam"]{
     border-radius: 20px;
     overflow: hidden;
     color: var(--trang);
-    background:
-        linear-gradient(180deg, rgba(10, 22, 19, 0.15) 0%, rgba(10, 22, 19, 0.88) 100%),
-        url("../img/anh/ke-sach.jpg") center / cover no-repeat;
-    background-attachment: scroll, fixed;
+    position: relative;
+    background: url("../img/anh/ke-sach.jpg") center / cover no-repeat fixed;
+}
+
+.bia-kd::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(10, 22, 19, 0.6);
+}
+
+.bia-kd > *{
+    position: relative;
 }
 
 .bia-kd .chu-nho-tren{
@@ -1939,15 +1965,14 @@ main:has(#bxh-nam:target) .chon-ky a[href="#bxh-nam"]{
     bottom: -18px;
     height: 22px;
     border-radius: 4px;
-    background: linear-gradient(180deg, #b07a4a 0%, #7f4f24 100%);
+    background-color: #8f5d32;
     box-shadow: 0 10px 18px rgba(60, 35, 15, 0.35);
 }
 
 .trich{
     margin-top: 64px;
     padding: 28px 36px;
-    border: 16px solid;
-    border-image: repeating-linear-gradient(45deg, var(--vang) 0 10px, var(--cam) 10px 20px) 16;
+    border: 6px double var(--vang);
     background-color: var(--trang);
     text-align: center;
 }
@@ -2013,9 +2038,20 @@ main:has(#bxh-nam:target) .chon-ky a[href="#bxh-nam"]{
     padding: 64px 56px;
     border-radius: 20px;
     color: var(--trang);
-    background:
-        linear-gradient(90deg, rgba(8, 48, 42, 0.92) 0%, rgba(15, 92, 77, 0.55) 100%),
-        url("../img/anh/nen-gt.jpg") center / cover no-repeat;
+    position: relative;
+    overflow: hidden;
+    background: url("../img/anh/nen-gt.jpg") center / cover no-repeat;
+}
+
+.bia-gt::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(8, 48, 42, 0.8);
+}
+
+.bia-gt > *{
+    position: relative;
 }
 
 .bia-gt .chu-nho-tren{
@@ -2071,7 +2107,7 @@ main:has(#bxh-nam:target) .chon-ky a[href="#bxh-nam"]{
 
 .dai-so{
     padding: 48px 0;
-    background: linear-gradient(120deg, var(--xanh-dam), #08302a);
+    background-color: var(--xanh-dam);
     color: var(--trang);
 }
 
@@ -2467,7 +2503,7 @@ main:has(#bxh-nam:target) .chon-ky a[href="#bxh-nam"]{
 }
 
 .su-kien--dem{
-    background: linear-gradient(120deg, #1b2440, #2b3a67);
+    background-color: #1b2440;
     border-color: #c9d6ff;
     color: var(--trang);
 }
@@ -2527,7 +2563,7 @@ main:has(#bxh-nam:target) .chon-ky a[href="#bxh-nam"]{
 .o-sd--san-khau{
     grid-column: 3 / 5;
     grid-row: 1 / 3;
-    background: linear-gradient(135deg, #1b2440, #2b3a67);
+    background-color: #1b2440;
     color: var(--trang);
     font-family: var(--font-tieu-de);
     font-size: 22px;
@@ -2547,7 +2583,7 @@ main:has(#bxh-nam:target) .chon-ky a[href="#bxh-nam"]{
 
 .o-sd--cong{
     grid-column: 1 / -1;
-    background: repeating-linear-gradient(45deg, var(--cam-nhat) 0 10px, #fff 10px 20px);
+    background-color: var(--cam-nhat);
     color: var(--cam-dam);
 }
 
