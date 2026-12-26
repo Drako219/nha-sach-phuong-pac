@@ -22,5 +22,8 @@ Ngày lấy tất cả ảnh: 26/12/2026.
 | bia-14.jpg | Dế Mèn Phiêu Lưu Ký - Tô Hoài | NXB Kim Đồng | https://nxbkimdong.com.vn/de-men-phieu-luu-ky-26 |
 | bia-15.jpg | Số Đỏ - Vũ Trọng Phụng | NXB Kim Đồng | https://nxbkimdong.com.vn/so-do |
 | bia-16.jpg | Harry Potter Và Hòn Đá Phù Thủy - J.K. Rowling | NXB Trẻ | https://nhasachphuongnam.com/products/harry-potter-va-hon-da-phu-thuy-tap-1-tai-ban-nam-2022 |
+| bia-17.jpg | Cho Tôi Xin Một Vé Đi Tuổi Thơ - Nguyễn Nhật Ánh | NXB Trẻ | https://nhasachphuongnam.com/products/cho-toi-xin-mot-ve-di-tuoi-tho-tai-ban-nam-2023 |
+| bia-18.jpg | Cô Gái Đến Từ Hôm Qua - Nguyễn Nhật Ánh | NXB Trẻ | https://nhasachphuongnam.com/products/co-gai-den-tu-hom-qua-tai-ban-nam-2022 |
+| bia-19.jpg | Ngồi Khóc Trên Cây - Nguyễn Nhật Ánh | NXB Trẻ | https://nhasachphuongnam.com/products/ngoi-khoc-tren-cay-tai-ban-nam-2022 |
 
 Xử lý ảnh: thu nhỏ còn rộng tối đa 500px, nén JPEG, giữ nguyên tỉ lệ. Ảnh 03, 04, 12 được cắt bỏ phần lề trắng nằm ngoài bìa. Nội dung bìa không bị sửa.
