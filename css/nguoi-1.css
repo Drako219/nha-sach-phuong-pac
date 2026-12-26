@@ -2176,3 +2176,171 @@ main:has(#bxh-nam:target) .chon-ky a[href="#bxh-nam"]{
         grid-template-columns: 1fr;
     }
 }
+
+/* Tuyển dụng */
+.ds-vi-tri{
+    display: grid;
+    gap: 14px;
+}
+
+.vi-tri{
+    background-color: var(--trang);
+    border: 1px solid var(--vien);
+    border-radius: 16px;
+}
+
+.vi-tri[open]{
+    border-color: var(--xanh);
+}
+
+.vi-tri summary{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    padding: 18px 22px;
+    list-style: none;
+    cursor: pointer;
+}
+
+.vi-tri summary::-webkit-details-marker{
+    display: none;
+}
+
+.vi-tri summary::after{
+    content: "+";
+    display: grid;
+    place-items: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background-color: var(--xanh-nhat);
+    color: var(--xanh);
+    font-size: 22px;
+    line-height: 1;
+}
+
+.vi-tri[open] summary::after{
+    content: "-";
+    background-color: var(--xanh);
+    color: var(--trang);
+}
+
+.vi-tri__ten{
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.nhan{
+    padding: 3px 10px;
+    border-radius: 999px;
+    background-color: var(--xanh-nhat);
+    color: var(--xanh);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.nhan--xam{
+    background-color: #eef0f1;
+    color: var(--chu-phu);
+}
+
+.vi-tri__luong{
+    margin-left: auto;
+    font-weight: 700;
+    color: var(--cam);
+}
+
+.vi-tri__nd{
+    padding: 0 22px 22px;
+    color: var(--chu-phu);
+}
+
+.vi-tri__nd ul{
+    margin: 10px 0 16px;
+    padding-left: 20px;
+    list-style: disc;
+}
+
+.form-ut{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px 24px;
+    max-width: 900px;
+    padding: 32px;
+}
+
+.form-ut h2{
+    grid-column: 1 / -1;
+    font-family: var(--font-tieu-de);
+    font-size: 26px;
+}
+
+.truong{
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-content: start;
+    gap: 6px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.truong--rong{
+    grid-column: 1 / -1;
+}
+
+.loi{
+    visibility: hidden;
+    color: #c62828;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.truong .o-nhap:user-invalid{
+    border-color: #c62828;
+    background-color: #fff5f5;
+}
+
+.truong .o-nhap:user-invalid + .loi{
+    visibility: visible;
+}
+
+.o-file{
+    font-size: 14px;
+    color: var(--chu-phu);
+}
+
+.o-file::file-selector-button{
+    margin-right: 12px;
+    padding: 9px 18px;
+    border: 0;
+    border-radius: 999px;
+    background-color: var(--xanh);
+    color: var(--trang);
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.form-ut .nut{
+    justify-self: start;
+}
+
+@media (max-width: 800px){
+    .vi-tri summary{
+        padding: 16px;
+    }
+
+    .vi-tri__luong{
+        margin-left: 0;
+    }
+
+    .vi-tri summary::after{
+        margin-left: auto;
+    }
+
+    .form-ut{
+        grid-template-columns: minmax(0, 1fr);
+        padding: 20px;
+    }
+}
