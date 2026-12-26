@@ -2,10 +2,10 @@
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
-![No JavaScript](https://img.shields.io/badge/JavaScript-none-lightgrey)
+![JavaScript](https://img.shields.io/badge/JavaScript-vanilla-F7DF1E?logo=javascript&logoColor=black)
 [![GitHub Pages](https://img.shields.io/badge/demo-GitHub%20Pages-0f5c4d?logo=github)](https://drako219.github.io/nha-sach-phuong-pac/)
 
-A multi-page online bookstore website built with **pure HTML and CSS, no JavaScript**.
+A multi-page online bookstore website built with **HTML, CSS and a little plain JavaScript**.
 Final project for the *Basic Web Design* course at PTIT, made by a team of four. Each member builds ten pages, and each page has its own layout.
 
 | | Link |
@@ -18,7 +18,8 @@ In the Figma file, open the page **"Nhà sách – 41 trang"**. Frames are named
 
 ## Highlights
 
-- **No JavaScript.** Every interaction uses CSS only: `:checked`, `:target`, `<details>`, `:hover`, `:focus-within` and `:has()`.
+- **CSS first.** Sliders, tabs, menus and accordions use CSS only: `:checked`, `:target`, `<details>`, `:hover`, `:focus-within` and `:has()`.
+- **Small plain JavaScript** where CSS is not enough, such as the live countdown on the home page and the article filter.
 - **Shared design tokens** for colour, type, radius and shadow in `css/bien.css`, so all 41 pages look like one site.
 - **12-column grid** with a 1200px container, responsive at 1440, 768 and 375px.
 - **Accessible markup** with landmarks, a breadcrumb, `aria-*` labels and visible focus states.
@@ -32,6 +33,7 @@ In the Figma file, open the page **"Nhà sách – 41 trang"**. Frames are named
 │   ├── bien.css       Design tokens: colours, fonts, radius, shadows (shared)
 │   ├── chung.css      Grid, buttons, form fields, book card, header, menu, footer (shared)
 │   └── nguoi-X.css    Styles owned by member X (1–4), created by each member
+├── js/                Scripts
 ├── img/               Images
 ├── fonts/             Local fonts
 └── *.html             Pages (index.html is the home page)
@@ -65,7 +67,7 @@ To run the site locally, open `index.html` in a browser. There is no build step.
 - Edit only your own pages and your own `css/nguoi-X.css`.
 - `css/bien.css`, `css/chung.css` and `_mau.html` are shared. Tell the team first and change them on a `chung/<task>` branch.
 - Class names are Vietnamese without diacritics, in kebab-case, for example `.the-sach` (book card) and `.menu-chinh` (main menu). Page content stays in Vietnamese.
-- No JavaScript, no CSS frameworks. Every page must work at 1440, 768 and 375px before it is merged.
+- Use CSS first, plain JavaScript only when CSS cannot do it. No frameworks or libraries. Every page must work at 1440, 768 and 375px before it is merged.
 
 ## License
 

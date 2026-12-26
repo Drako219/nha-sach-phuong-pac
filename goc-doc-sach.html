@@ -145,15 +145,15 @@
           <h1>Góc đọc sách</h1>
           <p class="mo-ta">Review, gợi ý đọc và tin sự kiện từ đội ngũ biên tập Phương Pắc.</p>
         </header>
-        <nav class="n4-bo-loc" aria-label="Lọc chuyên mục">
-          <a class="n4-chip n4-chip--chon" href="goc-doc-sach.html" aria-current="page">Tất cả</a>
-          <a href="#review" class="n4-chip">Review</a>
-          <a href="#goi-y-doc" class="n4-chip">Gợi ý đọc</a>
-          <a href="#tac-gia" class="n4-chip">Tác giả</a>
-          <a href="#ky-nang" class="n4-chip">Kỹ năng</a>
-          <a href="#su-kien" class="n4-chip">Sự kiện</a>
-        </nav>
-        <div class="luoi-12">
+        <div class="n4-bo-loc" role="group" aria-label="Lọc chuyên mục">
+          <button type="button" class="n4-chip n4-chip--chon">Tất cả</button>
+          <button type="button" class="n4-chip">Review</button>
+          <button type="button" class="n4-chip">Gợi ý đọc</button>
+          <button type="button" class="n4-chip">Tác giả</button>
+          <button type="button" class="n4-chip">Kỹ năng</button>
+          <button type="button" class="n4-chip">Sự kiện</button>
+        </div>
+        <div class="luoi-12 n4-noi-bat">
           <div class="cot-8">
             <a class="n4-bai-noi-bat" href="bai-viet.html">
               <div class="n4-anh n4-bai-noi-bat__anh"><img src="img/goc-doc-tuoi-25.jpg" alt="Chồng sách và một cuốn sách mở trên bàn gỗ trước kệ sách" width="1200" height="750"></div>
@@ -315,5 +315,22 @@
     <a class="len-dau" href="#dau" aria-label="Về đầu trang"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
         <path d="M12 19V5M6 11l6-6 6 6"/>
       </svg></a>
+  <script>
+      const nutLoc = document.querySelectorAll(".n4-chip");
+      const cacBai = document.querySelectorAll(".n4-the-bai");
+      const noiBat = document.querySelector(".n4-noi-bat");
+
+      function loc(nut) {
+        const loai = nut.textContent;
+        nutLoc.forEach((x) => x.classList.toggle("n4-chip--chon", x === nut));
+        noiBat.hidden = loai !== "Tất cả";
+        cacBai.forEach((bai) => {
+          const nhan = bai.querySelector(".n4-nhan-cam").textContent;
+          bai.hidden = loai !== "Tất cả" && nhan !== loai;
+        });
+      }
+
+      nutLoc.forEach((nut) => nut.addEventListener("click", () => loc(nut)));
+    </script>
   </body>
 </html>

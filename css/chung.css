@@ -291,7 +291,6 @@ textarea.o-nhap { height: 110px; padding: 12px 16px; resize: vertical; }
 .menu-chinh > .khung > ul > .nut-danh-muc > a:hover { color: var(--trang); background-color: var(--xanh-dam); }
 .menu-chinh .menu-noi-bat > a { color: var(--cam); }
 .menu-chinh .menu-noi-bat .icon { width: 18px; height: 18px; }
-.menu-chinh .day-phai { margin-left: auto; color: var(--chu-phu); font-size: 14px; display: flex; gap: 8px; align-items: center; }
 
 /* Mega menu shown on hover (pure :hover) */
 .nut-danh-muc { position: relative; }
@@ -363,8 +362,6 @@ textarea.o-nhap { height: 110px; padding: 12px 16px; resize: vertical; }
   text-transform: uppercase;
   opacity: 0.85;
 }
-.bia--lon .bia__ten { font-size: 40px; }
-.bia--lon .bia__tg { font-size: 14px; letter-spacing: 3px; }
 .bia--nho { padding: 14% 10% 10% 14%; }
 .bia--nho .bia__ten { font-size: 10px; }
 .bia--nho .bia__tg { display: none; }

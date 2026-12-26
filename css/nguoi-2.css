@@ -1065,18 +1065,6 @@ h2.van-hoc-tieu-de-muc {
     margin: 0;
 }
 
-.chi-tiet-xem-them {
-    display: inline-flex;
-    margin-top: 8px;
-    color: var(--xanh);
-    font-size: 12px;
-    font-weight: 700;
-}
-
-.chi-tiet-xem-them:hover {
-    color: var(--cam-dam);
-}
-
 
 /* 11. BẢNG THÔNG TIN CHI TIẾT */
 
