@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hệ thống cửa hàng | Nhà sách Phương Pắc</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Lora:wght@500;700&amp;display=swap">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f5c4d'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' font-weight='700' text-anchor='middle' fill='%23ffffff'%3EP%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="css/bien.css">
+    <link rel="stylesheet" href="css/chung.css">
+    <link rel="stylesheet" href="css/nguoi-4.css">
+  </head>
+  <body class="n4" id="dau">
+    <a class="n4-bo-qua" href="#noi-dung">Đến nội dung chính</a>
+    <div class="thanh-tien-ich">
+      <div class="khung">
+        <ul>
+          <li><a href="tel:19001234"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2"/>
+              </svg>Hotline 1900 1234</a></li>
+          <li><a href="cua-hang.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 22s7-7 7-12a7 7 0 0 0-14 0c0 5 7 12 7 12z"/>
+                <circle cx="12" cy="10" r="2.5"/>
+              </svg>Hệ thống 12 cửa hàng</a></li>
+          <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M1 6h13v10H1zM14 10h4l3 3v3h-7z"/>
+              <circle cx="6" cy="18" r="2"/>
+              <circle cx="17" cy="18" r="2"/>
+            </svg>Miễn phí giao hàng từ 300.000đ</li>
+        </ul>
+        <ul>
+          <li><a class="tam-tat" data-href="tra-cuu-don.html" aria-disabled="true" title="Tính năng đang tạm khóa">Tra cứu đơn hàng</a></li>
+          <li><a href="tro-giup.html">Hỗ trợ</a></li>
+          <li><a class="tam-tat" data-href="dang-nhap.html" aria-disabled="true" title="Tính năng đang tạm khóa">Đăng nhập</a></li>
+          <li><a class="tam-tat" data-href="dang-ky.html" aria-disabled="true" title="Tính năng đang tạm khóa">Đăng ký</a>
+          </li>
+          <li class="chon-ngon-ngu" aria-label="Chọn ngôn ngữ"><a class="tam-tat" data-href="#" aria-current="true" aria-disabled="true" title="Tính năng đang tạm khóa">VI</a><a class="tam-tat" data-href="#" aria-disabled="true" title="Tính năng đang tạm khóa">EN</a></li>
+        </ul>
+      </div>
+    </div>
+    <header class="dau-trang">
+      <div class="khung">
+        <a class="logo" href="so-do-trang.html" aria-label="Nhà sách Phương Pắc">
+          <span class="logo__dau" aria-hidden="true">P</span>
+          <span class="logo__chu">Phương Pắc<small>Nhà sách</small></span>
+        </a>
+        <form class="tim-kiem" role="search" action="so-do-trang.html">
+          <input type="search" name="q" placeholder="Tìm tên sách, tác giả, nhà xuất bản…" aria-label="Tìm sách">
+          <button type="submit"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"/>
+              <path d="m20 20-3.5-3.5"/>
+            </svg>Tìm</button>
+        </form>
+        <nav class="tien-ich-phai" aria-label="Tài khoản và giỏ hàng">
+          <a class="nut-icon tam-tat" data-href="tai-khoan.html" aria-disabled="true" title="Tính năng đang tạm khóa"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="8" r="4"/>
+              <path d="M4 21c0-4 4-6 8-6s8 2 8 6"/>
+            </svg><span><small>Xin chào</small><b>Tài khoản</b></span></a>
+          <a class="nut-icon tam-tat" data-href="gio-hang.html" aria-disabled="true" title="Tính năng đang tạm khóa"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="9" cy="20" r="1.5"/>
+              <circle cx="18" cy="20" r="1.5"/>
+              <path d="M2 3h3l2.5 12h11.5l2-8H6.2"/>
+            </svg><span class="so-dem">3</span><span><small>Giỏ hàng</small><b>335.000đ</b></span></a>
+        </nav>
+      </div>
+    </header>
+    <nav class="menu-chinh" aria-label="Điều hướng chính">
+      <input type="checkbox" id="mo-menu" class="menu-check">
+      <label for="mo-menu" class="lop-phu" aria-hidden="true"></label>
+      <label for="mo-menu" class="nut-menu" aria-label="Mở menu"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 6h18M3 12h18M3 18h18"/>
+        </svg></label>
+      <div class="khung">
+        <ul>
+          <li class="dong-menu"><label for="mo-menu">✕ Đóng menu</label></li>
+          <li class="nut-danh-muc">
+            <a class="tam-tat" data-href="danh-muc.html" aria-disabled="true" title="Tính năng đang tạm khóa"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M3 6h18M3 12h18M3 18h18"/>
+              </svg>Danh mục sách</a>
+            <div class="menu-lon">
+              <div>
+                <h4>Văn học</h4>
+                <ul>
+                  <li><a class="tam-tat" data-href="danh-muc.html" aria-disabled="true" title="Tính năng đang tạm khóa">Tiểu thuyết</a></li>
+                  <li><a class="tam-tat" data-href="danh-muc.html" aria-disabled="true" title="Tính năng đang tạm khóa">Truyện ngắn</a></li>
+                  <li><a class="tam-tat" data-href="danh-muc.html" aria-disabled="true" title="Tính năng đang tạm khóa">Thơ</a></li>
+                  <li><a class="tam-tat" data-href="danh-muc.html" aria-disabled="true" title="Tính năng đang tạm khóa">Văn học kinh điển</a></li>
+                  <li><a class="tam-tat" data-href="danh-muc.html" aria-disabled="true" title="Tính năng đang tạm khóa">Light novel</a></li>
+                </ul>
+              </div>
+              <div>
+                <h4>Kinh tế</h4>
+                <ul>
+                  <li><a class="tam-tat" data-href="danh-muc.html" aria-disabled="true" title="Tính năng đang tạm khóa">Quản trị</a></li>
+                  <li><a class="tam-tat" data-href="danh-muc.html" aria-disabled="true" title="Tính năng đang tạm khóa">Marketing</a></li>
+                  <li><a class="tam-tat" data-href="danh-muc.html" aria-disabled="true" title="Tính năng đang tạm khóa">Khởi nghiệp</a></li>
+                  <li><a class="tam-tat" data-href="danh-muc.html" aria-disabled="true" title="Tính năng đang tạm khóa">Tài chính cá nhân</a></li>
+                  <li><a class="tam-tat" data-href="danh-muc.html" aria-disabled="true" title="Tính năng đang tạm khóa">Đầu tư</a></li>
+                </ul>
+              </div>
+              <div>
+                <h4>Thiếu nhi</h4>
+                <ul>
+                  <li><a class="tam-tat" data-href="danh-muc.html" aria-disabled="true" title="Tính năng đang tạm khóa">Truyện tranh</a></li>
+                  <li><a class="tam-tat" data-href="danh-muc.html" aria-disabled="true" title="Tính năng đang tạm khóa">Kiến thức</a></li>
+                  <li><a class="tam-tat" data-href="danh-muc.html" aria-disabled="true" title="Tính năng đang tạm khóa">Truyện cổ tích</a></li>
+                  <li><a class="tam-tat" data-href="danh-muc.html" aria-disabled="true" title="Tính năng đang tạm khóa">Sách tô màu</a></li>
+                  <li><a class="tam-tat" data-href="danh-muc.html" aria-disabled="true" title="Tính năng đang tạm khóa">Song ngữ</a></li>
+                </ul>
+              </div>
+              <div>
+                <h4>Kỹ năng sống</h4>
+                <ul>
+                  <li><a class="tam-tat" data-href="danh-muc.html" aria-disabled="true" title="Tính năng đang tạm khóa">Tâm lý</a></li>
+                  <li><a class="tam-tat" data-href="danh-muc.html" aria-disabled="true" title="Tính năng đang tạm khóa">Giao tiếp</a></li>
+                  <li><a class="tam-tat" data-href="danh-muc.html" aria-disabled="true" title="Tính năng đang tạm khóa">Tư duy</a></li>
+                  <li><a class="tam-tat" data-href="danh-muc.html" aria-disabled="true" title="Tính năng đang tạm khóa">Nuôi dạy con</a></li>
+                  <li><a class="tam-tat" data-href="danh-muc.html" aria-disabled="true" title="Tính năng đang tạm khóa">Sức khỏe</a></li>
+                </ul>
+              </div>
+            </div>
+          </li>
+          <li><a class="tam-tat" data-href="sach-moi-theo-tuan.html" aria-disabled="true" title="Tính năng đang tạm khóa">Sách mới</a></li>
+          <li><a class="tam-tat" data-href="xep-hang.html" aria-disabled="true" title="Tính năng đang tạm khóa">Bán chạy</a></li>
+          <li class="menu-noi-bat"><a class="tam-tat" data-href="khuyen-mai.html" aria-disabled="true" title="Tính năng đang tạm khóa"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M13 2 4 14h7l-1 8 9-12h-7z"/>
+              </svg>Khuyến mãi</a></li>
+          <li><a class="tam-tat" data-href="danh-muc.html" aria-disabled="true" title="Tính năng đang tạm khóa">Sách ngoại văn</a></li>
+          <li><a class="tam-tat" data-href="chi-tiet-vpp.html" aria-disabled="true" title="Tính năng đang tạm khóa">Văn phòng phẩm</a></li>
+          <li><a href="goc-doc-sach.html">Góc đọc sách</a></li>
+          <li class="dang-chon"><a href="cua-hang.html" aria-current="page">Cửa hàng</a></li>
+        </ul>
+      </div>
+    </nav>
+    <main id="noi-dung" tabindex="-1">
+      <nav class="duong-dan khung" aria-label="Đường dẫn">
+        <ol>
+          <li><a class="tam-tat" data-href="index.html" aria-disabled="true" title="Tính năng đang tạm khóa">Trang chủ</a>
+          </li>
+          <li><span aria-current="page">Hệ thống cửa hàng</span></li>
+        </ol>
+      </nav>
+      <div class="khung n4-trang">
+        <header class="n4-dau-muc">
+          <span class="n4-nhan-cam">12 cửa hàng trên toàn quốc</span>
+          <h1>Hệ thống cửa hàng</h1>
+          <p class="mo-ta">Đặt online, nhận tại cửa hàng gần bạn nhất sau 2 giờ.</p>
+        </header>
+        <div class="luoi-12 n4-cach-duoi">
+          <div class="cot-5">
+            <form class="n4-tim-chi-nhanh" role="search" action="#">
+              <input type="search" placeholder="Tìm theo quận, phường…" aria-label="Tìm cửa hàng">
+              <button type="submit" aria-label="Tìm"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="11" cy="11" r="7"/>
+                  <path d="m20 20-3.5-3.5"/>
+                </svg></button>
+            </form>
+            <div class="n4-ds-chi-nhanh">
+              <a class="n4-the-cn n4-the-cn--chon" href="chi-tiet-cua-hang.html" data-co-so="hd" data-ten="PTIT Hà Đông" data-dia-chi="Số 96A Trần Phú, phường Hà Đông, Hà Nội" data-ban-do="https://maps.google.com/maps?q=H%E1%BB%8Dc%20vi%E1%BB%87n%20C%C3%B4ng%20ngh%E1%BB%87%20B%C6%B0u%20ch%C3%ADnh%20Vi%E1%BB%85n%20th%C3%B4ng%2C%2096A%20Tr%E1%BA%A7n%20Ph%C3%BA%2C%20H%C3%A0%20%C4%90%C3%B4ng%2C%20H%C3%A0%20N%E1%BB%99i&amp;hl=vi&amp;z=16&amp;output=embed" data-chi-duong="https://www.google.com/maps/dir/?api=1&amp;destination=H%E1%BB%8Dc%20vi%E1%BB%87n%20C%C3%B4ng%20ngh%E1%BB%87%20B%C6%B0u%20ch%C3%ADnh%20Vi%E1%BB%85n%20th%C3%B4ng%2C%2096A%20Tr%E1%BA%A7n%20Ph%C3%BA%2C%20H%C3%A0%20%C4%90%C3%B4ng%2C%20H%C3%A0%20N%E1%BB%99i" aria-current="true">
+                <span class="n4-the-cn__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 22s7-7 7-12a7 7 0 0 0-14 0c0 5 7 12 7 12z"/>
+                    <circle cx="12" cy="10" r="2.5"/>
+                  </svg></span>
+                <div><b>PTIT Hà Đông</b>
+                  <p>Số 96A Trần Phú, phường Hà Đông, Hà Nội</p><span class="trang-thai">Cơ sở đào tạo Hà Đông</span>
+                </div>
+              </a>
+              <a class="n4-the-cn" href="chi-tiet-cua-hang.html" data-co-so="cg" data-ten="PTIT Cầu Giấy" data-dia-chi="Số 122 Hoàng Quốc Việt, phường Nghĩa Đô, Hà Nội" data-ban-do="https://maps.google.com/maps?q=H%E1%BB%8Dc%20vi%E1%BB%87n%20C%C3%B4ng%20ngh%E1%BB%87%20B%C6%B0u%20ch%C3%ADnh%20Vi%E1%BB%85n%20th%C3%B4ng%2C%20122%20Ho%C3%A0ng%20Qu%E1%BB%91c%20Vi%E1%BB%87t%2C%20H%C3%A0%20N%E1%BB%99i&amp;hl=vi&amp;z=16&amp;output=embed" data-chi-duong="https://www.google.com/maps/dir/?api=1&amp;destination=H%E1%BB%8Dc%20vi%E1%BB%87n%20C%C3%B4ng%20ngh%E1%BB%87%20B%C6%B0u%20ch%C3%ADnh%20Vi%E1%BB%85n%20th%C3%B4ng%2C%20122%20Ho%C3%A0ng%20Qu%E1%BB%91c%20Vi%E1%BB%87t%2C%20H%C3%A0%20N%E1%BB%99i">
+                <span class="n4-the-cn__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 22s7-7 7-12a7 7 0 0 0-14 0c0 5 7 12 7 12z"/>
+                    <circle cx="12" cy="10" r="2.5"/>
+                  </svg></span>
+                <div><b>PTIT Cầu Giấy</b>
+                  <p>Số 122 Hoàng Quốc Việt, phường Nghĩa Đô, Hà Nội</p><span class="trang-thai">Trụ sở chính</span>
+                </div>
+              </a>
+              <a class="n4-the-cn" href="chi-tiet-cua-hang.html" data-co-so="nt" data-ten="PTIT Ngọc Trục" data-dia-chi="Ngõ 33 Đại Mỗ, phường Dương Nội, Hà Nội" data-ban-do="https://maps.google.com/maps?q=H%E1%BB%8Dc%20vi%E1%BB%87n%20C%C3%B4ng%20ngh%E1%BB%87%20B%C6%B0u%20ch%C3%ADnh%20Vi%E1%BB%85n%20th%C3%B4ng%20c%C6%A1%20s%E1%BB%9F%20Ng%E1%BB%8Dc%20Tr%E1%BB%A5c&amp;hl=vi&amp;z=16&amp;output=embed" data-chi-duong="https://www.google.com/maps/dir/?api=1&amp;destination=H%E1%BB%8Dc%20vi%E1%BB%87n%20C%C3%B4ng%20ngh%E1%BB%87%20B%C6%B0u%20ch%C3%ADnh%20Vi%E1%BB%85n%20th%C3%B4ng%20c%C6%A1%20s%E1%BB%9F%20Ng%E1%BB%8Dc%20Tr%E1%BB%A5c">
+                <span class="n4-the-cn__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 22s7-7 7-12a7 7 0 0 0-14 0c0 5 7 12 7 12z"/>
+                    <circle cx="12" cy="10" r="2.5"/>
+                  </svg></span>
+                <div><b>PTIT Ngọc Trục</b>
+                  <p>Ngõ 33 Đại Mỗ, phường Dương Nội, Hà Nội</p><span class="trang-thai">Cơ sở đào tạo Ngọc Trục</span>
+                </div>
+              </a>
+              <a class="n4-the-cn" href="chi-tiet-cua-hang.html" data-co-so="cd" data-ten="PTIT Cầu Diễn" data-dia-chi="Số 36 Cầu Diễn, phường Phú Diễn, Hà Nội" data-ban-do="https://maps.google.com/maps?q=Tr%C6%B0%E1%BB%9Dng%20Cao%20%C4%91%E1%BA%B3ng%20Th%C3%B4ng%20tin%20v%C3%A0%20Truy%E1%BB%81n%20th%C3%B4ng%2C%2036%20C%E1%BA%A7u%20Di%E1%BB%85n%2C%20H%C3%A0%20N%E1%BB%99i&amp;hl=vi&amp;z=16&amp;output=embed" data-chi-duong="https://www.google.com/maps/dir/?api=1&amp;destination=Tr%C6%B0%E1%BB%9Dng%20Cao%20%C4%91%E1%BA%B3ng%20Th%C3%B4ng%20tin%20v%C3%A0%20Truy%E1%BB%81n%20th%C3%B4ng%2C%2036%20C%E1%BA%A7u%20Di%E1%BB%85n%2C%20H%C3%A0%20N%E1%BB%99i">
+                <span class="n4-the-cn__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 22s7-7 7-12a7 7 0 0 0-14 0c0 5 7 12 7 12z"/>
+                    <circle cx="12" cy="10" r="2.5"/>
+                  </svg></span>
+                <div><b>PTIT Cầu Diễn</b>
+                  <p>Số 36 Cầu Diễn, phường Phú Diễn, Hà Nội</p><span class="trang-thai">Trường Cao đẳng Thông tin và Truyền thông (sáp nhập vào PTIT)</span>
+                </div>
+              </a>
+              <a class="n4-the-cn" href="chi-tiet-cua-hang.html" data-co-so="q1" data-ten="PTIT Quận 1" data-dia-chi="Số 11 Nguyễn Đình Chiểu, phường Sài Gòn, TP.HCM" data-ban-do="https://maps.google.com/maps?q=H%E1%BB%8Dc%20vi%E1%BB%87n%20C%C3%B4ng%20ngh%E1%BB%87%20B%C6%B0u%20ch%C3%ADnh%20Vi%E1%BB%85n%20th%C3%B4ng%20c%C6%A1%20s%E1%BB%9F%20TP.HCM%2C%2011%20Nguy%E1%BB%85n%20%C4%90%C3%ACnh%20Chi%E1%BB%83u&amp;hl=vi&amp;z=16&amp;output=embed" data-chi-duong="https://www.google.com/maps/dir/?api=1&amp;destination=H%E1%BB%8Dc%20vi%E1%BB%87n%20C%C3%B4ng%20ngh%E1%BB%87%20B%C6%B0u%20ch%C3%ADnh%20Vi%E1%BB%85n%20th%C3%B4ng%20c%C6%A1%20s%E1%BB%9F%20TP.HCM%2C%2011%20Nguy%E1%BB%85n%20%C4%90%C3%ACnh%20Chi%E1%BB%83u">
+                <span class="n4-the-cn__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 22s7-7 7-12a7 7 0 0 0-14 0c0 5 7 12 7 12z"/>
+                    <circle cx="12" cy="10" r="2.5"/>
+                  </svg></span>
+                <div><b>PTIT Quận 1</b>
+                  <p>Số 11 Nguyễn Đình Chiểu, phường Sài Gòn, TP.HCM</p><span class="trang-thai">Học viện cơ sở tại TP.HCM</span>
+                </div>
+              </a>
+              <a class="n4-the-cn" href="chi-tiet-cua-hang.html" data-co-so="td" data-ten="PTIT Thủ Đức" data-dia-chi="Số 97 Man Thiện, phường Tăng Nhơn Phú, TP.HCM" data-ban-do="https://maps.google.com/maps?q=H%E1%BB%8Dc%20vi%E1%BB%87n%20C%C3%B4ng%20ngh%E1%BB%87%20B%C6%B0u%20ch%C3%ADnh%20Vi%E1%BB%85n%20th%C3%B4ng%2C%2097%20Man%20Thi%E1%BB%87n%2C%20Th%E1%BB%A7%20%C4%90%E1%BB%A9c%2C%20TP.HCM&amp;hl=vi&amp;z=16&amp;output=embed" data-chi-duong="https://www.google.com/maps/dir/?api=1&amp;destination=H%E1%BB%8Dc%20vi%E1%BB%87n%20C%C3%B4ng%20ngh%E1%BB%87%20B%C6%B0u%20ch%C3%ADnh%20Vi%E1%BB%85n%20th%C3%B4ng%2C%2097%20Man%20Thi%E1%BB%87n%2C%20Th%E1%BB%A7%20%C4%90%E1%BB%A9c%2C%20TP.HCM">
+                <span class="n4-the-cn__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 22s7-7 7-12a7 7 0 0 0-14 0c0 5 7 12 7 12z"/>
+                    <circle cx="12" cy="10" r="2.5"/>
+                  </svg></span>
+                <div><b>PTIT Thủ Đức</b>
+                  <p>Số 97 Man Thiện, phường Tăng Nhơn Phú, TP.HCM</p><span class="trang-thai">Cơ sở đào tạo tại TP.HCM</span>
+                </div>
+              </a>
+            </div>
+          </div>
+          <div class="cot-7">
+            <div class="n4-ban-do" aria-label="Bản đồ các cơ sở Học viện Công nghệ Bưu chính Viễn thông (PTIT)">
+              <iframe id="ban-do-co-so" class="n4-ban-do-google" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen src="https://maps.google.com/maps?q=H%E1%BB%8Dc%20vi%E1%BB%87n%20C%C3%B4ng%20ngh%E1%BB%87%20B%C6%B0u%20ch%C3%ADnh%20Vi%E1%BB%85n%20th%C3%B4ng%2C%2096A%20Tr%E1%BA%A7n%20Ph%C3%BA%2C%20H%C3%A0%20%C4%90%C3%B4ng%2C%20H%C3%A0%20N%E1%BB%99i&amp;hl=vi&amp;z=16&amp;output=embed" title="Bản đồ Học viện Công nghệ Bưu chính Viễn thông (PTIT), Hà Đông, Hà Nội"></iframe>
+              <div class="n4-ban-do__popup">
+                <b id="popup-ten">PTIT Hà Đông</b>
+                <p id="popup-dia-chi">Số 96A Trần Phú, phường Hà Đông, Hà Nội</p>
+                <a id="popup-chi-duong" href="https://www.google.com/maps/dir/?api=1&amp;destination=H%E1%BB%8Dc%20vi%E1%BB%87n%20C%C3%B4ng%20ngh%E1%BB%87%20B%C6%B0u%20ch%C3%ADnh%20Vi%E1%BB%85n%20th%C3%B4ng%2C%2096A%20Tr%E1%BA%A7n%20Ph%C3%BA%2C%20H%C3%A0%20%C4%90%C3%B4ng%2C%20H%C3%A0%20N%E1%BB%99i" target="_blank" rel="noopener noreferrer">Chỉ đường →</a>
+                <a class="n4-ban-do__chi-tiet" href="chi-tiet-cua-hang.html">Xem chi tiết</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="luoi-12">
+          <section class="cot-7" aria-labelledby="ch-faq">
+            <h2 class="n4-td-muc" id="ch-faq">Câu hỏi thường gặp</h2>
+            <div class="n4-faq">
+              <details open="">
+                <summary>Bao lâu tôi nhận được sách?</summary>
+                <p>Nội thành Hà Nội và TP.HCM nhận trong 2 giờ với gói siêu tốc, các tỉnh khác 2 – 4 ngày.</p>
+              </details>
+              <details>
+                <summary>Tôi đổi trả sách như thế nào?</summary>
+                <p>Trong 7 ngày kể từ ngày nhận hàng, sách còn nguyên tem và chưa sử dụng được đổi miễn phí tại cửa hàng hoặc gửi bưu điện.</p>
+              </details>
+              <details>
+                <summary>Có xuất hóa đơn công ty không?</summary>
+                <p>Có. Bạn chọn xuất hóa đơn VAT khi thanh toán hoặc nhắn mã đơn qua hotline 1900 1234.</p>
+              </details>
+              <details>
+                <summary>Tôi có thể đặt trước rồi ghé cửa hàng lấy không?</summary>
+                <p>Được, Phương Pắc giữ sách miễn phí 48 giờ tại chi nhánh bạn chọn.</p>
+              </details>
+            </div>
+          </section>
+          <section class="cot-5 the-trang" aria-labelledby="ch-gui-tin">
+            <h2 class="n4-td-phu" id="ch-gui-tin">Gửi lời nhắn</h2>
+            <p class="n4-ghi-chu">Chúng tôi trả lời trong vòng 24 giờ làm việc.</p>
+            <form class="n4-form" action="#">
+              <div class="n4-form-2">
+                <div>
+                  <label class="nhan-o" for="ch-ten">Họ và tên</label>
+                  <input class="o-nhap" id="ch-ten" type="text">
+                </div>
+                <div>
+                  <label class="nhan-o" for="ch-email">Email</label>
+                  <input class="o-nhap" id="ch-email" type="email">
+                </div>
+              </div>
+              <div>
+                <label class="nhan-o" for="ch-chu-de">Chủ đề</label>
+                <select class="o-nhap" id="ch-chu-de">
+                  <option>Đơn hàng</option>
+                  <option>Hỏi sách tại chi nhánh</option>
+                  <option>Góp ý dịch vụ</option>
+                </select>
+              </div>
+              <div>
+                <label class="nhan-o" for="ch-nd">Nội dung</label>
+                <textarea class="o-nhap" id="ch-nd"></textarea>
+              </div>
+              <div>
+                <button class="nut nut--chinh" type="submit"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="3" y="5" width="18" height="14" rx="2"/>
+                    <path d="m3 7 9 6 9-6"/>
+                  </svg>Gửi lời nhắn</button>
+              </div>
+            </form>
+          </section>
+        </div>
+      </div>
+    </main>
+    <footer class="chan-trang">
+      <div class="khung chan-trang__tren">
+        <div class="chan-trang__gioi-thieu">
+          <a class="logo" href="so-do-trang.html">
+            <span class="logo__dau" aria-hidden="true">P</span>
+            <span class="logo__chu">Phương Pắc<small>Nhà sách</small></span>
+          </a>
+          <p>Hơn 60.000 đầu sách tiếng Việt và ngoại văn, giao nhanh toàn quốc, đổi trả trong 7 ngày.</p>
+          <ul class="lien-he-nhanh">
+            <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 22s7-7 7-12a7 7 0 0 0-14 0c0 5 7 12 7 12z"/>
+                <circle cx="12" cy="10" r="2.5"/>
+              </svg><span>122 Trần Phú, Hà Đông, Hà Nội</span></li>
+            <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2"/>
+              </svg><span>1900 1234 (8:00 – 21:30)</span></li>
+            <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2"/>
+                <path d="m3 7 9 6 9-6"/>
+              </svg><span>hotro@phuongpac.vn</span></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Về Phương Pắc</h4>
+          <ul>
+            <li><a class="tam-tat" data-href="gioi-thieu.html" aria-disabled="true" title="Tính năng đang tạm khóa">Giới thiệu</a></li>
+            <li><a class="tam-tat" data-href="tuyen-dung.html" aria-disabled="true" title="Tính năng đang tạm khóa">Tuyển dụng</a></li>
+            <li><a href="cua-hang.html">Hệ thống cửa hàng</a></li>
+            <li><a class="tam-tat" data-href="hoi-sach.html" aria-disabled="true" title="Tính năng đang tạm khóa">Hội sách</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Hỗ trợ khách hàng</h4>
+          <ul>
+            <li><a href="tro-giup.html">Trung tâm trợ giúp</a></li>
+            <li><a href="chinh-sach.html">Chính sách đổi trả</a></li>
+            <li><a class="tam-tat" data-href="tra-cuu-don.html" aria-disabled="true" title="Tính năng đang tạm khóa">Tra cứu đơn hàng</a></li>
+            <li><a href="lien-he.html">Liên hệ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Khám phá</h4>
+          <ul>
+            <li><a href="goc-doc-sach.html">Góc đọc sách</a></li>
+            <li><a href="lich-su-kien.html">Lịch sự kiện</a></li>
+            <li><a href="cau-lac-bo.html">Câu lạc bộ đọc sách</a></li>
+            <li><a class="tam-tat" data-href="the-qua-tang.html" aria-disabled="true" title="Tính năng đang tạm khóa">Thẻ quà tặng</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Thanh toán</h4>
+          <div class="thanh-toan-icon">
+            <span>COD</span><span>VISA</span><span>MoMo</span><span>VNPay</span><span>ZaloPay</span></div>
+        </div>
+      </div>
+      <div class="chan-trang__duoi">
+        <div class="khung">
+          <p>© 2026 Nhà sách Phương Pắc. Bài tập lớn môn Thiết kế Web cơ bản, PTIT.</p>
+          <ul>
+            <li><a href="so-do-trang.html">Sơ đồ trang</a></li>
+            <li><a href="chinh-sach.html">Chính sách</a></li>
+            <li><a href="lien-he.html">Liên hệ</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+    <a class="len-dau" href="#dau" aria-label="Về đầu trang"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 19V5M6 11l6-6 6 6"/>
+      </svg></a>
+    <script>
+    // Bấm thẻ cơ sở PTIT: đổi viền thẻ đang chọn, đổi bản đồ Google Maps và thẻ thông tin góc dưới trái
+    const banDo = document.getElementById("ban-do-co-so");
+    document.querySelectorAll(".n4-ds-chi-nhanh .n4-the-cn").forEach((the) => the.addEventListener("click", (e) => {
+      e.preventDefault();
+      document.querySelectorAll(".n4-ds-chi-nhanh .n4-the-cn").forEach((t) => { t.classList.remove("n4-the-cn--chon"); t.removeAttribute("aria-current"); });
+      the.classList.add("n4-the-cn--chon");
+      the.setAttribute("aria-current", "true");
+      banDo.src = the.dataset.banDo;
+      banDo.title = "Bản đồ " + the.dataset.ten + ", " + the.dataset.diaChi;
+      document.getElementById("popup-ten").textContent = the.dataset.ten;
+      document.getElementById("popup-dia-chi").textContent = the.dataset.diaChi;
+      document.getElementById("popup-chi-duong").href = the.dataset.chiDuong;
+    }));
+    </script>
+    </body>
+  </html>
