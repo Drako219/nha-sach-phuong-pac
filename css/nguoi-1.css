@@ -825,3 +825,269 @@
         right: auto;
     }
 }
+
+/* Bảng xếp hạng */
+
+.buc{
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 24px;
+    margin: 8px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.bac{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    width: 220px;
+    text-align: center;
+}
+
+.bac .bia{
+    width: 110px;
+    margin-bottom: 10px;
+}
+
+.bac--1 .bia{
+    width: 130px;
+}
+
+.bac > b{
+    font-size: 15px;
+}
+
+.bac > span{
+    color: var(--chu-phu);
+    font-size: 13px;
+}
+
+.bac__de{
+    display: grid;
+    place-items: center;
+    width: 100%;
+    margin-top: 10px;
+    border-radius: 12px 12px 0 0;
+    color: var(--trang);
+    font-family: var(--font-tieu-de);
+    font-size: 44px;
+    font-weight: 700;
+}
+
+.bac--1 .bac__de{
+    height: 160px;
+    background: linear-gradient(180deg, var(--vang), #d99a24);
+}
+
+.bac--2 .bac__de{
+    height: 120px;
+    background: linear-gradient(180deg, #b9c4c7, #8d9a9e);
+}
+
+.bac--3 .bac__de{
+    height: 90px;
+    background: linear-gradient(180deg, #e0a37a, #b8743f);
+}
+
+.bac--1{
+    order: 2;
+}
+
+.bac--2{
+    order: 1;
+}
+
+.bac--3{
+    order: 3;
+}
+
+.bang-xh{
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--trang);
+    border: 1px solid var(--vien);
+}
+
+.bang-xh th{
+    position: sticky;
+    top: 54px;
+    z-index: 1;
+    padding: 12px 16px;
+    background-color: var(--trang);
+    border-bottom: 2px solid var(--vien);
+    font-size: 13px;
+    text-align: left;
+    color: var(--chu-phu);
+}
+
+.bang-xh td{
+    padding: 10px 16px;
+    border-bottom: 1px solid var(--vien);
+    font-size: 14px;
+}
+
+.bang-xh tbody{
+    display: none;
+    scroll-margin-top: 120px;
+    counter-reset: hang;
+}
+
+.bang-xh tbody tr{
+    counter-increment: hang;
+}
+
+.bang-xh tbody tr:nth-child(even){
+    background-color: #faf7f2;
+}
+
+.bang-xh tbody tr:hover{
+    background-color: var(--xanh-nhat);
+}
+
+.o-hang::before{
+    content: counter(hang, decimal-leading-zero);
+    font-family: var(--font-tieu-de);
+    font-size: 22px;
+    font-weight: 700;
+    color: #b4aca0;
+}
+
+.bang-xh tbody tr:nth-child(-n+3) .o-hang::before{
+    color: var(--cam);
+}
+
+.o-sach{
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.o-sach .bia{
+    width: 44px;
+    flex-shrink: 0;
+}
+
+.o-sach__chu b{
+    display: block;
+}
+
+.o-sach__chu span{
+    font-size: 13px;
+    color: var(--chu-phu);
+}
+
+.len{
+    color: #1f8a4c;
+    font-weight: 700;
+}
+
+.xuong{
+    color: #c62828;
+    font-weight: 700;
+}
+
+.giu{
+    color: var(--chu-phu);
+}
+
+.bang-xh tbody:target{
+    display: table-row-group;
+}
+
+main:not(:has(.bang-xh tbody:target)) #bxh-tuan{
+    display: table-row-group;
+}
+
+main:not(:has(.bang-xh tbody:target)) .chon-ky a[href="#bxh-tuan"],
+main:has(#bxh-tuan:target) .chon-ky a[href="#bxh-tuan"],
+main:has(#bxh-thang:target) .chon-ky a[href="#bxh-thang"],
+main:has(#bxh-nam:target) .chon-ky a[href="#bxh-nam"]{
+    background-color: var(--chu);
+    border-color: var(--chu);
+    color: var(--trang);
+}
+
+.phan-trang{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    padding-bottom: 48px;
+}
+
+.phan-trang a{
+    display: grid;
+    place-items: center;
+    min-width: 44px;
+    height: 44px;
+    padding: 0 14px;
+    border: 1px solid var(--vien);
+    border-radius: 12px;
+    background-color: var(--trang);
+    font-weight: 600;
+}
+
+.phan-trang a:hover{
+    border-color: var(--xanh);
+    color: var(--xanh);
+}
+
+.phan-trang [aria-current]{
+    background-color: var(--xanh);
+    border-color: var(--xanh);
+    color: var(--trang);
+}
+
+.phan-trang span{
+    color: var(--chu-phu);
+}
+
+@media (max-width: 800px){
+    .tieu-de-trang .tieu-de-muc{
+        flex-wrap: wrap;
+        align-items: center;
+    }
+
+    .buc{
+        gap: 8px;
+    }
+
+    .bac{
+        width: 31%;
+    }
+
+    .bac .bia, .bac--1 .bia{
+        width: 70px;
+    }
+
+    .bac > b{
+        font-size: 13px;
+    }
+
+    .bac__de{
+        font-size: 32px;
+    }
+
+    .bang-cuon{
+        overflow-x: auto;
+    }
+
+    .bang-xh{
+        min-width: 560px;
+    }
+
+    .bang-xh th{
+        position: static;
+    }
+
+    .bang-xh :is(th, td):nth-child(3){
+        display: none;
+    }
+
+    .phan-trang{
+        flex-wrap: wrap;
+    }
+}
