@@ -1,6 +1,6 @@
 # Nguồn ảnh minh họa và ảnh tác giả
 
-Tất cả ảnh lấy từ Wikimedia Commons, có giấy phép tự do hoặc thuộc phạm vi công cộng. Ảnh dùng cho bài tập học tập môn Thiết kế Web cơ bản.
+Ảnh minh họa và ảnh tác giả lấy từ Wikimedia Commons, có giấy phép tự do hoặc thuộc phạm vi công cộng. Ảnh thể loại và ảnh sổ tay lấy từ Pexels. Ảnh dùng cho bài tập học tập môn Thiết kế Web cơ bản.
 
 Ngày lấy tất cả ảnh: 26/12/2026.
 
@@ -54,3 +54,44 @@ Tất cả ảnh được cắt khung, thu nhỏ và nén JPEG, không chỉnh m
 | nen-gt | 1600x700 |
 | hieu-sach | 800x800 |
 | tg-* | 300x300 |
+
+## Ảnh thể loại văn học và ảnh sổ tay (Pexels)
+
+Tất cả ảnh lấy từ Pexels, theo Pexels License: được dùng miễn phí, được cắt sửa, không bắt buộc ghi tên tác giả. Ảnh dùng cho bài tập học tập môn Thiết kế Web cơ bản.
+
+Ngày lấy tất cả ảnh: 26/12/2026.
+
+### Ảnh thể loại văn học
+
+| File | Mô tả | Tác giả | Giấy phép | Trang nguồn |
+|---|---|---|---|---|
+| tl-tieu-thuyet.jpg | Quyển sách mở trên nền tối | Roman Stavila | Pexels License | https://www.pexels.com/photo/open-pages-of-book-27117284/ |
+| tl-truyen-ngan.jpg | Trang sách và lá khô cạnh máy chữ | Wallace Chuck | Pexels License | https://www.pexels.com/photo/dry-leaf-on-book-3113533/ |
+| tl-tho.jpg | Khung hoa khô và dòng chữ tiếng Việt | Cường La | Pexels License | https://www.pexels.com/photo/framed-pressed-flowers-with-artistic-note-35339799/ |
+| tl-kinh-dien.jpg | Gáy sách bìa da cũ | Mikhail Nilov | Pexels License | https://www.pexels.com/photo/close-up-photo-of-books-8391472/ |
+| tl-light-novel.jpg | Hoa anh đào và đèn đường buổi tối | 余鑫磊 | Pexels License | https://www.pexels.com/photo/serene-cherry-blossoms-illuminated-by-street-lamp-31133722/ |
+
+### Ảnh sổ tay
+
+| File | Mô tả | Tác giả | Giấy phép | Trang nguồn |
+|---|---|---|---|---|
+| vpp-so-tay-1.jpg | Mặt trước sổ bìa xanh | MART PRODUCTION | Pexels License | https://www.pexels.com/photo/a-person-holding-a-notebook-7718864/ |
+| vpp-so-tay-2.jpg | Góc bìa và dây chun | MART PRODUCTION | Pexels License | https://www.pexels.com/photo/blue-notebook-on-yellow-surface-7718664/ |
+| vpp-so-tay-3.jpg | Ruột giấy kẻ ngang và bút | Taiye Salawu | Pexels License | https://www.pexels.com/photo/open-notebook-with-pen-in-natural-light-36598331/ |
+
+Ảnh sổ chỉ để minh họa, sổ trong ảnh không phải sản phẩm thật của Phương Pắc.
+
+### Giấy phép
+
+- Pexels License: https://www.pexels.com/license/
+
+### Xử lý ảnh
+
+Ảnh được cắt khung, thu nhỏ và nén JPEG, không chỉnh màu hay sửa nội dung. Tất cả lấy từ bản thu nhỏ rộng 1600 đến 3000px do Pexels tạo sẵn.
+
+| File | Kích thước |
+|---|---|
+| tl-tieu-thuyet | 1200x800 |
+| tl-truyen-ngan, tl-tho, tl-kinh-dien, tl-light-novel | 900x600 |
+| vpp-so-tay-1 | 800x1200 |
+| vpp-so-tay-2, vpp-so-tay-3 | 600x900 |

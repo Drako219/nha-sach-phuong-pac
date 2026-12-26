@@ -250,16 +250,6 @@
   align-content: start;
 }
 
-/* Thanh menu: chỉ tab đang chọn có chữ vàng, "Khuyến mãi" giữ màu chữ thường */
-.n4 .menu-chinh ul > li.menu-noi-bat > a {
-  color: var(--chu);
-}
-.n4 .menu-chinh ul > li.dang-chon > a {
-  color: var(--vang);
-  background: transparent;
-  box-shadow: none;
-}
-
 /* =========================================================
    2. TỪNG TRANG
    ========================================================= */
