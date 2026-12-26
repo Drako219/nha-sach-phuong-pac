@@ -1,8 +1,8 @@
 const o = document.querySelectorAll(".dem-nguoc span");
-const het = new Date();
-het.setHours(24,0,0,0);
 
 function dem(){
+  const het = new Date();
+  het.setHours(24,0,0,0);
   const giay = Math.floor((het - new Date()) / 1000);
   const h = Math.floor(giay/3600);
   const p = Math.floor((giay%3600)/60);
