@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-<!-- Page template: copy to page-name.html, then update <title>, the css/nguoi-X.css link, the breadcrumb, and add class "dang-chon" to this page's menu item -->
 <html lang="vi">
 <head>
   <meta charset="UTF-8">
@@ -68,12 +67,14 @@
 
 <main>
     <!-- 1. BREADCRUMB -->
-  <nav class="duong-dan khung" aria-label="Bạn đang ở đây">
+  <nav class="duong-dan khung">
     <ol>
       <li><a href="index.html">Trang chủ</a></li>
-      <li><span aria-current="page">Gợi ý sách cho bạn</span></li>
+      <li><span>Gợi ý sách cho bạn</span></li>
     </ol>
   </nav>
+
+  <h1 class="khung goi-y-tieu-de">Gợi ý sách cho bạn</h1>
 
   <!-- 2. CÂU HỎI VÀ KẾT QUẢ -->
   <div class="khung muc goi-y">
@@ -183,14 +184,32 @@
         </fieldset>
       </div>
     </form>
+
     <aside class="goi-y-ket-qua" id="ket-qua">
       <span>KẾT QUẢ PHÙ HỢP VỚI BẠN</span>
       <h2>Bạn là “Người tìm bình yên”</h2>
       <p>Gợi ý 3 cuốn hợp với bạn:</p>
       <div class="goi-y-sach">
-        <a href="chi-tiet-sach.html"><div class="bia bia--4"><span class="bia__ten">Cây Cam Ngọt Của Tôi</span><span class="bia__tg">José Mauro de Vasconcelos</span></div></a>
-        <a href="chi-tiet-sach.html"><div class="bia bia--10"><span class="bia__ten">Hoàng Tử Bé</span><span class="bia__tg">Antoine de Saint-Exupéry</span></div></a>
-        <a href="chi-tiet-sach.html"><div class="bia bia--6"><span class="bia__ten">Tôi Thấy Hoa Vàng Trên Cỏ Xanh</span><span class="bia__tg">Nguyễn Nhật Ánh</span></div></a>
+        <a href="chi-tiet-sach.html">
+          <div class="bia bia--4">
+            <span class="bia__ten">Cây Cam Ngọt Của Tôi</span>
+            <span class="bia__tg">José Mauro de Vasconcelos</span>
+          </div>
+        </a>
+
+        <a href="chi-tiet-sach.html">
+          <div class="bia bia--10">
+            <span class="bia__ten">Hoàng Tử Bé</span>
+            <span class="bia__tg">Antoine de Saint-Exupéry</span>
+          </div>
+        </a>
+
+        <a href="chi-tiet-sach.html">
+          <div class="bia bia--6">
+            <span class="bia__ten">Tôi Thấy Hoa Vàng Trên Cỏ Xanh</span>
+            <span class="bia__tg">Nguyễn Nhật Ánh</span>
+          </div>
+        </a>
       </div>
     </aside>
   </div>

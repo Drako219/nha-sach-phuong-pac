@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-<!-- Page template: copy to page-name.html, then update <title>, the css/nguoi-X.css link, the breadcrumb, and add class "dang-chon" to this page's menu item -->
 <html lang="vi">
 <head>
   <meta charset="UTF-8">
@@ -68,13 +67,12 @@
 
 <main>
   <!-- 1. BREADCRUMB -->
-  <nav class="duong-dan khung" aria-label="Bạn đang ở đây">
+  <nav class="duong-dan khung">
     <ol>
       <li><a href="index.html">Trang chủ</a></li>
-      <li><a href="danh-muc.html">Danh mục sách</a></li>
       <li><a href="danh-muc.html">Sách Tiếng Việt</a></li>
       <li><a href="van-hoc.html">Văn học</a></li>
-      <li><span aria-current="page">Tiểu thuyết</span></li>
+      <li><span>Tiểu thuyết</span></li>
     </ol>
   </nav>
   
@@ -89,7 +87,7 @@
       </p>
     </div>
 
-    <div class="banner-danh-muc__bia" aria-label="Sách tiêu biểu">
+    <div class="banner-danh-muc__bia">
       <div class="bia bia--3 bia--nho">
         <span class="bia__ten">Rừng Na Uy</span>
         <span class="bia__tg">Haruki Murakami</span>
@@ -109,16 +107,16 @@
   </section>
 
   <!-- 3. BỐ CỤC SIDEBAR VÀ DANH SÁCH SÁCH -->
-  <section class="khung muc danh-muc-bo-cuc" aria-label="Danh mục và danh sách tiểu thuyết">
+  <section class="khung muc danh-muc-bo-cuc">
 
     <!-- 3.1. KHU VỰC SIDEBAR BỘ LỌC -->
-    <aside class="danh-muc-bo-loc" aria-label="Bộ lọc tìm kiếm">
+    <aside class="danh-muc-bo-loc">
 
       <!-- Điều hướng danh mục văn học -->
       <div class="bo-loc-nhom">
         <h2>Văn học</h2>
 
-        <nav aria-label="Danh mục văn học">
+        <nav>
           <ul class="danh-muc-list">
             <li>
               <a href="danh-muc.html">
@@ -128,7 +126,7 @@
             </li>
 
             <li>
-              <a href="danh-muc.html" aria-current="page">
+              <a href="danh-muc.html">
                 Tiểu thuyết
                 <span class="so-luong">96</span>
               </a>
@@ -178,11 +176,11 @@
         </label>
 
         <label>
-          <input type="checkbox" name="gia" value="50-100" checked>50.000đ – 100.000đ
+          <input type="checkbox" name="gia" value="50-100" checked>50.000đ - 100.000đ
         </label>
 
         <label>
-          <input type="checkbox" name="gia" value="100-200">100.000đ – 200.000đ
+          <input type="checkbox" name="gia" value="100-200">100.000đ - 200.000đ
         </label>
 
         <label>
@@ -190,9 +188,9 @@
         </label>
 
         <div class="bo-loc-khoang-gia">
-          <input type="number" name="gia-tu" placeholder="Từ" min="0" aria-label="Giá thấp nhất">
-          <span aria-hidden="true">–</span>
-          <input type="number" name="gia-den" placeholder="Đến" min="0" aria-label="Giá cao nhất">
+          <input type="number" name="gia-tu" placeholder="Từ" min="0">
+          <span>-</span>
+          <input type="number" name="gia-den" placeholder="Đến" min="0">
         </div>
 
       </div>
@@ -269,15 +267,15 @@
 
 
       <!-- BỘ LỌC ĐANG ÁP DỤNG -->
-      <div class="bo-loc-da-chon" aria-label="Bộ lọc đang áp dụng">
+      <div class="bo-loc-da-chon">
         <a href="danh-muc.html" class="bo-loc-the">
-          50.000đ – 100.000đ
-          <span aria-hidden="true">✕</span>
+          50.000đ - 100.000đ
+          <span>✕</span>
         </a>
 
         <a href="danh-muc.html" class="bo-loc-the">
           NXB Trẻ
-          <span aria-hidden="true">✕</span>
+          <span>✕</span>
         </a>
 
         <a href="danh-muc.html" class="xoa-bo-loc">
@@ -285,15 +283,13 @@
         </a>
       </div>
 
-
       <!-- DANH SÁCH SẢN PHẨM -->
       <ul class="luoi-sach luoi-sach--4">
 
-        <!-- SẢN PHẨM 01 -->
         <li class="the-sach">
-          <a href="chi-tiet-sach.html" class="the-sach__anh" aria-label="Xem Tôi Thấy Hoa Vàng Trên Cỏ Xanh">
+          <a href="chi-tiet-sach.html" class="the-sach__anh">
             <span class="nhan-giam">-26%</span>
-            <div class="bia bia--6" aria-hidden="true">
+            <div class="bia bia--6">
               <span class="bia__ten">Tôi Thấy Hoa Vàng Trên Cỏ Xanh</span>
               <span class="bia__tg">Nguyễn Nhật Ánh</span>
             </div>
@@ -312,17 +308,16 @@
             <del>125.000đ</del>
           </div>
 
-          <div class="sao" aria-label="5 trên 5 sao, 2103 đánh giá">
+          <div class="sao">
             ★★★★★
             <span>(2.103)</span>
           </div>
         </li>
 
-        <!-- SẢN PHẨM 02 -->
         <li class="the-sach">
-          <a href="chi-tiet-sach.html" class="the-sach__anh" aria-label="Xem Mắt Biếc">
+          <a href="chi-tiet-sach.html" class="the-sach__anh">
             <span class="nhan-giam">-20%</span>
-            <div class="bia bia--8" aria-hidden="true">
+            <div class="bia bia--8">
               <span class="bia__ten">Mắt Biếc</span>
               <span class="bia__tg">Nguyễn Nhật Ánh</span>
             </div>
@@ -341,17 +336,16 @@
             <del>110.000đ</del>
           </div>
 
-          <div class="sao" aria-label="5 trên 5 sao, 1877 đánh giá">
+          <div class="sao">
             ★★★★★
             <span>(1.877)</span>
           </div>
         </li>
 
-        <!-- SẢN PHẨM 03 -->
         <li class="the-sach">
-          <a href="chi-tiet-sach.html" class="the-sach__anh" aria-label="Xem Nhà Giả Kim">
+          <a href="chi-tiet-sach.html" class="the-sach__anh">
             <span class="nhan-giam">-25%</span>
-            <div class="bia bia--1" aria-hidden="true">
+            <div class="bia bia--1">
               <span class="bia__ten">Nhà Giả Kim</span>
               <span class="bia__tg">Paulo Coelho</span>
             </div>
@@ -370,17 +364,16 @@
             <del>79.000đ</del>
           </div>
 
-          <div class="sao" aria-label="5 trên 5 sao, 1284 đánh giá">
+          <div class="sao">
             ★★★★★
             <span>(1.284)</span>
           </div>
         </li>
 
-        <!-- SẢN PHẨM 04 -->
         <li class="the-sach">
-          <a href="chi-tiet-sach.html" class="the-sach__anh" aria-label="Xem Cây Cam Ngọt Của Tôi">
+          <a href="chi-tiet-sach.html" class="the-sach__anh">
             <span class="nhan-giam">-25%</span>
-            <div class="bia bia--4" aria-hidden="true">
+            <div class="bia bia--4">
               <span class="bia__ten">Cây Cam Ngọt Của Tôi</span>
               <span class="bia__tg">José Mauro de Vasconcelos</span>
             </div>
@@ -399,17 +392,16 @@
             <del>108.000đ</del>
           </div>
 
-          <div class="sao" aria-label="5 trên 5 sao, 956 đánh giá">
+          <div class="sao">
             ★★★★★
             <span>(956)</span>
           </div>
         </li>
 
-        <!-- SẢN PHẨM 05 -->
         <li class="the-sach">
-          <a href="chi-tiet-sach.html" class="the-sach__anh" aria-label="Xem Rừng Na Uy">
+          <a href="chi-tiet-sach.html" class="the-sach__anh">
             <span class="nhan-giam">-19%</span>
-            <div class="bia bia--9" aria-hidden="true">
+            <div class="bia bia--9">
               <span class="bia__ten">Rừng Na Uy</span>
               <span class="bia__tg">Haruki Murakami</span>
             </div>
@@ -428,18 +420,16 @@
             <del>145.000đ</del>
           </div>
 
-          <div class="sao" aria-label="5 trên 5 sao, 833 đánh giá">
+          <div class="sao">
             ★★★★★
             <span>(833)</span>
           </div>
         </li>
 
-
-        <!-- SẢN PHẨM 06 -->
         <li class="the-sach">
-          <a href="chi-tiet-sach.html" class="the-sach__anh" aria-label="Xem Tuổi Trẻ Đáng Giá Bao Nhiêu">
+          <a href="chi-tiet-sach.html" class="the-sach__anh">
             <span class="nhan-giam">-20%</span>
-            <div class="bia bia--11" aria-hidden="true">
+            <div class="bia bia--11">
               <span class="bia__ten">Tuổi Trẻ Đáng Giá Bao Nhiêu</span>
               <span class="bia__tg">Rosie Nguyễn</span>
             </div>
@@ -458,18 +448,16 @@
             <del>90.000đ</del>
           </div>
 
-          <div class="sao" aria-label="5 trên 5 sao, 2245 đánh giá">
+          <div class="sao">
             ★★★★★
             <span>(2.245)</span>
           </div>
         </li>
 
-
-        <!-- SẢN PHẨM 07 -->
         <li class="the-sach">
-          <a href="chi-tiet-sach.html" class="the-sach__anh" aria-label="Xem Số Đỏ">
+          <a href="chi-tiet-sach.html" class="the-sach__anh">
             <span class="nhan-giam">-20%</span>
-            <div class="bia bia--15" aria-hidden="true">
+            <div class="bia bia--15">
               <span class="bia__ten">Số Đỏ</span>
               <span class="bia__tg">Vũ Trọng Phụng</span>
             </div>
@@ -488,18 +476,16 @@
               <del>70.000đ</del>
           </div>
 
-          <div class="sao" aria-label="5 trên 5 sao, 402 đánh giá">
+          <div class="sao">
             ★★★★★
             <span>(402)</span>
           </div>
         </li>
 
-
-        <!-- SẢN PHẨM 08 -->
         <li class="the-sach">
-          <a href="chi-tiet-sach.html" class="the-sach__anh" aria-label="Xem Tắt Đèn">
+          <a href="chi-tiet-sach.html" class="the-sach__anh">
             <span class="nhan-giam">-24%</span>
-            <div class="bia bia--13" aria-hidden="true">
+            <div class="bia bia--13">
               <span class="bia__ten">Tắt Đèn</span>
               <span class="bia__tg">Ngô Tất Tố</span>
             </div>
@@ -518,17 +504,16 @@
             <del>55.000đ</del>
           </div>
 
-          <div class="sao" aria-label="5 trên 5 sao, 311 đánh giá">
+          <div class="sao">
             ★★★★★
             <span>(311)</span>
           </div>
         </li>
 
-        <!-- SẢN PHẨM 09 -->
         <li class="the-sach">
-          <a href="chi-tiet-sach.html" class="the-sach__anh" aria-label="Xem Hoàng Tử Bé">
+          <a href="chi-tiet-sach.html" class="the-sach__anh">
             <span class="nhan-giam">-25%</span>
-            <div class="bia bia--10" aria-hidden="true">
+            <div class="bia bia--10">
               <span class="bia__ten">Hoàng Tử Bé</span>
               <span class="bia__tg">Antoine de Saint-Exupéry</span>
             </div>
@@ -547,17 +532,16 @@
             <del>60.000đ</del>
           </div>
 
-          <div class="sao" aria-label="5 trên 5 sao, 772 đánh giá">
+          <div class="sao">
             ★★★★★
             <span>(772)</span>
           </div>
         </li>
 
-        <!-- SẢN PHẨM 10 -->
         <li class="the-sach">
-          <a href="chi-tiet-sach.html" class="the-sach__anh" aria-label="Xem Đắc Nhân Tâm">
+          <a href="chi-tiet-sach.html" class="the-sach__anh">
             <span class="nhan-giam">-21%</span>
-            <div class="bia bia--2" aria-hidden="true">
+            <div class="bia bia--2">
               <span class="bia__ten">Đắc Nhân Tâm</span>
               <span class="bia__tg">Dale Carnegie</span>
             </div>
@@ -576,17 +560,16 @@
             <del>86.000đ</del>
           </div>
 
-          <div class="sao" aria-label="5 trên 5 sao, 3410 đánh giá">
+          <div class="sao">
             ★★★★★
             <span>(3.410)</span>
           </div>
         </li>
 
-        <!-- SẢN PHẨM 11 -->
         <li class="the-sach">
-          <a href="chi-tiet-sach.html" class="the-sach__anh" aria-label="Xem Muôn Kiếp Nhân Sinh">
+          <a href="chi-tiet-sach.html" class="the-sach__anh">
             <span class="nhan-giam">-14%</span>
-            <div class="bia bia--12" aria-hidden="true">
+            <div class="bia bia--12">
               <span class="bia__ten">Muôn Kiếp Nhân Sinh</span>
               <span class="bia__tg">Nguyên Phong</span>
             </div>
@@ -605,17 +588,16 @@
             <del>168.000đ</del>
           </div>
 
-          <div class="sao" aria-label="5 trên 5 sao, 1190 đánh giá">
+          <div class="sao">
             ★★★★★
             <span>(1.190)</span>
           </div>
         </li>
 
-        <!-- SẢN PHẨM 12 -->
         <li class="the-sach">
-          <a href="chi-tiet-sach.html" class="the-sach__anh" aria-label="Xem Dế Mèn Phiêu Lưu Ký">
+          <a href="chi-tiet-sach.html" class="the-sach__anh">
             <span class="nhan-giam">-25%</span>
-            <div class="bia bia--14" aria-hidden="true">
+            <div class="bia bia--14">
               <span class="bia__ten">Dế Mèn Phiêu Lưu Ký</span>
               <span class="bia__tg">Tô Hoài</span>
             </div>
@@ -634,7 +616,7 @@
             <del>52.000đ</del>
           </div>
 
-          <div class="sao" aria-label="5 trên 5 sao, 540 đánh giá">
+          <div class="sao">
             ★★★★★
             <span>(540)</span>
           </div>
@@ -643,14 +625,14 @@
       </ul>
 
       <!-- PHÂN TRANG -->
-      <nav class="phan-trang" aria-label="Phân trang sách">
+      <nav class="phan-trang">
         <ul>
           <li>
-            <a href="?page=1#danh-sach-sach" aria-label="Trang trước">‹</a>
+            <a href="?page=1#danh-sach-sach">‹</a>
           </li>
 
           <li>
-            <a href="?page=1#danh-sach-sach" aria-current="page">1</a>
+            <a href="?page=1#danh-sach-sach">1</a>
           </li>
 
           <li>
@@ -661,7 +643,7 @@
             <a href="?page=3#danh-sach-sach">3</a>
           </li>
 
-          <li aria-hidden="true">
+          <li>
             <span>…</span>
           </li>
 
@@ -670,7 +652,7 @@
           </li>
 
           <li>
-            <a href="?page=2#danh-sach-sach" aria-label="Trang tiếp theo">›</a>
+            <a href="?page=2#danh-sach-sach">›</a>
           </li>
 
         </ul>

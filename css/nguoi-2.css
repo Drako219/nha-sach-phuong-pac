@@ -1,6 +1,9 @@
 /* PHẦN TRANG DANH MỤC */
 /* 1. BANNER DANH MỤC */
-
+.khung span {
+    font-weight: 700;
+    color: var(--chu);
+}
 .banner-danh-muc {
     display: flex;
     align-items: center;
@@ -857,7 +860,7 @@ h2.van-hoc-tieu-de-muc {
     -webkit-appearance: none;
 }
 
-/* Ẩn label nhưng vẫn hỗ trợ trình đọc màn hình */
+/* Ẩn legend */
 .so-luong-sach-an {
     position: absolute;
     width: 1px;
