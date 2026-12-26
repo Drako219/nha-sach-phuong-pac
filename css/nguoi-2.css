@@ -1,6 +1,6 @@
 /* PHẦN TRANG DANH MỤC */
 /* 1. BANNER DANH MỤC */
-.khung span {
+.duong-dan span {
     font-weight: 700;
     color: var(--chu);
 }
@@ -407,6 +407,8 @@
 }
 
 .van-hoc-the-danh-muc {
+    position: relative;
+    overflow: hidden;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -420,26 +422,37 @@
     transition: transform 0.2s, filter 0.2s, box-shadow 0.2s;
 }
 
+.van-hoc-the-danh-muc::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.van-hoc-the-danh-muc > * {
+    position: relative;
+}
+
 .van-hoc-the-danh-muc--lon {
     grid-column: span 2;
     grid-row: span 2;
-    background: linear-gradient(180deg, var(--cam) 0%, rgb(79, 7, 7) 100%);
+    background: url("../img/anh/tl-tieu-thuyet.jpg") center / cover;
 }
 
 .van-hoc-the-danh-muc--truyen-ngan {
-    background: linear-gradient(180deg, var(--xanh) 0%, var(--xanh-dam) 100%);
+    background: url("../img/anh/tl-truyen-ngan.jpg") center / cover;
 }
 
 .van-hoc-the-danh-muc--tho {
-    background: linear-gradient(180deg, #7c708c 0%, #23334c 100%);
+    background: url("../img/anh/tl-tho.jpg") center / cover;
 }
 
 .van-hoc-the-danh-muc--kinh-dien {
-    background: linear-gradient(180deg, var(--vang) 0%, var(--cam) 100%);
+    background: url("../img/anh/tl-kinh-dien.jpg") center / cover;
 }
 
 .van-hoc-the-danh-muc--light-novel {
-    background: linear-gradient(180deg, #8cc8df 0%, #194a74 100%);
+    background: url("../img/anh/tl-light-novel.jpg") center / cover;
 }
 
 .van-hoc-the-danh-muc__ten {
@@ -468,7 +481,7 @@
 
 .van-hoc-the-danh-muc:hover {
     transform: translateY(-5px);
-    filter: brightness(1.5);
+    filter: brightness(1.15);
     box-shadow: var(--bong);
 }
 
@@ -550,6 +563,14 @@ h2.van-hoc-tieu-de-muc {
     font-family: var(--font-tieu-de);
     font-size: 23px;
     font-weight: 800;
+}
+
+.van-hoc-tac-gia__avatar img,
+.chi-tiet-avatar-tac-gia img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
 }
 
 .van-hoc-tac-gia__avatar--nna {
@@ -2447,4 +2468,9 @@ h2.van-hoc-tieu-de-muc {
     .az-nhom { grid-template-columns: 48px minmax(0, 1fr); }
     .goi-y-lua-chon { grid-template-columns: minmax(0, 1fr); }
     .goi-y fieldset { padding: 20px 16px; }
+}
+
+.goi-y-tieu-de {
+    margin-bottom: 16px;
+    font: 700 30px var(--font-tieu-de);
 }
