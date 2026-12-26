@@ -10,25 +10,127 @@
 }
 
 .banner-lon{
-    background: radial-gradient(circle at 85% 20%, rgba(242, 184, 75, 0.45) 0%, rgba(242, 184, 75, 0) 40%), linear-gradient(135deg, #0f5c4d 0%, #0a3f35 60%, #08302a 100%);
-    color: var(--trang);
-    border-radius: 18px;
+    position: relative;
     min-height: 440px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center ;
-    gap: 18px;
-    padding: 48px;
+    border-radius: 18px;
+    overflow: hidden;
+    color: var(--trang);
 }
 
-.banner-lon h1{
+.chon-slide{
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.slide-ray{
+    display: flex;
+    width: 300%;
+    height: 100%;
+    min-height: inherit;
+    animation: chay-slide 15s infinite;
+}
+
+.slide{
+    position: relative;
+    flex: 0 0 calc(100% / 3);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 18px;
+    padding: 48px 48px 72px;
+}
+
+.slide--1{
+    background: radial-gradient(circle at 85% 20%, rgba(242, 184, 75, 0.45) 0%, rgba(242, 184, 75, 0) 40%), linear-gradient(135deg, #0f5c4d 0%, #0a3f35 60%, #08302a 100%);
+}
+
+.slide--2{
+    background: radial-gradient(circle at 80% 25%, rgba(255, 214, 170, 0.4) 0%, rgba(255, 214, 170, 0) 42%), linear-gradient(135deg, #8c3b1f 0%, #5c2410 100%);
+}
+
+.slide--3{
+    background: radial-gradient(circle at 80% 25%, rgba(201, 214, 255, 0.35) 0%, rgba(201, 214, 255, 0) 42%), linear-gradient(135deg, #2b3a67 0%, #1b2440 100%);
+}
+
+@keyframes chay-slide{
+    0%, 28%{ transform: translateX(0); }
+    33%, 61%{ transform: translateX(calc(-100% / 3)); }
+    66%, 94%{ transform: translateX(calc(-200% / 3)); }
+    100%{ transform: translateX(0); }
+}
+
+.banner-lon:hover .slide-ray, .banner-lon:hover .cham-trang label{
+    animation-play-state: paused;
+}
+
+.banner-lon:has(.chon-slide:checked) .slide-ray{
+    animation: none;
+}
+
+.banner-lon:has(#slide-2:checked) .slide-ray{
+    transform: translateX(calc(-100% / 3));
+}
+
+.banner-lon:has(#slide-3:checked) .slide-ray{
+    transform: translateX(calc(-200% / 3));
+}
+
+.cham-trang{
+    position: absolute;
+    left: 48px;
+    bottom: 32px;
+    display: flex;
+    gap: 8px;
+}
+
+.cham-trang label{
+    width: 8px;
+    height: 8px;
+    border-radius: 999px;
+    background-color: rgba(255, 255, 255, 0.4);
+    cursor: pointer;
+    animation: cham-sang 15s infinite;
+}
+
+.cham-trang label:nth-child(2){
+    animation-delay: 5s;
+}
+
+.cham-trang label:nth-child(3){
+    animation-delay: 10s;
+}
+
+@keyframes cham-sang{
+    0%, 30%{ width: 28px; background-color: var(--vang); }
+    33%, 100%{ width: 8px; background-color: rgba(255, 255, 255, 0.4); }
+}
+
+.banner-lon:has(.chon-slide:checked) .cham-trang label{
+    animation: none;
+}
+
+.banner-lon:has(#slide-1:checked) label[for="slide-1"],
+.banner-lon:has(#slide-2:checked) label[for="slide-2"],
+.banner-lon:has(#slide-3:checked) label[for="slide-3"]{
+    width: 28px;
+    background-color: var(--vang);
+}
+
+.banner-lon:has(.chon-slide:focus-visible) .cham-trang{
+    outline: 2px solid var(--vang);
+    outline-offset: 6px;
+    border-radius: 999px;
+}
+
+.banner-lon h1, .banner-lon h2{
     max-width: 300px;
     font-family: var(--font-tieu-de), serif;
     font-size: 42px;    
     line-height: 1.15;
 }
 
-.banner-lon h1 em{
+.banner-lon h1 em, .banner-lon h2 em{
     color: var(--vang);
 }
 
@@ -114,10 +216,6 @@
     font-weight: 700;
     line-height: 1;
     opacity: 0.22;
-}
-
-.banner-lon{
-    position: relative;
 }
 
 .chong-sach{
@@ -519,6 +617,9 @@
 
 
 @media (min-width: 801px) and (max-width: 1100px){
+    .o-nhanh{
+        grid-template-columns: repeat(4, 1fr);
+    }
     .chong-sach{
         display: none;
     }
@@ -549,9 +650,17 @@
     .nhan-tin{
         padding: 28px 24px;
     }
-    .banner-lon {
+    .slide{
         justify-content: flex-start;
         min-height: 600px;
+        padding: 36px 28px 72px;
+    }
+    .cham-trang{
+        left: 28px;
+        bottom: 24px;
+    }
+    .chong-sach{
+        bottom: 60px;
     }
     .trang-chu .luoi-sach{
         grid-template-columns: none;
@@ -562,6 +671,12 @@
     }
     .trang-chu .luoi-sach > *{
         scroll-snap-align: start;
+    }
+}
+
+@media (prefers-reduced-motion: reduce){
+    .slide-ray, .cham-trang label{
+        animation: none;
     }
 }
 
