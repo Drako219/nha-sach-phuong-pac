@@ -1332,6 +1332,116 @@ select.o-nhap {
   font-size: 13px;
   color: var(--chu-phu);
 }
+
+/* ---- Màn nhỏ. Có "screen" vì khổ giấy A4 cũng hẹp hơn 800px, in hóa đơn phải giữ bố cục gốc ---- */
+@media screen and (max-width: 800px) {
+  .gio-hang,
+  .tai-khoan {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  /* Mỗi sách: ảnh bên trái, tên + giá bên phải, số lượng + thành tiền ở dưới */
+  .hang {
+    grid-template-columns: 18px 56px minmax(0, 1fr) auto;
+    gap: 8px;
+    padding: 16px 14px;
+  }
+  .hang > .bia {
+    grid-area: 1 / 2 / 3;
+  }
+  .hang > .bia + div {
+    grid-area: 1 / 3;
+  }
+  .hang__xoa {
+    grid-area: 1 / 4;
+  }
+  .hang__gia {
+    grid-area: 2 / 3 / auto / -1;
+    flex-direction: row;
+    align-items: baseline;
+  }
+  .so-luong {
+    grid-area: 3 / 2 / auto / 4;
+    justify-self: start;
+  }
+  .hang__tien {
+    grid-area: 3 / 3 / auto / -1;
+    justify-self: end;
+  }
+  .hang--tieu-de {
+    display: flex;
+  }
+  .hang--tieu-de span:not(:nth-of-type(2)) {
+    display: none;
+  }
+  .tk-diem {
+    gap: 16px;
+  }
+}
+@media screen and (max-width: 640px) {
+  .buoc {
+    justify-content: space-around;
+  }
+  .buoc__muc {
+    flex-direction: column;
+    gap: 6px;
+    font-size: 14px;
+  }
+  .buoc__muc:not(:last-child)::after {
+    display: none;
+  }
+  .luoi-truong,
+  .hoan-tat__thong-tin,
+  .dia-chi-ds {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .hoan-tat__nut {
+    flex-wrap: wrap;
+  }
+  /* Bảng đơn hàng: mỗi đơn thành một thẻ 2 cột, trạng thái lên góc phải */
+  .tai-khoan .bang-tk thead {
+    display: none;
+  }
+  .tai-khoan .bang-tk tr {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 6px 12px;
+    padding: 14px 16px;
+    border-bottom: 1px solid var(--vien);
+  }
+  .tai-khoan .bang-tk td {
+    padding: 0;
+    border: 0;
+  }
+  .tai-khoan .bang-tk td:nth-child(3n) {
+    text-align: right;
+  }
+  .tai-khoan .bang-tk td:nth-child(5) {
+    grid-area: 1 / 2;
+  }
+  .hoa-don {
+    padding: 24px 20px;
+  }
+  .hoa-don__dau {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+  .hoa-don__so {
+    text-align: left;
+  }
+  .bang-hd {
+    overflow-x: auto;
+  }
+  .bang-hd table {
+    font-size: 13px;
+  }
+  .bang-hd :is(th, td) {
+    padding: 10px 6px;
+  }
+  .hoa-don__tong {
+    width: auto;
+  }
+}
+
 @media print {
   header,
   footer,
