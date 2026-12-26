@@ -1638,7 +1638,7 @@ h2.van-hoc-tieu-de-muc {
 }
 
 
-/* ================= PHẦN CÁC TRANG CÒN LẠI ================= */
+/* PHẦN CÁC TRANG CÒN LẠI  */
 /* Dùng chung: nút .chi-tiet-nut-* khi đặt ngoài khối mua hàng */
 :is(.combo, .doc-thu, .so-sanh, .tac-gia-ho-so, .goi-y) :is(.chi-tiet-nut-them-gio, .chi-tiet-nut-mua-ngay) {
     min-height: 40px;
