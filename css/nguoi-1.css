@@ -1304,3 +1304,248 @@ main:has(#bxh-nam:target) .chon-ky a[href="#bxh-nam"]{
         overflow-x: auto;
     }
 }
+
+/* Thẻ quà tặng */
+.qua-tang{
+    align-items: start;
+}
+
+.xem-truoc{
+    perspective: 1200px;
+    padding: 24px 12px 0;
+}
+
+.the-qua{
+    position: relative;
+    aspect-ratio: 1.6;
+    transform-style: preserve-3d;
+    transform: rotateY(-14deg) rotateX(6deg);
+    transition: transform 0.8s;
+}
+
+.xem-truoc:hover .the-qua{
+    transform: rotateY(180deg);
+}
+
+.mat{
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 28px;
+    border-radius: 20px;
+    color: var(--trang);
+    backface-visibility: hidden;
+    box-shadow: 0 24px 48px rgba(31, 42, 46, 0.28);
+}
+
+.mat--truoc{
+    background:
+        radial-gradient(circle at 80% 20%, rgba(242, 184, 75, 0.35) 0%, rgba(242, 184, 75, 0) 45%),
+        linear-gradient(135deg, #0f5c4d, #08302a);
+}
+
+.mat--truoc .logo__chu{
+    color: var(--trang);
+}
+
+.mat--truoc .logo__chu small{
+    color: var(--vang);
+}
+
+.so-tien::after{
+    content: "500.000đ";
+}
+
+.mat--truoc .so-tien{
+    font-family: var(--font-tieu-de);
+    font-size: 44px;
+}
+
+.mat--truoc p{
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.mat--sau{
+    transform: rotateY(180deg);
+    background: linear-gradient(135deg, #1f2a2e, #33424a);
+    font-size: 13px;
+}
+
+.mat--sau b{
+    font-family: monospace;
+    font-size: 22px;
+    letter-spacing: 2px;
+}
+
+.vach-ma{
+    height: 48px;
+    border-radius: 6px;
+    background: repeating-linear-gradient(90deg, #fff 0 2px, transparent 2px 5px, #fff 5px 6px, transparent 6px 10px);
+}
+
+.ghi-chu{
+    margin-top: 28px;
+    text-align: center;
+    font-size: 14px;
+    color: var(--chu-phu);
+}
+
+.form-qua fieldset{
+    margin: 0 0 22px;
+    padding: 0;
+    border: 0;
+}
+
+.form-qua legend{
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.chon-mau, .chip-gia{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.chon-mau input, .chip-gia input{
+    position: absolute;
+    opacity: 0;
+}
+
+.chon-mau label{
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--nen);
+    cursor: pointer;
+}
+
+.chon-mau label span{
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+}
+
+.chon-mau input:checked + label{
+    outline: 3px solid var(--xanh);
+    outline-offset: 3px;
+}
+
+.chip-gia label{
+    padding: 9px 18px;
+    border: 1.5px solid var(--vien);
+    border-radius: 999px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.chip-gia label:hover{
+    border-color: var(--xanh);
+}
+
+.chip-gia input:checked + label{
+    background-color: var(--xanh-nhat);
+    border-color: var(--xanh);
+    color: var(--xanh);
+}
+
+.chon-mau input:focus-visible + label, .chip-gia input:focus-visible + label{
+    box-shadow: 0 0 0 3px var(--cam);
+}
+
+.hang-2{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-bottom: 14px;
+}
+
+.form-qua .truong{
+    display: grid;
+    gap: 6px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.hen-ngay{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 14px;
+}
+
+.hen-ngay input{
+    width: 18px;
+    height: 18px;
+    accent-color: var(--xanh);
+}
+
+.tong-qua{
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin: 4px 0 16px;
+    padding-top: 16px;
+    border-top: 1px solid var(--vien);
+}
+
+.tong-qua b{
+    font-size: 24px;
+    color: var(--cam);
+}
+
+.qua-tang:has(#mau-xanh:checked) .mat--truoc{
+    background: linear-gradient(135deg, #0f5c4d, #08302a);
+}
+
+.qua-tang:has(#mau-do:checked) .mat--truoc{
+    background: linear-gradient(135deg, #c62828, #7a1717);
+}
+
+.qua-tang:has(#mau-tim:checked) .mat--truoc{
+    background: linear-gradient(135deg, #6d597a, #355070);
+}
+
+.qua-tang:has(#mau-vang:checked) .mat--truoc{
+    background: linear-gradient(135deg, #f2b84b, #d17a22);
+}
+
+.qua-tang:has(#gia-100:checked) .so-tien::after{
+    content: "100.000đ";
+}
+
+.qua-tang:has(#gia-200:checked) .so-tien::after{
+    content: "200.000đ";
+}
+
+.qua-tang:has(#gia-500:checked) .so-tien::after{
+    content: "500.000đ";
+}
+
+.qua-tang:has(#gia-1000:checked) .so-tien::after{
+    content: "1.000.000đ";
+}
+
+@media (max-width: 800px){
+    .the-qua{
+        max-width: 420px;
+        margin-inline: auto;
+    }
+
+    .mat{
+        padding: 20px;
+    }
+
+    .mat--truoc .so-tien{
+        font-size: 32px;
+    }
+
+    .hang-2{
+        grid-template-columns: 1fr;
+    }
+}
