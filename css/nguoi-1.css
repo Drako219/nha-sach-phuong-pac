@@ -1549,3 +1549,265 @@ main:has(#bxh-nam:target) .chon-ky a[href="#bxh-nam"]{
         grid-template-columns: 1fr;
     }
 }
+
+/* Gói quà & thiệp */
+.lua-chon h2{
+    margin: 0 0 14px;
+    font-size: 18px;
+}
+
+.lua-chon h2 + *{
+    margin-bottom: 32px;
+}
+
+.luoi-giay, .luoi-thiep{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+.luoi-giay input, .luoi-thiep input{
+    position: absolute;
+    opacity: 0;
+}
+
+.the-giay, .the-thiep{
+    position: relative;
+    display: grid;
+    gap: 4px;
+    padding: 12px;
+    background-color: var(--trang);
+    border: 2px solid var(--vien);
+    border-radius: 16px;
+    cursor: pointer;
+}
+
+.the-giay small, .the-thiep small{
+    color: var(--chu-phu);
+}
+
+.giay{
+    position: relative;
+    aspect-ratio: 1;
+    margin-bottom: 6px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.giay::after{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(90deg, transparent 44%, #b8401d 44% 56%, transparent 56%),
+        linear-gradient(180deg, transparent 44%, #b8401d 44% 56%, transparent 56%);
+}
+
+.giay--soc{
+    background: repeating-linear-gradient(45deg, #e0603a 0 12px, #fff 12px 24px);
+}
+
+.giay--cham{
+    background:
+        radial-gradient(circle, #f2b84b 22%, transparent 24%) 0 0 / 24px 24px,
+        radial-gradient(circle, #f2b84b 22%, transparent 24%) 12px 12px / 24px 24px,
+        #0f5c4d;
+}
+
+.giay--caro{
+    background: conic-gradient(#6d597a 25%, #efe8f3 0 50%, #6d597a 0 75%, #efe8f3 0) 0 0 / 28px 28px;
+}
+
+.giay--kraft{
+    background: repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.05) 0 2px, transparent 2px 6px), #c8a27a;
+}
+
+.luoi-giay input:checked + .the-giay, .luoi-thiep input:checked + .the-thiep{
+    border-color: var(--xanh);
+    box-shadow: 0 0 0 3px var(--xanh-nhat);
+}
+
+.the-giay::before, .the-thiep::before{
+    content: "✓";
+    position: absolute;
+    top: 18px;
+    right: 18px;
+    z-index: 1;
+    display: none;
+    place-items: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background-color: var(--xanh);
+    color: var(--trang);
+    font-weight: 700;
+}
+
+.luoi-giay input:checked + .the-giay::before,
+.luoi-thiep input:checked + .the-thiep::before{
+    display: grid;
+}
+
+.luoi-giay input:focus-visible + .the-giay, .luoi-thiep input:focus-visible + .the-thiep{
+    outline: 3px solid var(--cam);
+    outline-offset: 2px;
+}
+
+.thiep{
+    display: grid;
+    place-items: center;
+    aspect-ratio: 4 / 3;
+    margin-bottom: 6px;
+    padding: 8px;
+    border-radius: 10px;
+    background: var(--nen);
+    font-family: var(--font-tieu-de);
+    font-size: 15px;
+    font-style: italic;
+    text-align: center;
+    color: var(--chu);
+}
+
+#thiep-gs + .the-thiep .thiep{
+    color: var(--trang);
+}
+
+.loi-chuc{
+    display: grid;
+    gap: 8px;
+    margin-top: 8px;
+    font-weight: 700;
+}
+
+.loi-chuc small{
+    font-weight: 400;
+    color: var(--chu-phu);
+}
+
+.goi-qua{
+    counter-reset: phi;
+}
+
+#giay-soc:checked{
+    counter-increment: phi 15;
+}
+
+#giay-cham:checked{
+    counter-increment: phi 15;
+}
+
+#giay-caro:checked{
+    counter-increment: phi 20;
+}
+
+#giay-kraft:checked{
+    counter-increment: phi 10;
+}
+
+#thiep-sn:checked{
+    counter-increment: phi 10;
+}
+
+#thiep-cam-on:checked{
+    counter-increment: phi 10;
+}
+
+#thiep-gs:checked{
+    counter-increment: phi 12;
+}
+
+.goi-qua:has(#giay-soc:checked) .ten-giay::after{
+    content: "Sọc kẹo · 15.000đ";
+}
+
+.goi-qua:has(#giay-cham:checked) .ten-giay::after{
+    content: "Chấm bi · 15.000đ";
+}
+
+.goi-qua:has(#giay-caro:checked) .ten-giay::after{
+    content: "Ca rô · 20.000đ";
+}
+
+.goi-qua:has(#giay-kraft:checked) .ten-giay::after{
+    content: "Giấy kraft · 10.000đ";
+}
+
+.goi-qua:has(#thiep-sn:checked) .ten-thiep::after{
+    content: "Sinh nhật · 10.000đ";
+}
+
+.goi-qua:has(#thiep-cam-on:checked) .ten-thiep::after{
+    content: "Cảm ơn · 10.000đ";
+}
+
+.goi-qua:has(#thiep-gs:checked) .ten-thiep::after{
+    content: "Giáng sinh · 12.000đ";
+}
+
+.goi-qua:has(#thiep-khong:checked) .ten-thiep::after{
+    content: "Không kèm thiệp · 0đ";
+}
+
+.tong-phi::after{
+    content: counter(phi) ".000đ";
+}
+
+.tom-tat{
+    position: sticky;
+    top: 72px;
+    align-self: start;
+}
+
+.tom-tat h2{
+    margin-bottom: 12px;
+    font-family: var(--font-tieu-de);
+    font-size: 22px;
+}
+
+.tom-tat dl{
+    display: grid;
+    gap: 10px;
+    margin: 0 0 18px;
+}
+
+.tom-tat dl div{
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.tom-tat dt{
+    color: var(--chu-phu);
+}
+
+.tom-tat dd{
+    margin: 0;
+    font-weight: 600;
+    text-align: right;
+}
+
+.tom-tat .tong{
+    padding-top: 12px;
+    border-top: 1px solid var(--vien);
+}
+
+.tom-tat .tong dd{
+    font-size: 22px;
+    color: var(--cam);
+}
+
+.tom-tat p{
+    margin-top: 10px;
+    font-size: 13px;
+    color: var(--chu-phu);
+}
+
+@media (max-width: 800px){
+    .luoi-giay, .luoi-thiep{
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .tom-tat{
+        position: static;
+    }
+}
