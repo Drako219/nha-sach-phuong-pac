@@ -260,34 +260,6 @@
   box-shadow: none;
 }
 
-/* Liên kết tạm khóa tới trang của thành viên khác (chỉ còn trên thẻ <a>) */
-.n4 .tam-tat,
-.n4 .tam-tat * {
-  cursor: not-allowed !important;
-}
-.n4 .tam-tat {
-  opacity: 0.55;
-  pointer-events: auto;
-}
-/* Giữ màu gốc trên thanh menu, đường dẫn, chân trang, chip, sách trong bài, sơ đồ trang và nút chính */
-.n4 .menu-chinh .tam-tat,
-.n4 .duong-dan .tam-tat,
-.n4 .n4-bo-loc .tam-tat,
-.n4 .sach-trong-bai .tam-tat,
-.n4 .n4-sitemap-list .tam-tat,
-.n4 .nut.tam-tat {
-  opacity: 1;
-}
-.n4 .chan-trang .tam-tat {
-  opacity: 0.85;
-}
-.n4 .nut-icon.tam-tat:hover {
-  background-color: transparent;
-}
-.n4 .nut.tam-tat:hover {
-  transform: none;
-}
-
 /* =========================================================
    2. TỪNG TRANG
    ========================================================= */
