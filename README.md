@@ -12,9 +12,9 @@ Final project for the *Basic Web Design* course at PTIT, made by a team of four.
 | --- | --- |
 | Live site | https://drako219.github.io/nha-sach-phuong-pac/ |
 | Figma design: all 41 pages, one row per member | [Open in Figma](https://www.figma.com/design/4ccWSWQ7MxSPAx8GqAavXD/?node-id=0-1) |
-| Clickable prototype (11 core pages) | [Open in Figma Make](https://www.figma.com/make/0zNIPTh3nnnfM3zawh7ckN) |
+| Clickable prototype (all 41 pages, linked) | [Play in Figma](https://www.figma.com/proto/4ccWSWQ7MxSPAx8GqAavXD/?node-id=1-2&starting-point-node-id=1%3A2&scaling=scale-down-width&content-scaling=fixed) |
 
-In the Figma file, open the page **"Nhà sách – 41 trang"**. Frames are named `N<member>-<number> <Page> · <file>.html`, for example `N1-02 Khuyến mãi · khuyen-mai.html`. Frames marked ★ also have a clickable version in Figma Make.
+In the Figma file, open the page **"Nhà sách – 41 trang"**. Each row belongs to one member. Frames are named `<member> <number> - <page> (<file>.html)`, for example `Dũng 02 - Khuyến mãi (khuyen-mai.html)`. The prototype starts from the home page and follows the same links as the website.
 
 ## Highlights
 
