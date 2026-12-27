@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Đăng nhập</title>
+    <link rel="icon" type="image/png" href="img/favicon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -190,9 +191,9 @@
       </div>
       <blockquote>“Khi bạn mong muốn điều gì, cả vũ trụ sẽ hợp lực giúp bạn.”<cite>— Nhà Giả Kim</cite></blockquote>
       <div class="auth__sach" aria-hidden="true">
-        <div class="bia bia--1"><span class="bia__ten">Nhà Giả Kim</span><span class="bia__tg">Paulo Coelho</span></div>
-        <div class="bia bia--3"><span class="bia__ten">Thói Quen Nguyên Tử</span><span class="bia__tg">James Clear</span></div>
-        <div class="bia bia--11"><span class="bia__ten">Tuổi Trẻ Đáng Giá Bao Nhiêu</span><span class="bia__tg">Rosie Nguyễn</span></div>
+        <img class="bia bia-that" src="img/bia/bia-01.jpg" alt="">
+        <img class="bia bia-that" src="img/bia/bia-03.jpg" alt="">
+        <img class="bia bia-that" src="img/bia/bia-11.jpg" alt="">
       </div>
     </div>
 
@@ -201,7 +202,7 @@
         <a href="dang-nhap.html" aria-current="page">Đăng nhập</a>
         <a href="dang-nhap.html#dang-ky">Đăng ký</a>
       </div>
-      <form class="auth__form" action="#">
+      <form class="auth__form" id="dang-nhap" action="#">
         <h1>Chào mừng trở lại</h1>
         <p class="auth__mo-ta">Đăng nhập để tiếp tục mua sắm và theo dõi đơn hàng.</p>
         <div class="truong"><label class="nhan-o" for="tai-khoan">Email hoặc số điện thoại</label><input class="o-nhap" id="tai-khoan" type="text" placeholder="ban@email.com" /></div>
@@ -216,6 +217,17 @@
           <a class="nut-mxh" href="#"><i style="background:#ea4335">G</i>Google</a>
           <a class="nut-mxh" href="#"><i style="background:#1877f2">f</i>Facebook</a>
         </div>
+      </form>
+      <form class="auth__form" id="dang-ky" action="#">
+        <h2>Tạo tài khoản mới</h2>
+        <p class="auth__mo-ta">Đăng ký để tích điểm và nhận mã giảm giá riêng.</p>
+        <div class="truong"><label class="nhan-o" for="ho-ten">Họ và tên</label><input class="o-nhap" id="ho-ten" type="text" placeholder="Nguyễn Minh Anh" required /></div>
+        <div class="truong"><label class="nhan-o" for="email-moi">Email</label><input class="o-nhap" id="email-moi" type="email" placeholder="ban@email.com" required /></div>
+        <div class="truong"><label class="nhan-o" for="mat-khau-moi">Mật khẩu</label><input class="o-nhap" id="mat-khau-moi" type="password" minlength="8" placeholder="Ít nhất 8 ký tự" required /></div>
+        <div class="auth__tuy-chon">
+          <label class="chon"><input type="checkbox" required /> Tôi đồng ý với chính sách của Phương Pắc</label>
+        </div>
+        <button class="nut nut--chinh nut--rong" type="submit">Tạo tài khoản</button>
       </form>
     </div>
   </div>

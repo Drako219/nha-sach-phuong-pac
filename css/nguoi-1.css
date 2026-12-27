@@ -252,15 +252,6 @@
     transform: rotate(4deg);
 }
 
-.chong-sach .bia__ten{
-    font-size: 12px;
-}
-
-.chong-sach .bia__tg{
-    font-size: 7px;
-    letter-spacing: 1px;
-}
-
 .banner-lon .chu-nho-tren{
     color: var(--vang);
 }
@@ -1599,44 +1590,11 @@ main:has(#bxh-nam:target) .chon-ky a[href="#bxh-nam"]{
 }
 
 .giay{
-    position: relative;
+    width: 100%;
     aspect-ratio: 1;
     margin-bottom: 6px;
     border-radius: 12px;
-    overflow: hidden;
-}
-
-.giay::before, .giay::after{
-    content: "";
-    position: absolute;
-    background-color: #b8401d;
-}
-
-.giay::before{
-    inset: 44% 0;
-}
-
-.giay::after{
-    inset: 0 44%;
-}
-
-.giay--soc{
-    background: repeating-linear-gradient(45deg, #e0603a 0 12px, #fff 12px 24px);
-}
-
-.giay--cham{
-    background:
-        radial-gradient(circle, #f2b84b 22%, transparent 24%) 0 0 / 24px 24px,
-        radial-gradient(circle, #f2b84b 22%, transparent 24%) 12px 12px / 24px 24px,
-        #0f5c4d;
-}
-
-.giay--caro{
-    background: conic-gradient(#6d597a 25%, #efe8f3 0 50%, #6d597a 0 75%, #efe8f3 0) 0 0 / 28px 28px;
-}
-
-.giay--kraft{
-    background: repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.05) 0 2px, transparent 2px 6px), #c8a27a;
+    object-fit: cover;
 }
 
 .luoi-giay input:checked + .the-giay, .luoi-thiep input:checked + .the-thiep{
@@ -2391,18 +2349,20 @@ main:has(#bxh-nam:target) .chon-ky a[href="#bxh-nam"]{
     padding: 72px 56px;
     border-radius: 20px;
     color: var(--trang);
-    background:
-        radial-gradient(circle, rgba(255, 255, 255, 0.4) 1.5px, transparent 2px) 0 0 / 40px 40px,
-        radial-gradient(circle, rgba(255, 255, 255, 0.25) 1px, transparent 1.5px) 20px 20px / 26px 26px,
-        radial-gradient(circle at 50% 120%, #3d5a99 0%, rgba(61, 90, 153, 0) 60%),
-        linear-gradient(160deg, #1b2440 0%, #2b3a67 100%);
-    animation: tuyet-roi 14s linear infinite;
+    position: relative;
+    overflow: hidden;
+    background: url("../img/anh/hoi-sach.jpg") center / cover no-repeat;
 }
 
-@keyframes tuyet-roi{
-    to{
-        background-position: 0 400px, 20px 280px, 0 0, 0 0;
-    }
+.bia-hs::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(18, 27, 54, 0.72);
+}
+
+.bia-hs > *{
+    position: relative;
 }
 
 .bia-hs .chu-nho-tren{
@@ -2612,12 +2572,6 @@ main:has(#bxh-nam:target) .chon-ky a[href="#bxh-nam"]{
 .dk-ve .o-nhap{
     flex: 1;
     min-width: 0;
-}
-
-@media (prefers-reduced-motion: reduce){
-    .bia-hs{
-        animation: none;
-    }
 }
 
 @media (max-width: 800px){
