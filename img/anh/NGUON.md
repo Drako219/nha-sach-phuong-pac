@@ -95,3 +95,15 @@ Ngày lấy tất cả ảnh: 26/12/2026.
 | tl-truyen-ngan, tl-tho, tl-kinh-dien, tl-light-novel | 900x600 |
 | vpp-so-tay-1 | 800x1200 |
 | vpp-so-tay-2, vpp-so-tay-3 | 600x900 |
+
+## Ảnh trang gói quà và hội sách
+
+| File | Mô tả | Tác giả | Giấy phép | Trang nguồn |
+|---|---|---|---|---|
+| giay-soc.jpg | Hộp quà giấy sọc đỏ trắng | Lydia Griva | Pexels License | https://www.pexels.com/photo/festive-wrapped-gifts-with-striped-design-29853220/ |
+| giay-cham.jpg | Hộp quà giấy chấm bi | Kateryna Babaieva | Pexels License | https://www.pexels.com/photo/black-and-white-polka-dot-gift-with-a-ribbon-5850400/ |
+| giay-caro.jpg | Gói quà ca rô tím | Lichtscheune Media | Pexels License | https://www.pexels.com/photo/christmas-gift-bags-10398324/ |
+| giay-kraft.jpg | Gói quà giấy kraft buộc dây | Flaneur | Pexels License | https://www.pexels.com/photo/package-tied-with-string-19363683/ |
+| hoi-sach.jpg | Cùng ảnh gốc với bai-2.jpg, bản lớn 1600x800 | Phan Minh Tuấn | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_s%C3%A1ch_2015_-_S%C3%A1ch_v%C3%A0_di_s%E1%BA%A3n,_H%C3%A0_N%E1%BB%99i_017.JPG |
+
+Các ảnh chỉ cắt khung, thu nhỏ và nén JPEG. hoi-sach.jpg sau khi cắt vẫn giữ giấy phép CC BY-SA 4.0. Ảnh giấy gói chỉ để minh họa.

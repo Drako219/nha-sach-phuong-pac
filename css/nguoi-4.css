@@ -104,7 +104,7 @@
   position: relative;
   border-radius: var(--bo-goc);
   overflow: hidden;
-  background: linear-gradient(135deg, #0b4a3e 0%, #062b24 100%);
+  background-color: var(--xanh-dam);
 }
 .n4-anh > img {
   display: block;
@@ -533,10 +533,6 @@
   width: 44px;
   flex: 0 0 44px;
   padding: 7px 5px 5px 9px;
-}
-.mini-book .bia__ten {
-  font-size: 8px;
-  line-height: 1.15;
 }
 .mini-book b {
   display: block;
@@ -1255,9 +1251,6 @@ body.n4-lightbox-mo {
 }
 .n4-404__sach {
   width: 108px;
-}
-.n4-404__sach .bia__ten {
-  font-size: 16px;
 }
 .n4-404 h1 {
   font-family: var(--font-tieu-de);

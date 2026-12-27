@@ -84,7 +84,7 @@
 .banner-mien-phi__tien-do {
   height: 100%;
   border-radius: 999px;
-  background: linear-gradient(to right, #f2b84b, #e0603a);
+  background: var(--cam);
 }
 
 .bang-gio {
@@ -101,7 +101,7 @@
 
 .hang {
   display: grid;
-  grid-template-columns: 28px 76px 154px 130px 120px 110px 32px;
+  grid-template-columns: 28px 76px minmax(0, 1fr) 130px 120px 110px 32px;
   gap: 16px;
   align-items: center;
   padding: 18px 22px;
@@ -376,13 +376,7 @@
   padding: 48px;
   color: #fff;
   overflow: hidden;
-  background:
-    radial-gradient(
-      circle at 80% 85%,
-      rgba(242, 184, 75, 0.45),
-      rgba(242, 184, 75, 0) 30%
-    ),
-    linear-gradient(147deg, #0f5c4d 8%, #08302a 92%);
+  background: var(--xanh-dam);
 }
 .auth__trai h2 {
   max-width: 503px;
@@ -413,7 +407,8 @@
   flex: none;
 }
 .auth__trai blockquote {
-  max-width: 180px;
+  margin: 0;
+  max-width: 170px;
   font-family: var(--font-tieu-de);
   font-style: italic;
   line-height: 1.6;
@@ -441,20 +436,13 @@
   width: 108px;
   transform: rotate(4deg);
 }
-.auth__sach .bia__ten {
-  font-size: 13px;
-}
-.auth__sach .bia__tg {
-  font-size: 7px;
-  letter-spacing: 1px;
-}
 .auth__phai {
   padding: 48px 56px;
 }
 .auth__form {
   padding-top: 28px;
 }
-.auth__form h1 {
+.auth__form :is(h1, h2) {
   font-family: var(--font-tieu-de);
   font-size: 28px;
 }
@@ -465,8 +453,31 @@
 .auth__form .truong:first-of-type {
   margin-top: 24px;
 }
+/* Tab Đăng ký: link #dang-ky làm form này thành :target thì đổi form */
+#dang-ky {
+  display: none;
+}
+#dang-ky:target {
+  display: block;
+  scroll-margin-top: 170px;
+}
+.auth__phai:has(#dang-ky:target) #dang-nhap {
+  display: none;
+}
+.auth__phai:has(#dang-ky:target) .tab-pill a:first-child {
+  background: none;
+  color: var(--chu-phu);
+  box-shadow: none;
+}
+.auth__phai:has(#dang-ky:target) .tab-pill a:last-child {
+  background: #fff;
+  color: var(--xanh);
+  box-shadow: 0 6px 10px rgba(31, 42, 46, 0.08);
+}
 .auth__tuy-chon {
   display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
   align-items: center;
   justify-content: space-between;
   padding: 16px 0 22px;
@@ -673,9 +684,11 @@ select.o-nhap {
   color: var(--cam);
 }
 .tien-do {
+  list-style: none;
+  padding: 0;
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  margin-top: 40px;
+  margin: 40px 0 0;
 }
 .tien-do li {
   position: relative;
@@ -1246,7 +1259,7 @@ select.o-nhap {
   width: 48px;
   height: 48px;
   border-radius: 14px;
-  background: linear-gradient(135deg, var(--xanh), var(--xanh-dam));
+  background: var(--xanh-dam);
   color: var(--vang);
   font-family: var(--font-tieu-de);
   font-size: 26px;
@@ -1334,11 +1347,36 @@ select.o-nhap {
 }
 
 /* ---- Màn nhỏ. Có "screen" vì khổ giấy A4 cũng hẹp hơn 800px, in hóa đơn phải giữ bố cục gốc ---- */
-@media screen and (max-width: 800px) {
-  .gio-hang,
+@media screen and (max-width: 1100px) {
+  .gio-hang {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .auth__trai blockquote {
+    max-width: none;
+  }
+  .auth__sach {
+    position: static;
+    justify-content: center;
+  }
+}
+@media screen and (max-width: 900px) {
+  .auth,
   .tai-khoan {
     grid-template-columns: minmax(0, 1fr);
   }
+  /* Form lên trước, phần giới thiệu xuống dưới */
+  .auth__phai {
+    order: -1;
+    padding: 32px 24px;
+  }
+  .auth__trai {
+    padding: 32px 24px;
+  }
+  .auth__trai h2 {
+    font-size: 28px;
+  }
+}
+@media screen and (max-width: 800px) {
   /* Mỗi sách: ảnh bên trái, tên + giá bên phải, số lượng + thành tiền ở dưới */
   .hang {
     grid-template-columns: 18px 56px minmax(0, 1fr) auto;
@@ -1389,6 +1427,7 @@ select.o-nhap {
   .buoc__muc:not(:last-child)::after {
     display: none;
   }
+  .tra-cuu__form,
   .luoi-truong,
   .hoan-tat__thong-tin,
   .dia-chi-ds {
