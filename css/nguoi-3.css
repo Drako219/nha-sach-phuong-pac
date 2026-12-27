@@ -263,6 +263,16 @@
   font-size: 24px;
   color: var(--cam);
 }
+.them-goi-qua {
+  display: block;
+  margin-bottom: 14px;
+  color: var(--xanh);
+  font-size: 14px;
+  font-weight: 600;
+}
+.them-goi-qua:hover {
+  text-decoration: underline;
+}
 .tom-tat__bao-mat {
   margin-top: 12px;
   text-align: center;

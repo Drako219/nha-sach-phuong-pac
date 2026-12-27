@@ -152,7 +152,7 @@
 	
 	
 	    <!-- SỐ LƯỢNG VÀ NÚT MUA -->
-	    <form class="chi-tiet-mua-hang">
+	    <form class="chi-tiet-mua-hang" action="gio-hang.html">
 	      <div class="chi-tiet-so-luong">
 	        <button type="button" class="chi-tiet-nut-giam">−</button>
 	        <label for="so-luong-sach" class="so-luong-sach-an">Số lượng sách</label>
@@ -160,10 +160,16 @@
 	        <button type="button" class="chi-tiet-nut-tang">+</button>
 	      </div>
 	      <button type="submit" name="hanh-dong" value="them" class="chi-tiet-nut-them-gio">Thêm vào giỏ</button>
-	      <button type="submit" name="hanh-dong" value="mua" class="chi-tiet-nut-mua-ngay">Mua ngay</button>
+	      <button type="submit" name="hanh-dong" value="mua" formaction="thanh-toan.html" class="chi-tiet-nut-mua-ngay">Mua ngay</button>
 	    </form>
 	
 	
+	    <ul class="chi-tiet-lien-ket">
+	      <li><a href="doc-thu.html">Đọc thử</a></li>
+	      <li><a href="so-sanh.html">So sánh với sách khác</a></li>
+	      <li><a href="combo.html">Mua theo combo</a></li>
+	    </ul>
+
 	    <!-- CAM KẾT DỊCH VỤ -->
 	    <div class="chi-tiet-cam-ket">
 	      <ul>
