@@ -937,6 +937,23 @@ h2.van-hoc-tieu-de-muc {
 
 /*  7. CAM KẾT DỊCH VỤ */
 
+.chi-tiet-lien-ket {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+    margin: 16px 0;
+}
+
+.chi-tiet-lien-ket a {
+    color: var(--xanh);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.chi-tiet-lien-ket a:hover {
+    text-decoration: underline;
+}
+
 .chi-tiet-cam-ket ul {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr);

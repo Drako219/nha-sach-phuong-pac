@@ -310,6 +310,11 @@
   font-weight: 700;
   margin-bottom: 14px;
 }
+.n4-goi-y p {
+  margin-bottom: 14px;
+  color: var(--chu-phu);
+  font-size: 14px;
+}
 .n4-ds-doc-nhieu li {
   padding: 12px 0;
   border-top: 1px solid var(--vien);
