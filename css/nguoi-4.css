@@ -397,7 +397,8 @@
 /* Trang Bài viết chi tiết (bai-viet.html) */
 .n4-audio {
   display: block;
-  width: 40%;
+  width: 100%;
+  max-width: 360px;
   margin-bottom: 20px;
 }
 .n4-bai-chi-tiet__anh {
