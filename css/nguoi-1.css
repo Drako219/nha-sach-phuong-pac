@@ -647,6 +647,11 @@
     .top-1{
         grid-template-columns: 120px 1fr;
     }
+    .dong-hang{
+        grid-template-columns: 32px 48px minmax(0, 1fr) auto;
+        gap: 10px;
+        padding: 12px 14px;
+    }
     .flash-sale .tieu-de-muc{
         flex-wrap: wrap;
     }
