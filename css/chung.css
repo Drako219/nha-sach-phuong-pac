@@ -413,6 +413,33 @@ img.bia.bia-that { max-width: none; padding: 0; }
 }
 .len-dau:hover { background-color: var(--cam); }
 
+/* Thông báo sau khi gửi form, js/thong-bao.js thêm class hien */
+.thong-bao {
+  position: fixed;
+  left: 50%;
+  bottom: 32px;
+  z-index: 60;
+  width: max-content;
+  max-width: calc(100% - 32px);
+  padding: 14px 24px;
+  border: 2px solid var(--xanh);
+  border-radius: var(--bo-goc);
+  background-color: var(--trang);
+  color: var(--xanh-dam);
+  font-weight: 600;
+  box-shadow: var(--bong-dam);
+  opacity: 0;
+  visibility: hidden;
+  transform: translate(-50%, 20px);
+  transition: opacity 0.3s, transform 0.3s, visibility 0.3s;
+}
+.thong-bao::before { content: "✓ "; }
+.thong-bao.hien {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(-50%, 0);
+}
+
 /* Mobile ☰ menu: checkbox + label, no JavaScript */
 .menu-check, .nut-menu, .lop-phu, .dong-menu { display: none; }
 

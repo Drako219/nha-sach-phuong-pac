@@ -9,6 +9,7 @@
     <link rel="stylesheet" href="css/bien.css">
     <link rel="stylesheet" href="css/chung.css">
     <link rel="stylesheet" href="css/nguoi-4.css">
+    <script src="js/thong-bao.js" defer></script>
   </head>
   <body class="n4" id="dau">
     <a class="n4-bo-qua" href="#noi-dung">Đến nội dung chính</a>
@@ -148,15 +149,15 @@
         </header>
         <div class="luoi-12">
           <section class="cot-7 the-trang" aria-label="Biểu mẫu liên hệ">
-            <form class="n4-form" action="#">
+            <form class="n4-form" action="#" data-thong-bao="Đã gửi lời nhắn! Phương Pắc sẽ trả lời trong 24 giờ làm việc.">
               <div class="n4-form-2">
                 <div>
                   <label class="nhan-o" for="lh-ten">Họ và tên</label>
-                  <input class="o-nhap" id="lh-ten" type="text">
+                  <input class="o-nhap" id="lh-ten" type="text" required>
                 </div>
                 <div>
                   <label class="nhan-o" for="lh-email">Email</label>
-                  <input class="o-nhap" id="lh-email" type="email" placeholder="minhanh@email.com">
+                  <input class="o-nhap" id="lh-email" type="email" required placeholder="minhanh@email.com">
                 </div>
               </div>
               <div>
@@ -170,7 +171,7 @@
               </div>
               <div>
                 <label class="nhan-o" for="lh-nd">Nội dung</label>
-                <textarea class="o-nhap" id="lh-nd"></textarea>
+                <textarea class="o-nhap" id="lh-nd" required></textarea>
               </div>
               <div>
                 <button class="nut nut--chinh" type="submit"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">

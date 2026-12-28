@@ -672,7 +672,7 @@ h2.van-hoc-tieu-de-muc {
 
 .chi-tiet-anh-chinh {
     display: grid;
-    align-items: top;
+    align-items: start;
     justify-content: center;
     min-width: 0;
     min-height: 420px;
@@ -719,7 +719,7 @@ h2.van-hoc-tieu-de-muc {
 .chi-tiet-thong-tin-phu {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    align-items: top;
+    align-items: start;
     min-width: 0;
     color: var(--chu-phu);
     font-size: 13px;
@@ -1852,12 +1852,22 @@ h2.van-hoc-tieu-de-muc {
     pointer-events: none;
 }
 
-/* 1 cuốn: tính giá bán lẻ */
-.combo-thong-tin:not(:has(li:has(:checked) ~ li:has(:checked))) :is(.combo-le, .combo-tiet-kiem) {
+/* 1 cuốn (3 cuốn còn lại đều bỏ chọn): tính giá bán lẻ */
+.combo-thong-tin:is(
+    :not(:has(.combo-htb:checked, .combo-cc:checked, .combo-hv:checked)),
+    :not(:has(.combo-ngk:checked, .combo-cc:checked, .combo-hv:checked)),
+    :not(:has(.combo-ngk:checked, .combo-htb:checked, .combo-hv:checked)),
+    :not(:has(.combo-ngk:checked, .combo-htb:checked, .combo-cc:checked))
+) :is(.combo-le, .combo-tiet-kiem) {
     display: none;
 }
 
-.combo-thong-tin:not(:has(li:has(:checked) ~ li:has(:checked))) .combo-gia dd::after {
+.combo-thong-tin:has(:checked):is(
+    :not(:has(.combo-htb:checked, .combo-cc:checked, .combo-hv:checked)),
+    :not(:has(.combo-ngk:checked, .combo-cc:checked, .combo-hv:checked)),
+    :not(:has(.combo-ngk:checked, .combo-htb:checked, .combo-hv:checked)),
+    :not(:has(.combo-ngk:checked, .combo-htb:checked, .combo-cc:checked))
+) .combo-gia dd::after {
     content: counter(le) ".000đ";
 }
 

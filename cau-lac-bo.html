@@ -9,6 +9,7 @@
     <link rel="stylesheet" href="css/bien.css">
     <link rel="stylesheet" href="css/chung.css">
     <link rel="stylesheet" href="css/nguoi-4.css">
+    <script src="js/thong-bao.js" defer></script>
   </head>
   <body class="n4" id="dau">
     <a class="n4-bo-qua" href="#noi-dung">Đến nội dung chính</a>
@@ -158,14 +159,14 @@
           </section>
           <section class="cot-5 the-trang" id="tham-gia" aria-labelledby="dang-ky-clb">
             <h2 class="n4-td-phu n4-td-phu--cach" id="dang-ky-clb">Tham gia câu lạc bộ</h2>
-            <form class="n4-form" action="#">
+            <form class="n4-form" action="#" data-thong-bao="Đã đăng ký tham gia câu lạc bộ! Lịch sinh hoạt sẽ gửi qua email của bạn.">
               <div>
                 <label class="nhan-o" for="clb-ten">Họ và tên</label>
-                <input class="o-nhap" id="clb-ten" type="text" placeholder="Nguyễn Minh Anh">
+                <input class="o-nhap" id="clb-ten" type="text" required placeholder="Nguyễn Minh Anh">
               </div>
               <div>
                 <label class="nhan-o" for="clb-email">Email</label>
-                <input class="o-nhap" id="clb-email" type="email" placeholder="minhanh@email.com">
+                <input class="o-nhap" id="clb-email" type="email" required placeholder="minhanh@email.com">
               </div>
               <div>
                 <label class="nhan-o" for="clb-the-loai">Thể loại yêu thích</label>
