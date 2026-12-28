@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cho Tôi Xin Một Vé Đi Tuổi Thơ | Nhà sách Phương Pắc</title>
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Lora:ital,wght@0,500;0,700;1,500;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/bien.css">
+  <link rel="stylesheet" href="css/chung.css">
+  <link rel="stylesheet" href="css/nguoi-2.css">
+</head>
+<body>
+<div class="thanh-tien-ich" id="dau">
+  <div class="khung">
+    <ul>
+      <li><a href="tel:19001234"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>Hotline 1900 1234</a></li>
+      <li><a href="cua-hang.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-7 7-12a7 7 0 0 0-14 0c0 5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Hệ thống 12 cửa hàng</a></li>
+      <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M1 6h13v10H1zM14 10h4l3 3v3h-7z"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>Miễn phí giao hàng từ 300.000đ</li>
+    </ul>
+    <ul>
+      <li><a href="tra-cuu-don.html">Tra cứu đơn hàng</a></li>
+      <li><a href="tro-giup.html">Hỗ trợ</a></li>
+      <li><a href="dang-nhap.html">Đăng nhập</a></li>
+      <li><a href="dang-nhap.html#dang-ky">Đăng ký</a></li>
+      <li class="chon-ngon-ngu" aria-label="Chọn ngôn ngữ"><a href="#" aria-current="true">VI</a><a href="#">EN</a></li>
+    </ul>
+  </div>
+</div>
+<header class="dau-trang">
+  <div class="khung">
+    <a class="logo" href="index.html" aria-label="Về trang chủ">
+      <span class="logo__dau">P</span>
+      <span class="logo__chu">Phương Pắc<small>Nhà sách</small></span>
+    </a>
+    <form class="tim-kiem" role="search" action="danh-muc.html">
+      <input type="search" name="q" placeholder="Tìm tên sách, tác giả, nhà xuất bản…" aria-label="Tìm sách">
+      <button type="submit"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>Tìm</button>
+    </form>
+    <nav class="tien-ich-phai" aria-label="Tài khoản và giỏ hàng">
+      <a class="nut-icon" href="tai-khoan.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span><small>Xin chào</small><b>Tài khoản</b></span></a>
+      <a class="nut-icon" href="gio-hang.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.5 12h11.5l2-8H6.2"/></svg><span class="so-dem">3</span><span><small>Giỏ hàng</small><b>335.000đ</b></span></a>
+    </nav>
+  </div>
+</header>
+<nav class="menu-chinh" aria-label="Điều hướng chính">
+  <input type="checkbox" id="mo-menu" class="menu-check">
+  <label for="mo-menu" class="lop-phu" aria-hidden="true"></label>
+  <label for="mo-menu" class="nut-menu" aria-label="Mở menu"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></label>
+  <div class="khung">
+    <ul>
+      <li class="dong-menu"><label for="mo-menu">✕ Đóng menu</label></li>
+      <li class="nut-danh-muc"><a href="danh-muc.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>Danh mục sách</a>
+        <div class="menu-lon"><div><h4><a href="van-hoc.html">Văn học</a></h4><ul><li><a href="danh-muc.html">Tiểu thuyết</a></li><li><a href="danh-muc.html">Truyện ngắn</a></li><li><a href="danh-muc.html">Thơ</a></li><li><a href="danh-muc.html">Văn học kinh điển</a></li><li><a href="danh-muc.html">Light novel</a></li></ul></div><div><h4><a href="danh-muc.html">Kinh tế</a></h4><ul><li><a href="danh-muc.html">Quản trị</a></li><li><a href="danh-muc.html">Marketing</a></li><li><a href="danh-muc.html">Khởi nghiệp</a></li><li><a href="danh-muc.html">Tài chính cá nhân</a></li><li><a href="danh-muc.html">Đầu tư</a></li></ul></div><div><h4><a href="danh-muc.html">Thiếu nhi</a></h4><ul><li><a href="danh-muc.html">Truyện tranh</a></li><li><a href="danh-muc.html">Kiến thức</a></li><li><a href="danh-muc.html">Truyện cổ tích</a></li><li><a href="danh-muc.html">Sách tô màu</a></li><li><a href="danh-muc.html">Song ngữ</a></li></ul></div><div><h4><a href="danh-muc.html">Kỹ năng sống</a></h4><ul><li><a href="danh-muc.html">Tâm lý</a></li><li><a href="danh-muc.html">Giao tiếp</a></li><li><a href="danh-muc.html">Tư duy</a></li><li><a href="danh-muc.html">Nuôi dạy con</a></li><li><a href="danh-muc.html">Sức khỏe</a></li></ul></div></div>
+      </li>
+      <li><a href="sach-moi-theo-tuan.html">Sách mới</a></li>
+      <li><a href="xep-hang.html">Bán chạy</a></li>
+      <li class="menu-noi-bat"><a href="khuyen-mai.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>Khuyến mãi</a></li>
+      <li><a href="danh-muc.html">Sách ngoại văn</a></li>
+      <li><a href="chi-tiet-vpp.html">Văn phòng phẩm</a></li>
+      <li><a href="goc-doc-sach.html">Góc đọc sách</a></li>
+      <li><a href="cua-hang.html">Cửa hàng</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+  <nav class="duong-dan khung" aria-label="Bạn đang ở đây">
+    <ol>
+      <li><a href="index.html">Trang chủ</a></li>
+      <li><a href="danh-muc.html">Danh mục</a></li>
+      <li><a href="van-hoc.html">Văn học</a></li>
+      <li><span aria-current="page">Cho Tôi Xin Một Vé Đi Tuổi Thơ</span></li>
+    </ol>
+  </nav>
+
+  <section class="khung muc chi-tiet-tong-quan">
+    <div class="chi-tiet-anh-phu">
+      <a href="#anh-bia-chinh" class="chi-tiet-anh-nho dang-chon"><img class="bia bia-that" src="img/bia/bia-17.jpg" alt="Bìa sách Cho Tôi Xin Một Vé Đi Tuổi Thơ"></a>
+      <a href="#anh-bia-chinh" class="chi-tiet-anh-nho"><img class="bia bia-that" src="img/bia/bia-17.jpg" alt="Bìa sách Cho Tôi Xin Một Vé Đi Tuổi Thơ"></a>
+      <a href="#anh-bia-chinh" class="chi-tiet-anh-nho"><img class="bia bia-that" src="img/bia/bia-17.jpg" alt="Bìa sách Cho Tôi Xin Một Vé Đi Tuổi Thơ"></a>
+      <a href="#anh-bia-chinh" class="chi-tiet-anh-nho"><img class="bia bia-that" src="img/bia/bia-17.jpg" alt="Bìa sách Cho Tôi Xin Một Vé Đi Tuổi Thơ"></a>
+    </div>
+
+    <div class="chi-tiet-anh-chinh" id="anh-bia-chinh">
+      <img class="bia bia-that chi-tiet-bia-lon" src="img/bia/bia-17.jpg" alt="Bìa sách Cho Tôi Xin Một Vé Đi Tuổi Thơ">
+    </div>
+
+    <div class="chi-tiet-thong-tin">
+      <h1>Cho Tôi Xin Một Vé Đi Tuổi Thơ</h1>
+      <div class="chi-tiet-thong-tin-co-ban">
+        <p>Tác giả: <strong><a href="tac-gia.html">Nguyễn Nhật Ánh</a></strong></p>
+        <p>Nhà xuất bản: <strong>NXB Trẻ</strong></p>
+      </div>
+      <div class="chi-tiet-thong-tin-phu">
+        <a href="#danh-gia" class="chi-tiet-diem-danh-gia">
+          <span class="sao">★★★★★</span>
+          <strong>4,8</strong>
+          <span>(1.284 đánh giá)</span>
+        </a>
+      </div>
+
+      <div class="chi-tiet-khu-vuc-gia">
+        <div class="chi-tiet-gia"><strong>72.000đ</strong><del>90.000đ</del></div>
+        <span class="chi-tiet-phan-tram-giam">-20%</span>
+      </div>
+
+      <div class="chi-tiet-uu-dai">
+        <h2><span>🎁</span> Ưu đãi đi kèm</h2>
+        <ul>
+          <li>Giảm thêm 10.000đ cho đơn từ 200.000đ, nhập mã PHUONGPAC10</li>
+          <li>Tặng bookmark gỗ khắc tên khi mua từ 2 cuốn</li>
+          <li>Miễn phí giao hàng cho đơn từ 300.000đ</li>
+        </ul>
+      </div>
+
+      <form class="chi-tiet-mua-hang" action="gio-hang.html">
+        <div class="chi-tiet-so-luong">
+          <button type="button" class="chi-tiet-nut-giam">−</button>
+          <label for="so-luong-sach" class="so-luong-sach-an">Số lượng sách</label>
+          <input type="number" id="so-luong-sach" name="so-luong" value="1" min="1" max="99" step="1">
+          <button type="button" class="chi-tiet-nut-tang">+</button>
+        </div>
+        <button type="submit" name="hanh-dong" value="them" class="chi-tiet-nut-them-gio">Thêm vào giỏ</button>
+        <button type="submit" name="hanh-dong" value="mua" formaction="thanh-toan.html" class="chi-tiet-nut-mua-ngay">Mua ngay</button>
+      </form>
+
+      <div class="chi-tiet-cam-ket">
+        <ul>
+          <li><span>◷</span>Giao 2 giờ nội thành</li>
+          <li><span>↻</span>Đổi trả trong 7 ngày</li>
+          <li><span>✓</span>Sách chính hãng 100%</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="khung muc chi-tiet-bo-cuc">
+    <section class="chi-tiet-noi-dung">
+      <nav class="chi-tiet-tab">
+        <a href="#gioi-thieu" class="dang-chon">Giới thiệu sách</a>
+        <a href="#thong-tin-sach">Thông tin chi tiết</a>
+        <a href="#danh-gia">Đánh giá (1.284)</a>
+      </nav>
+
+      <section class="chi-tiet-khoi chi-tiet-gioi-thieu" id="gioi-thieu">
+        <h2>Giới thiệu sách</h2>
+        <div class="chi-tiet-mo-ta">
+          <p>Cu Mùi tám tuổi thấy cuộc sống thật buồn chán, nên cùng nhóm bạn bày ra đủ trò để đổi luật của người lớn.</p>
+          <p>Truyện vui, nhưng người lớn đọc sẽ nhớ lại mình từng nghĩ gì khi còn nhỏ.</p>
+        </div>
+      </section>
+
+      <section class="chi-tiet-khoi chi-tiet-thong-so" id="thong-tin-sach">
+        <h2>Thông tin chi tiết</h2>
+        <table class="chi-tiet-bang-thong-tin">
+          <tbody>
+            <tr><th>Tác giả</th><td>Nguyễn Nhật Ánh</td></tr>
+            <tr><th>Nhà xuất bản</th><td>NXB Trẻ</td></tr>
+            <tr><th>Lần in</th><td>Tái bản năm 2023</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="chi-tiet-khoi chi-tiet-danh-gia" id="danh-gia">
+        <h2>Đánh giá của bạn đọc</h2>
+        <div class="chi-tiet-tong-hop-danh-gia">
+          <div class="chi-tiet-diem-trung-binh">
+            <strong>4,8</strong>
+            <span class="sao">★★★★★</span>
+            <span>1.284 đánh giá</span>
+          </div>
+          <div class="chi-tiet-phan-bo-danh-gia">
+            <div class="chi-tiet-dong-danh-gia"><span>5 ★</span><div class="chi-tiet-thanh-danh-gia"><span style="width: 84%"></span></div><span>84%</span></div>
+            <div class="chi-tiet-dong-danh-gia"><span>4 ★</span><div class="chi-tiet-thanh-danh-gia"><span style="width: 11%"></span></div><span>11%</span></div>
+            <div class="chi-tiet-dong-danh-gia"><span>3 ★</span><div class="chi-tiet-thanh-danh-gia"><span style="width: 3%"></span></div><span>3%</span></div>
+            <div class="chi-tiet-dong-danh-gia"><span>2 ★</span><div class="chi-tiet-thanh-danh-gia"><span style="width: 1%"></span></div><span>1%</span></div>
+            <div class="chi-tiet-dong-danh-gia"><span>1 ★</span><div class="chi-tiet-thanh-danh-gia"><span style="width: 1%"></span></div><span>1%</span></div>
+          </div>
+        </div>
+        <article class="chi-tiet-mot-danh-gia">
+          <div class="chi-tiet-nguoi-danh-gia">
+            <span class="chi-tiet-avatar-danh-gia">LP</span>
+            <div>
+              <strong>Lan Phương</strong>
+              <time datetime="2026-12-02">02/12/2026</time>
+              <span class="chi-tiet-da-mua">Đã mua</span>
+            </div>
+          </div>
+          <div class="sao">★★★★★</div>
+          <p>Mua làm quà cho bạn, bạn rất thích. Bìa ngoài đẹp như ảnh.</p>
+        </article>
+        <article class="chi-tiet-mot-danh-gia">
+          <div class="chi-tiet-nguoi-danh-gia">
+            <span class="chi-tiet-avatar-danh-gia">BN</span>
+            <div>
+              <strong>Bảo Nam</strong>
+              <time datetime="2026-11-16">16/11/2026</time>
+              <span class="chi-tiet-da-mua">Đã mua</span>
+            </div>
+          </div>
+          <div class="sao">★★★★★</div>
+          <p>Đọc lại lần hai vẫn thấy có điều mới. Sẽ giới thiệu cho bạn bè.</p>
+        </article>
+      </section>
+    </section>
+
+    <aside class="chi-tiet-sidebar">
+      <section class="chi-tiet-tac-gia chi-tiet-the-tac-gia">
+        <a href="tac-gia.html" class="chi-tiet-avatar-tac-gia"><img src="img/anh/tg-nhat-anh.jpg" alt="Nguyễn Nhật Ánh"></a>
+        <h2>Nguyễn Nhật Ánh</h2>
+        <p>Nhà văn Việt Nam, quen thuộc với bạn đọc qua các truyện dài về tuổi thơ và tuổi mới lớn.</p>
+        <a href="tac-gia.html" class="chi-tiet-nut-xem-tac-gia">Xem sách của tác giả</a>
+      </section>
+
+      <section class="chi-tiet-xem-gan-day chi-tiet-sach-da-xem">
+        <h2>Bạn đã xem gần đây</h2>
+        <ul>
+          <li>
+            <a href="sach-cay-cam-ngot-cua-toi.html" class="chi-tiet-sach-mini">
+              <img class="bia bia-that" src="img/bia/bia-04.jpg" alt="Bìa sách Cây Cam Ngọt Của Tôi">
+              <span><strong>Cây Cam Ngọt Của Tôi</strong><b>81.000đ</b></span>
+            </a>
+          </li>
+          <li>
+            <a href="sach-rung-na-uy.html" class="chi-tiet-sach-mini">
+              <img class="bia bia-that" src="img/bia/bia-09.jpg" alt="Bìa sách Rừng Na Uy">
+              <span><strong>Rừng Na Uy</strong><b>118.000đ</b></span>
+            </a>
+          </li>
+          <li>
+            <a href="sach-tat-den.html" class="chi-tiet-sach-mini">
+              <img class="bia bia-that" src="img/bia/bia-13.jpg" alt="Bìa sách Tắt Đèn">
+              <span><strong>Tắt Đèn</strong><b>42.000đ</b></span>
+            </a>
+          </li>
+        </ul>
+      </section>
+    </aside>
+  </section>
+
+  <section class="khung muc chi-tiet-goi-y">
+    <div class="chi-tiet-tieu-de-goi-y">
+      <div>
+        <h2>Có thể bạn cũng thích</h2>
+        <p>Bạn đọc mua Cho Tôi Xin Một Vé Đi Tuổi Thơ thường mua kèm</p>
+      </div>
+      <a href="danh-muc.html">Xem thêm →</a>
+    </div>
+    <ul class="luoi-sach chi-tiet-luoi-goi-y">
+      <li class="the-sach">
+        <a href="sach-toi-thay-hoa-vang-tren-co-xanh.html" class="the-sach__anh">
+          <span class="nhan-giam">-26%</span>
+          <img class="bia bia-that" src="img/bia/bia-06.jpg" alt="Bìa sách Tôi Thấy Hoa Vàng Trên Cỏ Xanh">
+        </a>
+        <h3 class="the-sach__ten"><a href="sach-toi-thay-hoa-vang-tren-co-xanh.html">Tôi Thấy Hoa Vàng Trên Cỏ Xanh</a></h3>
+        <p class="the-sach__tac-gia"><a href="tac-gia.html">Nguyễn Nhật Ánh</a></p>
+        <div class="gia"><strong>92.000đ</strong><del>125.000đ</del></div>
+        <div class="sao">★★★★★ <span>(2.103)</span></div>
+      </li>
+      <li class="the-sach">
+        <a href="sach-mat-biec.html" class="the-sach__anh">
+          <span class="nhan-giam">-20%</span>
+          <img class="bia bia-that" src="img/bia/bia-08.jpg" alt="Bìa sách Mắt Biếc">
+        </a>
+        <h3 class="the-sach__ten"><a href="sach-mat-biec.html">Mắt Biếc</a></h3>
+        <p class="the-sach__tac-gia"><a href="tac-gia.html">Nguyễn Nhật Ánh</a></p>
+        <div class="gia"><strong>88.000đ</strong><del>110.000đ</del></div>
+        <div class="sao">★★★★★ <span>(1.877)</span></div>
+      </li>
+      <li class="the-sach">
+        <a href="sach-co-gai-den-tu-hom-qua.html" class="the-sach__anh">
+          <span class="nhan-giam">-20%</span>
+          <img class="bia bia-that" src="img/bia/bia-18.jpg" alt="Bìa sách Cô Gái Đến Từ Hôm Qua">
+        </a>
+        <h3 class="the-sach__ten"><a href="sach-co-gai-den-tu-hom-qua.html">Cô Gái Đến Từ Hôm Qua</a></h3>
+        <p class="the-sach__tac-gia"><a href="tac-gia.html">Nguyễn Nhật Ánh</a></p>
+        <div class="gia"><strong>68.000đ</strong><del>85.000đ</del></div>
+        <div class="sao">★★★★★ <span>(2.245)</span></div>
+      </li>
+      <li class="the-sach">
+        <a href="sach-ngoi-khoc-tren-cay.html" class="the-sach__anh">
+          <span class="nhan-giam">-20%</span>
+          <img class="bia bia-that" src="img/bia/bia-19.jpg" alt="Bìa sách Ngồi Khóc Trên Cây">
+        </a>
+        <h3 class="the-sach__ten"><a href="sach-ngoi-khoc-tren-cay.html">Ngồi Khóc Trên Cây</a></h3>
+        <p class="the-sach__tac-gia"><a href="tac-gia.html">Nguyễn Nhật Ánh</a></p>
+        <div class="gia"><strong>104.000đ</strong><del>130.000đ</del></div>
+        <div class="sao">★★★★★ <span>(833)</span></div>
+      </li>
+      <li class="the-sach">
+        <a href="chi-tiet-sach.html" class="the-sach__anh">
+          <span class="nhan-giam">-25%</span>
+          <img class="bia bia-that" src="img/bia/bia-01.jpg" alt="Bìa sách Nhà Giả Kim">
+        </a>
+        <h3 class="the-sach__ten"><a href="chi-tiet-sach.html">Nhà Giả Kim</a></h3>
+        <p class="the-sach__tac-gia"><a href="tac-gia-a-z.html">Paulo Coelho</a></p>
+        <div class="gia"><strong>59.000đ</strong><del>79.000đ</del></div>
+        <div class="sao">★★★★★ <span>(1.284)</span></div>
+      </li>
+    </ul>
+  </section>
+</main>
+
+<footer class="chan-trang">
+  <div class="khung chan-trang__tren">
+    <div class="chan-trang__gioi-thieu">
+      <a class="logo" href="index.html"><span class="logo__dau">P</span><span class="logo__chu">Phương Pắc<small>Nhà sách</small></span></a>
+      <p>Hơn 60.000 đầu sách tiếng Việt và ngoại văn, giao nhanh toàn quốc, đổi trả trong 7 ngày.</p>
+      <ul class="lien-he-nhanh">
+        <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-7 7-12a7 7 0 0 0-14 0c0 5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span>96A Trần Phú, Hà Đông, Hà Nội</span></li>
+        <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2"/></svg><span>1900 1234 (8:00 – 21:30)</span></li>
+        <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>hotro@phuongpac.vn</span></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Về Phương Pắc</h4>
+      <ul>
+        <li><a href="gioi-thieu.html">Giới thiệu</a></li>
+        <li><a href="tuyen-dung.html">Tuyển dụng</a></li>
+        <li><a href="cua-hang.html">Hệ thống cửa hàng</a></li>
+        <li><a href="hoi-sach.html">Hội sách</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Hỗ trợ khách hàng</h4>
+      <ul>
+        <li><a href="tro-giup.html">Trung tâm trợ giúp</a></li>
+        <li><a href="chinh-sach.html">Chính sách đổi trả</a></li>
+        <li><a href="tra-cuu-don.html">Tra cứu đơn hàng</a></li>
+        <li><a href="lien-he.html">Liên hệ</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Khám phá</h4>
+      <ul>
+        <li><a href="goc-doc-sach.html">Góc đọc sách</a></li>
+        <li><a href="lich-su-kien.html">Lịch sự kiện</a></li>
+        <li><a href="cau-lac-bo.html">Câu lạc bộ đọc sách</a></li>
+        <li><a href="the-qua-tang.html">Thẻ quà tặng</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Thanh toán</h4>
+      <div class="thanh-toan-icon"><span>COD</span><span>VISA</span><span>MoMo</span><span>VNPay</span><span>ZaloPay</span></div>
+    </div>
+  </div>
+  <div class="chan-trang__duoi">
+    <div class="khung">
+      <p>© 2026 Nhà sách Phương Pắc. Bài tập lớn môn Thiết kế Web cơ bản, PTIT.</p>
+      <ul>
+        <li><a href="so-do-trang.html">Sơ đồ trang</a></li>
+        <li><a href="chinh-sach.html">Chính sách</a></li>
+        <li><a href="lien-he.html">Liên hệ</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<a class="len-dau" href="#dau" aria-label="Về đầu trang"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a>
+</body>
+</html>
