@@ -1,9 +1,4 @@
-/* CSS riêng cho 11 trang của nhóm Người 4.
-   Thứ tự: 1) Dùng chung  2) Từng trang  3) Responsive */
-
-/* =========================================================
-   1. DÙNG CHUNG
-   ========================================================= */
+/* 1. Dùng chung */
 
 /* Liên kết "Đến nội dung chính" (chỉ hiện khi dùng phím Tab) */
 .n4-bo-qua {
@@ -234,11 +229,9 @@
   align-content: start;
 }
 
-/* =========================================================
-   2. TỪNG TRANG
-   ========================================================= */
+/* 2. Từng trang */
 
-/* ===== Góc đọc sách (goc-doc-sach.html) ===== */
+/* Trang Góc đọc sách (goc-doc-sach.html) */
 .n4-bo-loc {
   display: flex;
   flex-wrap: wrap;
@@ -401,7 +394,7 @@
   margin-top: auto;
 }
 
-/* ===== Bài viết chi tiết (bai-viet.html) ===== */
+/* Trang Bài viết chi tiết (bai-viet.html) */
 .n4-bai-chi-tiet__anh {
   height: 360px;
   margin: 20px 0 24px;
@@ -551,7 +544,7 @@
   font-size: 13px;
 }
 
-/* ===== Câu lạc bộ đọc sách (cau-lac-bo.html) ===== */
+/* Trang Câu lạc bộ đọc sách (cau-lac-bo.html) */
 .n4-clb-hero {
   border-radius: 18px;
   padding: 48px 52px;
@@ -659,7 +652,7 @@
   margin-top: 2px;
 }
 
-/* ===== Lịch sự kiện (lich-su-kien.html) ===== */
+/* Trang Lịch sự kiện (lich-su-kien.html) */
 .n4-lich-nut {
   display: flex;
   gap: 10px;
@@ -668,7 +661,7 @@
   background: var(--trang);
   border: 1px solid var(--vien);
   border-radius: 14px;
-  overflow: hidden;
+  overflow: visible;
 }
 .n4-lich-dau {
   display: grid;
@@ -762,12 +755,32 @@
   font-size: 13px;
   margin-bottom: 4px;
 }
+.n4-o-ngay--co-tip:hover,
+.n4-o-ngay--co-tip:focus-within {
+  z-index: 5;
+}
 .n4-o-ngay--co-tip:hover .n4-tip,
 .n4-o-ngay--co-tip:focus-within .n4-tip {
   opacity: 1;
 }
+/* Hàng đầu lịch: mở tooltip xuống dưới để không che tiêu đề và nút tháng */
+.n4-lich-luoi > .n4-o-ngay:nth-child(-n+7) .n4-tip {
+  bottom: auto;
+  top: calc(100% - 8px);
+}
+/* Cột Chủ nhật: neo tooltip vào mép phải ô để không tràn khỏi lịch */
+.n4-lich-luoi > .n4-o-ngay:nth-child(7n) .n4-tip {
+  left: auto;
+  right: 0;
+  transform: none;
+}
+/* Cột thứ Hai: neo tooltip vào mép trái ô */
+.n4-lich-luoi > .n4-o-ngay:nth-child(7n+1) .n4-tip {
+  left: 0;
+  transform: none;
+}
 
-/* ===== Hệ thống cửa hàng (cua-hang.html) ===== */
+/* Trang Hệ thống cửa hàng (cua-hang.html) */
 .n4-tim-chi-nhanh {
   display: flex;
   height: 44px;
@@ -842,7 +855,7 @@
   color: var(--xanh);
 }
 
-/* ===== Chi tiết cửa hàng (chi-tiet-cua-hang.html) ===== */
+/* Trang Chi tiết cửa hàng (chi-tiet-cua-hang.html) */
 /* Thư viện ảnh: 1 ảnh lớn bên trái + 4 ảnh nhỏ xếp 2×2 bên phải */
 .n4-gallery {
   display: grid;
@@ -1030,7 +1043,7 @@ body.n4-lightbox-mo {
   margin-top: 8px;
 }
 
-/* ===== Trung tâm trợ giúp (tro-giup.html) ===== */
+/* Trang Trung tâm trợ giúp (tro-giup.html) */
 .n4-help-hero {
   background: #0c4d40;
   color: var(--trang);
@@ -1117,7 +1130,7 @@ body.n4-lightbox-mo {
   margin-bottom: 18px;
 }
 
-/* ===== Chính sách (chinh-sach.html) ===== */
+/* Trang Chính sách (chinh-sach.html) */
 .n4-cs-muc-luc {
   position: sticky;
   top: 74px;
@@ -1177,7 +1190,23 @@ body.n4-lightbox-mo {
   margin-top: 10px;
 }
 
-/* ===== Liên hệ (lien-he.html) ===== */
+.n4-cs-phan h3 {
+  font-size: 17px;
+  margin: 18px 0 6px;
+}
+.n4-cs-phan ul,
+.n4-cs-phan ol {
+  margin-top: 6px;
+}
+.n4-cs-phan li + li {
+  margin-top: 4px;
+}
+.n4-cs-phan ul + p,
+.n4-cs-phan ol + p {
+  margin-top: 10px;
+}
+
+/* Trang Liên hệ (lien-he.html) */
 .n4-the-lh {
   display: flex;
   align-items: center;
@@ -1200,7 +1229,7 @@ body.n4-lightbox-mo {
   margin-top: 2px;
 }
 
-/* ===== Sơ đồ trang (so-do-trang.html) ===== */
+/* Trang Sơ đồ trang (so-do-trang.html) */
 .n4-sitemap-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -1235,7 +1264,7 @@ body.n4-lightbox-mo {
   font-size: 13px;
 }
 
-/* ===== Trang 404 (404.html) ===== */
+/* Trang 404 (404.html) */
 .n4-404 {
   text-align: center;
   padding: 48px 16px 64px;
@@ -1274,9 +1303,7 @@ body.n4-lightbox-mo {
   gap: 12px 16px;
 }
 
-/* =========================================================
-   3. RESPONSIVE
-   ========================================================= */
+/* 3. Responsive */
 
 /* Máy tính bảng */
 @media (max-width: 1024px) {
@@ -1396,4 +1423,144 @@ body.n4-lightbox-mo {
     bottom: 12px;
     max-width: calc(100% - 80px);
   }
+}
+
+/* 4. Bổ sung theo thiết kế Figma */
+
+/* Phân trang dưới danh sách "Bài viết mới" (goc-doc-sach.html) */
+.n4-phan-trang {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 36px;
+}
+.n4-phan-trang a {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--vien);
+  border-radius: 12px;
+  background: var(--trang);
+  color: var(--chu);
+  font-weight: 600;
+}
+.n4-phan-trang a:hover {
+  border-color: var(--xanh);
+  color: var(--xanh);
+}
+.n4-phan-trang a[aria-current="page"] {
+  background: var(--xanh);
+  border-color: var(--xanh);
+  color: var(--trang);
+}
+.n4-phan-trang[hidden],
+.n4-phan-trang a[hidden] {
+  display: none;
+}
+.n4-phan-trang a[aria-disabled="true"],
+.n4-phan-trang a[aria-disabled="true"]:hover {
+  opacity: 0.4;
+  border-color: var(--vien);
+  color: var(--chu);
+  cursor: default;
+  pointer-events: none;
+}
+
+/* Trích dẫn trong bài viết: chỉ còn vạch cam bên trái như Figma */
+.n4-trich-dan {
+  margin: 24px 0;
+  padding: 4px 0 4px 20px;
+  border-left: 4px solid var(--cam);
+  background: none;
+  border-radius: 0;
+  font-size: 19px;
+}
+
+/* Khung video 16:9 dưới trích dẫn (bai-viet.html) */
+.n4-video {
+  clear: both;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 16 / 9;
+  margin-top: 20px;
+  border-radius: 12px;
+  background: #1e2c31;
+}
+.n4-video iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+  border-radius: 12px;
+}
+
+/* Thẻ chủ đề cuối bài viết */
+.n4-bai-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 24px;
+  color: var(--chu-phu);
+  font-size: 14px;
+}
+
+/* Bài viết liên quan cuối bai-viet.html */
+.n4-lien-quan {
+  margin-top: 48px;
+}
+.n4-lien-quan h2 {
+  margin-bottom: 18px;
+}
+
+/* Ngày trong "Lịch sinh hoạt": trả lại màu cam và cỡ chữ lớn,
+   vì quy tắc .n4-lich-clb__item span ở trên đang ghi đè */
+.n4-lich-clb__item .n4-lich-clb__ngay {
+  color: var(--cam);
+  font-size: 30px;
+  margin-top: 0;
+}
+
+/* Sách ở giữa số 404 lắc lư nhẹ */
+.n4-404__sach img {
+  transform: rotate(3deg);
+  animation: n4-lac-sach 3s ease-in-out infinite;
+}
+@keyframes n4-lac-sach {
+  0%, 100% { transform: rotate(-4deg); }
+  50% { transform: rotate(4deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .n4-404__sach img {
+    animation: none;
+  }
+}
+
+/* Nút chủ đề dạng pill (Chủ đề ở goc-doc-sach.html, thẻ cuối bai-viet.html) */
+.n4-tag-nut {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--vien);
+  background: var(--nen);
+  color: var(--chu-phu);
+  font-family: inherit;
+  font-size: 13px;
+  line-height: 1.5;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+.n4-tag-nut:hover {
+  border-color: var(--xanh);
+  background: var(--xanh-nhat);
+  color: var(--xanh);
+}
+.n4-tag-nut:focus-visible {
+  border-color: var(--xanh);
+  background: var(--xanh-nhat);
+  color: var(--xanh);
+  outline: 2px solid var(--xanh);
+  outline-offset: 2px;
 }
