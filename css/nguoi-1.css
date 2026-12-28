@@ -601,7 +601,7 @@
     border: 0;
     height: 52px;
     border-radius: 999px;
-    
+    color: var(--chu);
 }
 
 .nhan-tin .nut{
@@ -1043,7 +1043,7 @@ main:has(#bxh-nam:target) .chon-ky a[href="#bxh-nam"]{
     color: var(--xanh);
 }
 
-.phan-trang [aria-current]{
+.phan-trang a[aria-current]{
     background-color: var(--xanh);
     border-color: var(--xanh);
     color: var(--trang);
