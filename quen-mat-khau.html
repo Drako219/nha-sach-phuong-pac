@@ -216,7 +216,7 @@
   </div>
 </section>
 <script>
-  // Báo lỗi khi hai ô mật khẩu không giống nhau (CSS :invalid sẽ tô đỏ ô nhập lại).
+  // Báo lỗi khi hai ô mật khẩu không giống nhau (CSS :user-invalid sẽ tô đỏ ô nhập lại).
   const moi = document.getElementById("mk-moi"), lai = document.getElementById("mk-lai");
   const kiemTra = () => lai.setCustomValidity(lai.value === moi.value ? "" : "Không khớp");
   moi.addEventListener("input", kiemTra);

@@ -271,6 +271,22 @@
   font-size: 24px;
   color: var(--cam);
 }
+.them-goi-qua {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 14px;
+  color: var(--xanh);
+  font-size: 14px;
+  font-weight: 600;
+}
+.them-goi-qua .icon {
+  width: 16px;
+  height: 16px;
+}
+.them-goi-qua:hover {
+  text-decoration: underline;
+}
 .tom-tat__bao-mat {
   margin-top: 12px;
   text-align: center;
@@ -958,11 +974,11 @@ select.o-nhap {
   font-size: 13px;
   color: #c62828 !important;
 }
-#mk-lai:invalid {
+#mk-lai:user-invalid {
   border-color: #c62828;
   background: #fff6f6;
 }
-#mk-lai:invalid ~ .loi-nhap {
+#mk-lai:user-invalid ~ .loi-nhap {
   display: block;
 }
 
