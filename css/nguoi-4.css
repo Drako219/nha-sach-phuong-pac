@@ -395,6 +395,11 @@
 }
 
 /* Trang Bài viết chi tiết (bai-viet.html) */
+.n4-audio {
+  display: block;
+  width: 40%;
+  margin-bottom: 20px;
+}
 .n4-bai-chi-tiet__anh {
   height: 360px;
   margin: 20px 0 24px;
